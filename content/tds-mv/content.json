@@ -1,0 +1,151 @@
+{
+  "title": "Technisches Datenblatt – BKM MV",
+  "product_name": "BKM MV",
+  "product_subtitle": "PU-Injektionsharz zur Mauerwerksverfestigung",
+  "product_short": "Injektionsharz",
+  "product_line": "PRO LINE",
+  "line_badge": "../../assets/images/badge-proline.png",
+  "product_image": "../../assets/images/products/mv.png",
+  "page_count": 3,
+  "logo": "../../assets/images/logos/logo-deepgreen-green.png",
+  "keyvisual": "../../assets/images/keyvisual-on-light.png",
+  "created_date": "04.12.2026",
+  "description": "BKM MV ist ein zweikomponentiges, niedrigviskoses Injektionsharz auf Polyurethanbasis zur Verfestigung und Verstärkung von Mauerwerk. Es dringt tief in feine Risse und Hohlräume ein und verfestigt die vorhandene Baustruktur. Nach der Aushärtung entsteht eine harte, kraftschlüssige Verbindung.",
+  "advantages": [
+    "Verfestigt geschwächte Baustrukturen",
+    "Dringt tief in feine Strukturen ein",
+    "Ermöglicht kraftschlüssige Verbindungen",
+    "Gute Haftung am Untergrund",
+    "Geringe Volumenzunahme bei Feuchtigkeit [ZU PRÜFEN: Kennwert fehlt]"
+  ],
+  "properties": [
+    "Niedrigviskos",
+    "Phthalatfrei [ZU PRÜFEN: Nachweis]",
+    "Hart und formstabil",
+    "Alkalistabil [ZU PRÜFEN: Nachweis]",
+    "Verträglich mit Bewehrungsstahl [ZU PRÜFEN: Nachweis]"
+  ],
+  "technical_data_page1": [
+    {
+      "parameter": "Basis",
+      "value": "Polyurethan"
+    },
+    {
+      "parameter": "Farbe A-Komponente",
+      "value": "Transparent"
+    },
+    {
+      "parameter": "Farbe B-Komponente",
+      "value": "Dunkelbraun"
+    },
+    {
+      "parameter": "Dichte (gemischtes Material)",
+      "value": "ca. 1,07 g/ml (DIN 53479)",
+      "note": "[ZU PRÜFEN: DIN 53479 zurückgezogen – Normbezug aktuell?]"
+    },
+    {
+      "parameter": "Viskosität",
+      "value": "ca. 160 mPa·s bei +25 °C (EN ISO 3219)",
+      "note": "[ZU PRÜFEN: Mischung oder Einzelkomponente?]"
+    },
+    {
+      "parameter": "Mischungsverhältnis",
+      "value": "1:1 nach Gewichtsteilen"
+    },
+    {
+      "parameter": "Verarbeitungstemperatur",
+      "value": "+5 °C bis ca. +35 °C"
+    },
+    {
+      "parameter": "Verarbeitungszeit",
+      "value": "ca. 20 Minuten (bezogen auf 1 Liter bei +23 °C)"
+    },
+    {
+      "parameter": "Verbrauch",
+      "value": "Richtwert ca. 30–50 kg/m³ je nach Hohlraumvolumen und Untergrund",
+      "note": "[ZU PRÜFEN: Bezugsgröße m³ – Mauerwerksvolumen?]"
+    }
+  ],
+  "technical_data_page2": [
+    {
+      "parameter": "Geruch",
+      "value": "[ANGABE FEHLT: Geruch]",
+      "marker": true
+    },
+    {
+      "parameter": "Konsistenz",
+      "value": "[ANGABE FEHLT: Konsistenz]",
+      "marker": true
+    },
+    {
+      "parameter": "VOC-Gehalt",
+      "value": "[ANGABE FEHLT: VOC-Gehalt mit Bezugsnorm]",
+      "marker": true
+    },
+    {
+      "parameter": "Verarbeitungsmethode",
+      "value": "[ANGABE FEHLT: Verarbeitungsmethode als Kennwert]",
+      "marker": true
+    },
+    {
+      "parameter": "Injektionsdruck",
+      "value": "[ANGABE FEHLT: Injektionsdruck]",
+      "marker": true
+    },
+    {
+      "parameter": "Reaktionszeit",
+      "value": "[ANGABE FEHLT: Aushärtezeit / Belastbarkeit]",
+      "marker": true
+    }
+  ],
+  "applications": "BKM MV wird zur Stabilisierung geschwächter Mauerwerksstrukturen und zur kraftschlüssigen Verfüllung vorhandener Risse und Hohlräume eingesetzt. Das Injektionsharz eignet sich insbesondere für Sanierungs- und Instandsetzungsmaßnahmen an Bauwerken sowie für Anwendungen im Tunnelbau, Bergbau und Spezialtiefbau. Aufgrund seiner niedrigen Viskosität kann das Material auch feine Strukturen innerhalb des Bauteils erreichen. Bei fließendem Wasser ist BKM MV nicht geeignet. [ANGABE FEHLT: geeignete Untergründe, innen oder außen]",
+  "manual_reference": "Für eine detaillierte Erklärung zur Verwendung des Produktes nutze bitte unsere separate Verarbeitungsanleitung.",
+  "notes": "Die Eignung von BKM MV ist anhand der baulichen Gegebenheiten und der vorhandenen Feuchtigkeitsbelastung zu beurteilen. Das zweikomponentige Injektionsharz kann nach dem Anmischen mit einem geeigneten Einkomponenten-Injektionsgerät verarbeitet werden. Temperatur und Umgebungsbedingungen beeinflussen das Reaktionsverhalten sowie die Verarbeitungszeit. Der Materialbedarf ist abhängig von der Beschaffenheit und dem Hohlraumvolumen des jeweiligen Bauteils. Um ein Verstopfen des Injektionsgeräts durch reagierendes Material zu vermeiden, ist eine Zwischenreinigung innerhalb von 20 Minuten erforderlich. Bei industrieller oder gewerblicher Verwendung ist die gesetzlich vorgeschriebene Schulung zum sicheren Umgang mit Injektionsharzen (Diisocyanaten) zu beachten.",
+  "notes_on_page3": false,
+  "sds_reference": "Gefahrenhinweise und Sicherheitsratschläge sind auf den Gebinden und im Sicherheitsdatenblatt zu finden. Das aktuelle Sicherheitsdatenblatt ist auf Anfrage erhältlich.",
+  "packaging": [
+    {
+      "size": "25 kg Kombigebinde (A + B), Metalleimer – A-Komponente: 12,5 kg Metalleimer, B-Komponente: 12,5 kg Metalleimer",
+      "article_number": "1131123-01"
+    }
+  ],
+  "storage": "Trocken und frostfrei bei +5 °C bis +25 °C im original verschlossenen Gebinde lagern. Angebrochene Gebinde gut verschließen und zeitnah verbrauchen. Kontakt mit Luftfeuchtigkeit vermeiden. Im ungeöffneten Originalgebinde ist das Produkt 6 Monate haltbar. [ZU PRÜFEN: Bezug der Haltbarkeit – ab Herstellungsdatum?]",
+  "disposal": "Die Entsorgung muss gemäß den örtlichen Vorschriften erfolgen. Restentleerte Verpackungen können der Wiederverwertung zugeführt werden.",
+  "legal": [
+    "Diese Hinweise basieren auf unserem aktuellen Wissensstand und Erfahrungen, unter der Voraussetzung, dass unsere Produkte ordnungsgemäß gelagert und eingesetzt werden. Aufgrund unterschiedlicher Materialien und Bedingungen können wir keine Garantie für das Arbeitsergebnis übernehmen. Eine Haftung unsererseits besteht nur bei nachweislichem Vorsatz oder grober Fahrlässigkeit.",
+    "Der Anwender ist verantwortlich, die Produkte auf deren Eignung für den vorgesehenen Zweck zu prüfen. Die jeweils aktuelle Produktspezifikation sollte berücksichtigt werden. Änderungen sind vorbehalten. Eventuelle Schutzrechte Dritter sind zu beachten.",
+    "Für die Qualität unserer Produkte bürgen wir gemäß unseren Verkaufs- und Lieferbedingungen. Eine Garantie für den Anwendungserfolg wird nicht übernommen. Unsere technischen Datenblätter bieten eine unverbindliche Beratung und erfordern schriftliche Zustimmung für Zusicherungen, die darüber hinausgehen."
+  ],
+  "final_note": "Achten Sie bitte auf das neueste Produktdatenblatt als verbindliche Informationsquelle.",
+  "copyright_line": "Copyright BKM.MANNESMANN AG - Wideystraße 23 - 59174 Kamen - Germany - Phone: +49 (0) 2307 99 034 0 - www.bkm-mannesmann.de",
+  "copyright_line2": "All rights reserved. Reproduction only with our permission.",
+  "review": {
+    "open_points": [
+      "Produktbild fehlt: assets/images/products/mv.png (freigestelltes PNG mit Transparenz) wird nachgereicht.",
+      "Dichte: Die Vorlage nennt DIN 53479. Die Norm ist nach unserem Kenntnisstand zurückgezogen (Nachfolge DIN EN ISO 1183-1). Normbezug bestätigen oder aktualisieren.",
+      "Viskosität: Die Vorlage sagt nicht, ob sich 160 mPa·s auf die Mischung oder eine Einzelkomponente bezieht. Bei der Dichte steht der Bezug ausdrücklich dabei.",
+      "Verbrauch 30–50 kg/m³: Bezugsgröße des m³ fehlt (Mauerwerksvolumen?). Rechenprobe: bei 1,07 g/ml sind das 28–47 Liter Harz je m³, also rund 3–5 % Hohlraumanteil; ein Kombigebinde reicht für 0,5–0,8 m³.",
+      "Wirkaussagen ohne Kennwert oder Prüfzeugnis (P08): „Phthalatfrei“, „Alkalistabil“, „Verträglich mit Bewehrungsstahl“, „Geringe Volumenzunahme bei Feuchtigkeit“. Für „hart“, „kraftschlüssig“ und „Gute Haftung am Untergrund“ fehlen Druck- und Haftzugfestigkeit in der Tabelle.",
+      "„Geringe Volumenzunahme bei Feuchtigkeit“ steht unter Vorteile, ist aber eine technische Eigenschaft (Abschnitt 2, Block 4).",
+      "Fehlende Kennwerte der Gruppe Injektionsmittel als Markerzeilen geführt: Geruch, Konsistenz, VOC-Gehalt, Verarbeitungsmethode, Injektionsdruck, Reaktionszeit. Die Verarbeitungsmethode steht bisher nur im Hinweistext (Einkomponenten-Injektionsgerät).",
+      "Abschnitt 5 kennt keine eigene Produktgruppe für PU-Injektionsharze. Nicht als Zeile angelegt, weil die Gruppe auf Horizontalsperren zugeschnitten ist: pH-Wert, Wirkstoffgehalt, Bohrlochdurchmesser, Bohrlochabstand, Bohrtiefe, Durchfeuchtungsgrad. Die Anwendungstechnik entscheidet, welche davon geführt werden.",
+      "Anwendungsgebiete: geeignete Untergründe sowie innen oder außen fehlen. Der Ausschluss „fließendes Wasser“ ist vorhanden.",
+      "Lagerbedingungen: 6 Monate ohne Bezug (ab Herstellungsdatum?).",
+      "Artikelnummer 1131123-01 ist siebenstellig; BKM HZ250 Pro und BKM HZ-C führen fünf- bis sechsstellige Nummern (P12). Die Komponenten A und B haben keine eigene Nummer – bestätigen, dass sie nur als Kombigebinde lieferbar sind.",
+      "Hinweise stehen im Passiv („ist zu beurteilen“, „ist zu beachten“); Abschnitt 4.1 verlangt die du-Form. Wortlaut der Vorlage belassen, Entscheidung bei der Redaktion.",
+      "Untertitel „PU-Injektionsharz zur Mauerwerksverfestigung“ bricht im Kopf auf zwei Zeilen um; Abschnitt 2 sieht maximal eine Zeile vor. Wortlaut der Vorlage belassen."
+    ],
+    "changes": [
+      "Wortlaut der Vorlage unverändert übernommen: Untertitel, Beschreibung (293 Zeichen, ungekürzt), fünf Vorteile, fünf Eigenschaften, Kennwerte in Bezeichnung und Reihenfolge, Anwendungsgebiete, Hinweise, Lagerbedingungen.",
+      "Fixbausteine auf den freigegebenen Wortlaut zurückgeführt. Die Vorlage wich ab: „unseren Erfahrungen“ statt „Erfahrungen“, „dafür verantwortlich“ statt „verantwortlich“ und im Schluss-Hinweis „Beachte bitte“ statt „Achten Sie bitte auf“. Die Entsorgung war bereits wortgleich.",
+      "Schreibweise nach Abschnitt 4.2: „30 – 50 kg / m³“ zu „30–50 kg/m³“. Sonst keine Eingriffe in Werte.",
+      "Gebinde: Die Unterpunkte A-Komponente und B-Komponente stehen in derselben Zeile wie das Kombigebinde, weil der Gebindeblock je Eintrag eine Artikelnummer verlangt und die Vorlage nur eine nennt.",
+      "Absätze in Anwendungsgebieten und Hinweisen zu je einem Fließtext zusammengezogen; Verweissatz und Sicherheitsdatenblatt-Satz stehen in den dafür vorgesehenen Feldern.",
+      "Produktlinie PRO LINE gesetzt (kein Namensbestandteil Novu). Kopfzeile „Entwurf“ der Vorlage entfällt; der Kopf trägt das Erstelldatum dieser Datei, keine Revision.",
+      "Sechs Markerzeilen für fehlende Kennwerte auf Seite 2 ergänzt; der Umbruch liegt nach den Verarbeitungswerten der Vorlage."
+    ],
+    "protocol": "P01 alle Kennwerte mit Einheit; g/ml bei der Dichte fachlich zulässig, die übrigen Blätter führen g/cm³ · P02 Verbrauch gegen Gebinde gerechnet, siehe offene Punkte; Reichweite in der Vorlage nicht angegeben · P03 entfällt · P04 Mischungsverhältnis 1:1 nach Gewicht passt zu 12,5 kg + 12,5 kg · P05/P06 entfallen, keine Bohrloch- oder Tabellenwerte · P07 offen: DIN 53479 · P08 offen: vier Wirkaussagen ohne Nachweis · P09 bestanden: Verarbeitungszeit ca. 20 Minuten und Zwischenreinigung innerhalb von 20 Minuten stimmen überein; Lagerung bis +25 °C, Verarbeitung bis ca. +35 °C widersprechen sich nicht · P10 offen: Aushärtezeit fehlt, Zeitkette nicht prüfbar · P11 kein Systemprodukt verwiesen · P12 offen: Stellenzahl der Artikelnummer.",
+    "continuation_after": 3
+  },
+  "review_page_count": 2
+}
