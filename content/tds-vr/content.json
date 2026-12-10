@@ -1,8 +1,8 @@
 {
-  "title": "Technisches Datenblatt – BKM VR Vorreiniger",
-  "product_name": "BKM VR Vorreiniger",
+  "title": "Technisches Datenblatt – BKM VR",
+  "product_name": "BKM VR",
   "product_subtitle": "Vorreiniger für kondensationsgefährdete Innenflächen",
-  "product_short": "Spezialreiniger",
+  "product_short": "Vorreiniger",
   "product_line": "PRO LINE",
   "line_badge": "../../assets/images/badge-proline.png",
   "product_image": "../../assets/images/products/vr.png",
@@ -10,7 +10,7 @@
   "logo": "../../assets/images/logos/logo-deepgreen-green.png",
   "keyvisual": "../../assets/images/keyvisual-on-light.png",
   "created_date": "10.12.2026",
-  "description": "BKM VR Vorreiniger ist ein gebrauchsfertiger Spezialreiniger zur Entfernung von Verunreinigungen auf unterschiedlichen Oberflächen. Das Produkt dient insbesondere der Vorbereitung des Untergrundes für eine anschließende Beschichtung mit BKM AKB Anti-Kondensationsbeschichtung.",
+  "description": "BKM VR Vorreiniger ist ein gebrauchsfertiger Spezialreiniger zur Entfernung von Verunreinigungen auf unterschiedlichen Oberflächen. Er eignet sich sowohl für leichte als auch für stärkere Verunreinigungen. Das Produkt dient insbesondere der Vorbereitung des Untergrundes für eine anschließende Beschichtung mit BKM AKB Anti-Kondensationsbeschichtung.",
   "advantages": [
     "Einfache Verarbeitung",
     "Kurze Einwirkzeit",
@@ -103,12 +103,12 @@
       "Anwendungsgebiete nennen Tapeten einschließlich Textiltapeten. Die Hinweise verlangen danach Abwaschen mit klarem Wasser und Schwamm — Verträglichkeit mit Tapeten bitte fachlich bestätigen.",
       "Anzahl der Aufträge „1–2“ neben „mehrmalige Anwendung möglich“ — Obergrenze bitte bestätigen.",
       "P11: BKM AKB Anti-Kondensationsbeschichtung ist im Repository noch nicht als Datenblatt geführt — Produktname bitte bestätigen.",
-      "Der Untertitel vom Etikett läuft im Kopf über zwei Zeilen; Abschnitt 2 sieht maximal eine Zeile vor. Bitte freigeben oder eine kürzere Fassung festlegen."
+      "Der Untertitel vom Etikett läuft im Kopf über zwei Zeilen; Abschnitt 2 sieht maximal eine Zeile vor. Bitte freigeben oder eine kürzere Fassung festlegen.",
+      "Namensführung nach Abschnitt 3: Kopf „BKM VR“, Fließtext „BKM VR Vorreiniger“. Bitte entscheiden, ob der Fließtext auf „BKM VR“ vereinheitlicht wird."
     ],
     "changes": [
-      "Wortlaut der Vorlage unverändert übernommen: fünf Vorteile, fünf Eigenschaften, Technische Daten in Reihenfolge und Bezeichnung der Vorlage, Anwendungsgebiete, Hinweise, Gebinde und Lagerbedingungen.",
-      "Beschreibung von 350 auf 276 Zeichen gekürzt: Der Satz „Er eignet sich sowohl für leichte als auch für stärkere Verunreinigungen.“ entfällt, weil der zweizeilige Etikett-Untertitel den Kopf sonst überlaufen lässt. Der Inhalt steht sinngemäß in den Hinweisen und unter Anzahl der Aufträge.",
-      "Produktlinie Pro Line, da der Name nicht den Bestandteil Novu trägt. Produktname im Kopf wie in der Vorlage „BKM VR Vorreiniger“. Untertitel auf Wunsch vom Produktetikett übernommen: „Vorreiniger für kondensationsgefährdete Innenflächen“ statt „Gebrauchsfertiger Spezialreiniger“ aus der Vorlage. Die abweichenden Vorteile auf dem Etikett sind nicht übernommen, Grundlage ist der Entwurf.",
+      "Wortlaut der Vorlage unverändert übernommen: Beschreibung (350 Zeichen, unter der Grenze von 360), fünf Vorteile, fünf Eigenschaften, Technische Daten in Reihenfolge und Bezeichnung der Vorlage, Anwendungsgebiete, Hinweise, Gebinde und Lagerbedingungen.",
+      "Produktlinie Pro Line, da der Name nicht den Bestandteil Novu trägt. Produktname im Kopf auf Wunsch „BKM VR“ wie auf dem Etikett; der Fließtext behält den Wortlaut der Vorlage „BKM VR Vorreiniger“. Untertitel auf Wunsch vom Produktetikett übernommen: „Vorreiniger für kondensationsgefährdete Innenflächen“ statt „Gebrauchsfertiger Spezialreiniger“ aus der Vorlage. Die abweichenden Vorteile auf dem Etikett sind nicht übernommen, Grundlage ist der Entwurf.",
       "Eigenschaft „Mit Wasser abwaschbar“ ist eher ein Verarbeitungshinweis als eine technische Eigenschaft (Abschnitt 2, Block 4); im Wortlaut belassen, Entscheidung bei der Redaktion. „Farblos“ steht zugleich in den Technischen Daten.",
       "Hinweise in unpersönlicher Form („ist … abzuwaschen“, „sollte … geprüft werden“) belassen, obwohl Abschnitt 4.1 die du-Form verlangt. Vorschlag: „Wasche die behandelte Oberfläche … ab“, „Prüfe die Materialverträglichkeit …“.",
       "Fixbausteine auf den freigegebenen Wortlaut zurückgeführt: Die Vorlage schreibt in den rechtlichen Hinweisen „und unseren Erfahrungen“ sowie „dafür verantwortlich“ und im Schluss-Hinweis die du-Form „Beachte bitte …“.",
