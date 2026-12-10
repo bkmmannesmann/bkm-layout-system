@@ -1,0 +1,183 @@
+{
+  "$comment": "Inhalt woertlich uebernommen aus dem gelieferten Entwurf VA_Entwurf_BKM_VR.docx. Struktur kopiert von content/anleitung-novuprotect/ - strukturell naechste Referenz: Oberflaechenbehandlung im Innenbereich in Auftraegen. Nicht umformuliert. Eingriffe, die das Layout verlangt: (1) Die Rubrik ANLEITUNG steht im Entwurf als ein Block, hier auf zwei Seiten. (2) Die beiden Verbrauchszeilen stehen als Tabelle, der Folgesatz zur Flaeche je Liter als Tabellennotiz; Wortlaut unveraendert. (3) Die Einzelanweisungen unter Untergrund und Auftragen stehen als bullets; Wortlaut je Satz unveraendert. (4) Die Zwischenueberschrift 'Auftragen' unter 'Verarbeitung' steht als 'Verarbeitung · Auftragen'. Kein Profi-Tipp: der Entwurf enthaelt keinen. Drei Bilder geliefert und im Text verortet; alle drei KI-generiert, mit Vermerk AI GENERATED unten links gestempelt (15 mm bei 85 mm Bildbreite) und im Register eingetragen. Ein viertes, quadratisches Motiv (Abwaschen im Wohnraum) ist nicht gesetzt: Abbildungen stehen im Format 16:9, und das Titelbild ist ueber content.json nicht waehlbar.",
+  "title": "BKM VR – Verarbeitungsanleitung",
+  "product_name": "BKM VR",
+  "product_line": "PRO LINE",
+  "document_rubrik": "Verarbeitungsanleitung",
+  "created_date": "10.12.2026",
+  "source_pdf": "VA_Entwurf_BKM_VR",
+  "page_number_start": 2,
+  "page_total": 5,
+  "cover": {
+    "headline": "VERARBEITUNGS-<br>ANLEITUNG",
+    "subheadline": "Zur gezielten Oberflächenreinigung.",
+    "intro_text": "BKM VR – Vorreiniger",
+    "hero_image_alt": "BKM VR Verarbeitungsanleitung"
+  },
+  "pages": [
+    {
+      "type": "vorbereitung",
+      "running_head": "BKM VR",
+      "scope": {
+        "title": "Anwendungsbereich",
+        "icon": "table",
+        "body": "BKM VR Vorreiniger dient zur Reinigung leicht und stärker verunreinigter Oberflächen im Innenbereich. Das Produkt eignet sich insbesondere zur Vorbereitung kondensationsgefährdeter Flächen für die anschließende Beschichtung mit der BKM AKB Anti-Kondensationsbeschichtung.",
+        "suitable": [
+          "Mauerwerk",
+          "Mineralische Putze",
+          "Beton",
+          "Tapeten und Textiltapeten",
+          "Metall"
+        ],
+        "unsuitable": [
+          "Gipsputze",
+          "Unbeschichtete Gipskartonplatten"
+        ]
+      },
+      "advantages": [
+        {
+          "icon": "check-circle",
+          "claim": "Sofort einsatzbereit",
+          "detail": "Gebrauchsfertig ohne Anmischen oder Verdünnen."
+        },
+        {
+          "icon": "target",
+          "claim": "Hohe Reinigungsleistung",
+          "detail": "Auch bei stärkeren Verunreinigungen einsetzbar."
+        },
+        {
+          "icon": "drop",
+          "claim": "Leicht abwaschbar",
+          "detail": "Die Reinigung erfolgt einfach mit klarem Wasser."
+        }
+      ],
+      "workplace": {
+        "title": "Arbeitsplatz Vorbereitung",
+        "icon": "clipboard-text",
+        "steps": [
+          "Decke angrenzende Bauteile, Böden und Oberflächen sorgfältig ab.",
+          "Prüfe die Fläche auf Ausmaß und Ursache der Verunreinigung.",
+          "Sorge für ausreichende Belüftung.",
+          "Lege Werkzeuge und Schutzmaterial bereit."
+        ]
+      },
+      "tools": {
+        "title": "Für die Anwendung brauchst du",
+        "items": [
+          "Sprühgerät oder Schwamm",
+          "Reinigungstuch",
+          "Klares Wasser",
+          "Abdeckmaterial"
+        ]
+      },
+      "safety": {
+        "title": "Für deine eigene<br>Sicherheit",
+        "items": [
+          "Schutzbrille",
+          "Schutzhandschuhe",
+          "Schutzkleidung",
+          "Mundschutz"
+        ]
+      }
+    },
+    {
+      "type": "anleitung",
+      "running_head": "BKM VR",
+      "sections": [
+        {
+          "title": "Verbrauch planen",
+          "icon": "table",
+          "body": "Plane den Materialbedarf entsprechend der Verunreinigungsstärke.",
+          "table": {
+            "rows": [
+              ["Leichte Verunreinigung", "1 x ca. 150 ml/m²"],
+              ["Starke Verunreinigung", "2 x ca. 150 ml/m²"]
+            ],
+            "note": "Mit einem Liter kannst du bei einem Auftrag ca. 6,7 m² und bei zweimaligem Auftrag ca. 3,3 m² behandeln."
+          }
+        },
+        {
+          "title": "Untergrund",
+          "icon": "stack",
+          "body": "Der Untergrund muss fest, tragfähig und frei von losen Bestandteilen sein.",
+          "bullets": [
+            "Prüfe die Materialverträglichkeit vor der Anwendung an einer unauffälligen Stelle.",
+            "Trage dazu etwas Vorreiniger auf, lasse ihn mindestens 15 Minuten einwirken und wische die Stelle anschließend mit klarem Wasser ab.",
+            "Kontrolliere nach dem Trocknen, ob Verfärbungen oder Veränderungen an der Oberfläche erkennbar sind."
+          ]
+        },
+        {
+          "title": "Verarbeitung · Auftragen",
+          "icon": "hammer",
+          "body": "BKM VR Vorreiniger ist gebrauchsfertig. Schüttle das Gebinde vor der Anwendung kurz durch. Die Verarbeitungs- und Umgebungstemperatur muss mindestens +8 °C betragen.",
+          "bullets": [
+            "Trage das Produkt mit einem Schwamm oder Sprühgerät auf die betroffene Oberfläche auf. Achte dabei auf gleichmäßigen Materialauftrag.",
+            "Je nach Saugfähigkeit des Untergrundes und den Umgebungsbedingungen beträgt die Einwirkzeit mindestens 15 und maximal 30 Minuten. Achte darauf, dass der Vorreiniger während dieser Zeit nicht antrocknet."
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "caption": "Vorreiniger mit dem Sprühgerät auftragen",
+          "image": "../../uploads/bkm-vr-vorreiniger-aufspruehen.webp"
+        },
+        {
+          "caption": "Einwirkzeit 15 bis 30 Minuten",
+          "image": "../../uploads/bkm-vr-einwirkzeit.webp"
+        }
+      ]
+    },
+    {
+      "type": "anleitung",
+      "running_head": "BKM VR",
+      "sections": [
+        {
+          "title": "Bei leichter Verunreinigung",
+          "icon": "drop",
+          "body": "Lasse den Vorreiniger mindestens 15 Minuten einwirken. Reinige die Oberfläche gründlich mit klarem Wasser und einem angefeuchteten Schwamm oder Tuch, bevor der Vorreiniger trocknet."
+        },
+        {
+          "title": "Bei stärkerer Verunreinigung",
+          "icon": "hammer",
+          "body": "Lasse den Vorreiniger mindestens 15 Minuten einwirken. Bei Bedarf kannst du hartnäckige Verunreinigungen mechanisch, z. B. mit einem Spachtel oder grobem Schleifpapier, im feuchten Zustand lösen, bevor der Vorreiniger trocknet. Wasche die Oberfläche anschließend mit klarem Wasser und einem Schwamm ab. Wiederhole bei Bedarf die gesamte Anwendung."
+        },
+        {
+          "title": "Trocknen lassen",
+          "icon": "warning",
+          "body": "Lasse den Untergrund nach der Reinigung ausreichend trocknen, bevor du die BKM AKB Anti-Kondensationsbeschichtung aufträgst. Die erforderliche Trocknungszeit richtet sich nach der Saugfähigkeit des Untergrundes, Umgebungstemperatur, Luftfeuchtigkeit und der Luftzirkulation."
+        }
+      ],
+      "figures": [
+        {
+          "caption": "Oberfläche mit klarem Wasser abwaschen",
+          "image": "../../uploads/bkm-vr-abwaschen.webp"
+        }
+      ]
+    },
+    {
+      "type": "nacharbeit",
+      "running_head": "BKM VR",
+      "headline": "Abschluss und Reinigung",
+      "icon": "check-circle",
+      "steps": [
+        "Kontrolliere die behandelte Fläche auf noch sichtbare Verunreinigungen.",
+        "Reinige die Werkzeuge direkt nach Gebrauch mit Wasser.",
+        "Entferne das Abdeckmaterial und säubere den Arbeitsbereich.",
+        "Entsorge verunreinigte Reinigungsmaterialien, Produktreste und Verpackungen sachgerecht."
+      ],
+      "created_date": "10.12.2026",
+      "copyright": "Copyright BKM.MANNESMANN AG · Wideystraße 23 · 59174 Kamen · Germany · Phone: +49 (0) 2307-99034-0 · www.bkm-mannesmann.de · All rights reserved. Reproduction only with our permission."
+    }
+  ],
+  "review": {
+    "abgleich": "Keine freigegebene Vorlage. Diese Fassung stammt aus einem Entwurf und ist fachlich nicht gegengelesen.",
+    "korrekturen": [],
+    "eingriffe": [
+      "Die Rubrik Anleitung steht im Entwurf als ein Block, hier auf zwei Seiten.",
+      "Die beiden Verbrauchszeilen stehen als Tabelle, der Satz zur Fläche je Liter als Notiz darunter.",
+      "Die Einzelanweisungen unter Untergrund und Auftragen stehen als Liste. Wortlaut je Satz unverändert.",
+      "Drei gelieferte Motive sind KI-generiert und tragen den Vermerk AI GENERATED unten links. Ein viertes, quadratisches Motiv ist nicht gesetzt."
+    ],
+    "protokoll": "Entwurfsfassung, fachlich noch nicht freigegeben. Zu klären: (1) Spachtel und grobes Schleifpapier werden bei stärkerer Verunreinigung genannt, fehlen aber in der Liste „Für die Anwendung brauchst du“. (2) Der Entwurf verweist weder auf das Sicherheitsdatenblatt noch auf Lagerung von Restmaterial. (3) Verbrauch „Starke Verunreinigung“, Anwendungsbereich „stärker verunreinigt“ – zwei Begriffe für dieselbe Stufe."
+  }
+}
