@@ -149,6 +149,14 @@ def pruefe_cover(cover):
             f"cover.subheadline hat {len(sub)} Zeichen, hoechstens {SUB_MAX} "
             f"passen in zwei Zeilen. Text kuerzen, nicht die Spalte "
             f"verbreitern - type_scale.cover.subheadline.max_lines.")
+    foto = cover.get("hero_image_path")
+    if foto is not None:
+        if not re.match(r"^\.\./\.\./(assets|uploads)/.+\.(png|jpg|svg|webp)$", foto):
+            fehler.append(
+                f"cover.hero_image_path {foto!r}: erwartet ../../uploads/... "
+                f"oder ../../assets/..., relativ zu templates/cover/.")
+        elif not (ROOT_DIR / "templates" / "cover" / foto).resolve().is_file():
+            fehler.append(f"cover.hero_image_path zeigt ins Leere: {foto}")
     return fehler
 
 

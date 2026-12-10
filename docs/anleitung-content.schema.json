@@ -150,6 +150,10 @@
         },
         "hero_image_alt": {
           "type": "string"
+        },
+        "hero_image_path": {
+          "$ref": "#/$defs/asset",
+          "description": "Titelfoto des Produkts. Füllt die Fläche unter dem Farbkasten, 210 × 179,5 mm, object-fit: cover. Vorher auf dieses Seitenverhältnis zuschneiden, sonst schneidet der Bau die Ränder und mit ihnen den Vermerk AI GENERATED ab. KI-Motive werden mit --druckbreite 210 gestempelt. Fehlt das Feld, steht das Standardmotiv uploads/cover-hero-standard.jpg."
         }
       }
     },

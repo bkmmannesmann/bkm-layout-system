@@ -62,6 +62,24 @@ ihr Produkt.
 
 Fehlt der Block, entsteht nur der Innenteil, und der Bau sagt das.
 
+**Titelfoto.** Liegt zum Produkt ein Foto vor, steht es auf dem Titel:
+`cover.hero_image_path`, relativ zu `templates/cover/`. Ohne Eintrag bleibt
+das Standardmotiv `uploads/cover-hero-standard.jpg`.
+
+```json
+"cover": {
+  "hero_image_path": "../../uploads/bkm-vr-titel.webp"
+}
+```
+
+Die Fläche misst 210 × 179,5 mm und wird mit `object-fit: cover` gefüllt.
+Das Foto wird **vorher** auf dieses Seitenverhältnis zugeschnitten
+(2000 × 1710 px), nicht dem Bau überlassen: Der schneidet mittig, und mit
+dem Rand verschwindet der Vermerk „AI GENERATED". Ein KI-Motiv wird für die
+volle Seitenbreite gestempelt, `--druckbreite 210`, in der unteren Ecke, die
+das Keyvisual nicht überdeckt. `validate_anleitung.py` prüft, dass die Datei
+vorliegt.
+
 **Die Subheadline läuft höchstens zwei Zeilen** (`type_scale.cover.
 subheadline.max_lines`). Wird die Grenze gerissen, ist der Text zu kürzen —
 nicht die Spalte zu verbreitern und nicht die Größe zu senken. Gemessen

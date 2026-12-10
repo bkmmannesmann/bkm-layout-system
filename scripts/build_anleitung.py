@@ -39,7 +39,7 @@ SKIP_KEYS = (
     # Traegt keinen Lesetext: $comment erklaert die Datei, hero_image_alt
     # steht als Alt-Text am Titelfoto und erscheint nur, wenn das Bild
     # fehlt - dann meldet check_bildverweise es ohnehin.
-    "$comment", "hero_image_alt",
+    "$comment", "hero_image_alt", "hero_image_path",
 )
 
 

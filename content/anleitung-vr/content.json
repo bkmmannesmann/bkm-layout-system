@@ -1,5 +1,5 @@
 {
-  "$comment": "Inhalt woertlich uebernommen aus dem gelieferten Entwurf VA_Entwurf_BKM_VR.docx. Struktur kopiert von content/anleitung-novuprotect/ - strukturell naechste Referenz: Oberflaechenbehandlung im Innenbereich in Auftraegen. Nicht umformuliert. Eingriffe, die das Layout verlangt: (1) Die Rubrik ANLEITUNG steht im Entwurf als ein Block, hier auf zwei Seiten. (2) Die beiden Verbrauchszeilen stehen als Tabelle, der Folgesatz zur Flaeche je Liter als Tabellennotiz; Wortlaut unveraendert. (3) Die Einzelanweisungen unter Untergrund und Auftragen stehen als bullets; Wortlaut je Satz unveraendert. (4) Die Zwischenueberschrift 'Auftragen' unter 'Verarbeitung' steht als 'Verarbeitung · Auftragen'. Kein Profi-Tipp: der Entwurf enthaelt keinen. Drei Bilder geliefert und im Text verortet; alle drei KI-generiert, mit Vermerk AI GENERATED unten links gestempelt (15 mm bei 85 mm Bildbreite) und im Register eingetragen. Ein viertes, quadratisches Motiv (Abwaschen im Wohnraum) ist nicht gesetzt: Abbildungen stehen im Format 16:9, und das Titelbild ist ueber content.json nicht waehlbar.",
+  "$comment": "Inhalt woertlich uebernommen aus dem gelieferten Entwurf VA_Entwurf_BKM_VR.docx. Struktur kopiert von content/anleitung-novuprotect/ - strukturell naechste Referenz: Oberflaechenbehandlung im Innenbereich in Auftraegen. Nicht umformuliert. Eingriffe, die das Layout verlangt: (1) Die Rubrik ANLEITUNG steht im Entwurf als ein Block, hier auf zwei Seiten. (2) Die beiden Verbrauchszeilen stehen als Tabelle, der Folgesatz zur Flaeche je Liter als Tabellennotiz; Wortlaut unveraendert. (3) Die Einzelanweisungen unter Untergrund und Auftragen stehen als bullets; Wortlaut je Satz unveraendert. (4) Die Zwischenueberschrift 'Auftragen' unter 'Verarbeitung' steht als 'Verarbeitung · Auftragen'. Kein Profi-Tipp: der Entwurf enthaelt keinen. Drei Bilder geliefert und im Text verortet; alle drei KI-generiert, mit Vermerk AI GENERATED unten links gestempelt (15 mm bei 85 mm Bildbreite) und im Register eingetragen. Das vierte, quadratische Motiv (Abwaschen im Wohnraum) steht als Titelfoto, auf 2000 x 1710 px zugeschnitten und fuer 210 mm Druckbreite gestempelt.",
   "title": "BKM VR – Verarbeitungsanleitung",
   "product_name": "BKM VR",
   "product_line": "PRO LINE",
@@ -12,7 +12,8 @@
     "headline": "VERARBEITUNGS-<br>ANLEITUNG",
     "subheadline": "Zur gezielten Oberflächenreinigung.",
     "intro_text": "BKM VR – Vorreiniger",
-    "hero_image_alt": "BKM VR Verarbeitungsanleitung"
+    "hero_image_alt": "BKM VR Vorreiniger: Abwaschen der Wandfläche",
+    "hero_image_path": "../../uploads/bkm-vr-titel.webp"
   },
   "pages": [
     {
@@ -90,8 +91,14 @@
           "body": "Plane den Materialbedarf entsprechend der Verunreinigungsstärke.",
           "table": {
             "rows": [
-              ["Leichte Verunreinigung", "1 x ca. 150 ml/m²"],
-              ["Starke Verunreinigung", "2 x ca. 150 ml/m²"]
+              [
+                "Leichte Verunreinigung",
+                "1 x ca. 150 ml/m²"
+              ],
+              [
+                "Starke Verunreinigung",
+                "2 x ca. 150 ml/m²"
+              ]
             ],
             "note": "Mit einem Liter kannst du bei einem Auftrag ca. 6,7 m² und bei zweimaligem Auftrag ca. 3,3 m² behandeln."
           }
@@ -176,7 +183,7 @@
       "Die Rubrik Anleitung steht im Entwurf als ein Block, hier auf zwei Seiten.",
       "Die beiden Verbrauchszeilen stehen als Tabelle, der Satz zur Fläche je Liter als Notiz darunter.",
       "Die Einzelanweisungen unter Untergrund und Auftragen stehen als Liste. Wortlaut je Satz unverändert.",
-      "Drei gelieferte Motive sind KI-generiert und tragen den Vermerk AI GENERATED unten links. Ein viertes, quadratisches Motiv ist nicht gesetzt."
+      "Vier gelieferte Motive sind KI-generiert und tragen den Vermerk AI GENERATED. Das quadratische steht als Titelfoto, auf das Seitenverhältnis der Titelfläche zugeschnitten."
     ],
     "protokoll": "Entwurfsfassung, fachlich noch nicht freigegeben. Zu klären: (1) Spachtel und grobes Schleifpapier werden bei stärkerer Verunreinigung genannt, fehlen aber in der Liste „Für die Anwendung brauchst du“. (2) Der Entwurf verweist weder auf das Sicherheitsdatenblatt noch auf Lagerung von Restmaterial. (3) Verbrauch „Starke Verunreinigung“, Anwendungsbereich „stärker verunreinigt“ – zwei Begriffe für dieselbe Stufe."
   }
