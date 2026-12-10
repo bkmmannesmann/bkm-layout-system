@@ -1,0 +1,179 @@
+/* Produkttest – Satz im BKM-Design.
+   Schriften und Farben aus design-system/, Vokabular angelehnt an templates/tds/.
+   Fließender Satz über beliebig viele Seiten, Grundschrift 12 px. */
+
+:root {
+  --pt-deep: #1c4b42;
+  --pt-transition: #287d4b;
+  --pt-pure: #4daf46;
+  --pt-lime: #b4e717;
+  --pt-stone: #494949;
+  --pt-sand: #f6f5f2;
+  --pt-hairline: #e3e1dc;
+  --pt-rule: #d9d7d3;
+  --pt-muted: #8a8a8a;
+  --pt-marker-bg: #f0fad4;
+  --pt-axis: 18mm;
+  --pt-radius: 3px;
+}
+
+@page {
+  size: A4;
+  margin: 26mm 18mm 24mm 18mm;
+  @top-left { content: element(runhead); vertical-align: bottom; padding-bottom: 6mm; }
+  @bottom-left { content: element(foot); vertical-align: top; padding-top: 5mm; }
+  @bottom-right {
+    content: counter(page) "/" counter(pages);
+    vertical-align: top; padding-top: 5mm;
+    font-family: 'BKM PDF Sans', Arial, sans-serif;
+    font-size: 9.5px; font-weight: 700; color: #1c4b42;
+  }
+}
+@page :first {
+  margin: 0 18mm 24mm 18mm;
+  @top-left { content: none; }
+}
+
+html { font-size: 12px; }
+body {
+  margin: 0;
+  font-family: var(--font-body), 'BKM PDF Sans', Arial, sans-serif;
+  font-size: 12px; line-height: 1.55; letter-spacing: -0.015em;
+  color: var(--pt-stone);
+}
+
+/* ---------- laufende Elemente ---------- */
+.runhead {
+  position: running(runhead);
+  display: flex; align-items: flex-end; justify-content: space-between;
+  border-bottom: 1px solid var(--pt-hairline); padding-bottom: 7px;
+  width: 174mm;
+}
+.runhead__doc {
+  font-family: var(--font-display), 'Unbounded', sans-serif;
+  font-weight: 900; font-size: 11px; line-height: 1.25;
+  letter-spacing: -0.025em; text-transform: uppercase; color: var(--pt-deep);
+}
+.runhead__meta { font-family: var(--font-body), Arial, sans-serif; font-weight: 400; font-size: 9px; text-transform: none; color: #8a8a8a; margin-top: 2px; letter-spacing: -0.015em; }
+.runhead__sub { font-size: 9.5px; color: #8a8a8a; white-space: nowrap; }
+
+.foot {
+  position: running(foot);
+  width: 150mm;
+  border-top: 1px solid var(--pt-deep); padding-top: 7px;
+  font-size: 9px; line-height: 1.35; letter-spacing: -0.01em; color: var(--pt-deep);
+}
+
+/* ---------- Kopf Seite 1 ---------- */
+.head {
+  margin: 0 -18mm;
+  padding: 18mm 18mm 0;
+  position: relative;
+  background: radial-gradient(circle at 100% 100%, #e3e1dc 0%, #ffffff 72%);
+}
+.head__row {
+  display: flex; align-items: flex-end; gap: 24px; margin-bottom: 26px;
+  padding-right: calc(21mm + 10px);
+}
+.head__logo { width: 42mm; height: auto; display: block; flex: none; }
+.head__doc {
+  flex: 1; border-bottom: 1px solid var(--pt-rule); padding-bottom: 5px;
+  font-family: var(--font-display), 'Unbounded', sans-serif;
+  font-weight: 900; font-size: 13px; line-height: 1.25; letter-spacing: -0.025em;
+  color: var(--pt-deep); text-align: right;
+}
+.head__meta { font-family: var(--font-body), Arial, sans-serif; font-weight: 400; font-size: 9px; color: #8a8a8a; margin-top: 2px; letter-spacing: -0.015em; }
+.head__keyvisual { position: absolute; top: 18mm; right: 0; width: 21mm; height: auto; }
+
+.head__main { display: flex; gap: 22px; align-items: flex-end; padding-right: calc(21mm + 10px); }
+.head__intro { flex: 1; min-width: 0; padding-bottom: 22px; }
+.head__photo { flex: none; width: 56mm; height: 74mm; margin-bottom: -10px; position: relative; z-index: 2; }
+.head__photo img { width: 56mm; height: 74mm; object-fit: cover; display: block; border-radius: var(--pt-radius); }
+
+.title {
+  margin: 0; font-family: var(--font-display), 'Unbounded', sans-serif;
+  font-weight: 900; font-size: 25px; line-height: 1.2; letter-spacing: -0.025em;
+  text-transform: uppercase; color: var(--pt-deep);
+}
+.kicker {
+  margin: 0 0 4px; font-family: var(--font-display), 'Unbounded', sans-serif;
+  font-weight: 900; font-size: 13px; letter-spacing: -0.025em; color: var(--pt-pure);
+}
+.lead { margin: 12px 0 16px; font-size: 12.5px; line-height: 1.55; color: var(--pt-deep); }
+
+.facts { display: flex; gap: 8px; }
+.facts__unit { background: var(--pt-deep); border-radius: var(--pt-radius); padding: 8px 14px; }
+.facts__unit strong { display: block; font-size: 12px; font-weight: 700; line-height: 1.3; color: var(--pt-lime); }
+.facts__unit span { display: block; font-size: 10.5px; line-height: 1.35; color: #fff; }
+
+.band { height: 30px; background: var(--pt-deep); margin: 0 -18mm 22px; position: relative; z-index: 1; }
+
+/* ---------- Abschnitte ---------- */
+.section-head { display: flex; align-items: center; gap: 9px; margin: 20px 0 9px; break-after: avoid; }
+.section-head:first-child { margin-top: 0; }
+.icon {
+  flex: none; width: 20px; height: 20px; border-radius: var(--pt-radius);
+  background: var(--pt-deep); display: flex; align-items: center; justify-content: center;
+}
+.icon svg { width: 13px; height: 13px; fill: var(--pt-lime); stroke: none; display: block; }
+h2 {
+  flex: 1; min-width: 0;
+  margin: 0; font-family: var(--font-display), 'Unbounded', sans-serif;
+  font-weight: 900; font-size: 13px; line-height: 1.25; letter-spacing: -0.025em;
+  text-transform: uppercase; color: var(--pt-deep);
+}
+h3 {
+  margin: 16px 0 6px; font-family: var(--font-display), 'Unbounded', sans-serif;
+  font-weight: 900; font-size: 11.5px; line-height: 1.3; letter-spacing: -0.025em;
+  color: var(--pt-pure); break-after: avoid;
+}
+h4 {
+  margin: 12px 0 4px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.02em;
+  text-transform: uppercase; color: var(--pt-deep); break-after: avoid;
+}
+p { margin: 0 0 6px; text-align: justify; hyphens: auto; hyphenate-character: "-"; orphans: 3; widows: 3; }
+p.accent { font-weight: 700; color: var(--pt-transition); }
+ul { margin: 0 0 8px; padding-left: 14px; line-height: 1.65; }
+
+.block { break-inside: avoid; }
+
+/* Parameter-Tabelle: Haarlinien, kein Zebra */
+table.data { width: 100%; border-collapse: collapse; margin: 4px 0 12px; break-inside: avoid; }
+table.data th {
+  width: 58%; padding: 4px 8px; border-bottom: 1px solid var(--pt-hairline);
+  text-align: left; vertical-align: top; font-size: 10.5px; font-weight: 700;
+  letter-spacing: 0.02em; text-transform: uppercase; color: var(--pt-deep);
+}
+table.data td { padding: 4px 8px; border-bottom: 1px solid var(--pt-hairline); vertical-align: top; font-size: 11.5px; color: var(--pt-stone); }
+table.data td.hl { font-weight: 700; color: var(--pt-deep); }
+
+/* Vergleichsmatrix: dunkler Kopf, Zebra */
+table.matrix {
+  width: 100%; border-collapse: separate; border-spacing: 0;
+  border-radius: var(--pt-radius); overflow: hidden; margin: 4px 0 12px; break-inside: avoid;
+}
+table.matrix th {
+  background: var(--pt-deep); color: #fff; font-weight: 700; padding: 5px 8px;
+  font-size: 9.5px; letter-spacing: 0.02em; text-align: left; text-transform: uppercase;
+}
+table.matrix td { padding: 4px 8px; font-size: 11px; line-height: 1.4; color: var(--pt-stone); vertical-align: top; }
+table.matrix td:first-child { font-weight: 700; color: var(--pt-deep); width: 36%; }
+table.matrix tbody tr:nth-child(even) { background: var(--pt-sand); }
+
+.marker { background: var(--pt-marker-bg); font-family: 'Courier New', monospace; font-size: 10px; padding: 1px 4px; color: var(--pt-deep); }
+
+/* Fotos */
+.figs { display: flex; gap: 10px; margin: 8px 0 14px; break-inside: avoid; }
+.fig { flex: 1; margin: 0; }
+.fig img { width: 100%; height: 70mm; object-fit: cover; display: block; border-radius: var(--pt-radius); }
+.figs--tall .fig img { height: 84mm; }
+.fig figcaption { margin-top: 5px; font-size: 9.5px; line-height: 1.4; color: var(--pt-muted); letter-spacing: -0.01em; }
+.fig figcaption b { color: var(--pt-deep); font-weight: 700; }
+
+/* Fazit-Kasten */
+.conclusion {
+  background: var(--pt-sand); border-left: 4px solid var(--pt-lime); border-radius: var(--pt-radius);
+  padding: 12px 16px 8px; margin: 6px 0 12px;
+}
+
+.facts-note { margin: 8px 0 0; font-size: 10px; }
