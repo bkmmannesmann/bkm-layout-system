@@ -1,0 +1,119 @@
+{
+  "title": "Technisches Datenblatt – BKM VR Vorreiniger",
+  "product_name": "BKM VR Vorreiniger",
+  "product_subtitle": "Gebrauchsfertiger Spezialreiniger",
+  "product_short": "Spezialreiniger",
+  "product_line": "PRO LINE",
+  "line_badge": "../../assets/images/badge-proline.png",
+  "product_image": "../../assets/images/products/vr.png",
+  "page_count": 3,
+  "logo": "../../assets/images/logos/logo-deepgreen-green.png",
+  "keyvisual": "../../assets/images/keyvisual-on-light.png",
+  "created_date": "10.12.2026",
+  "description": "BKM VR Vorreiniger ist ein gebrauchsfertiger Spezialreiniger zur Entfernung von Verunreinigungen auf unterschiedlichen Oberflächen. Er eignet sich sowohl für leichte als auch für stärkere Verunreinigungen. Das Produkt dient insbesondere der Vorbereitung des Untergrundes für eine anschließende Beschichtung mit BKM AKB Anti-Kondensationsbeschichtung.",
+  "advantages": [
+    "Einfache Verarbeitung",
+    "Kurze Einwirkzeit",
+    "Hohe Reinigungsleistung [ZU PRÜFEN: Wirkaussage ohne Nachweis]",
+    "Sehr ergiebig [ZU PRÜFEN: Wirkaussage ohne Nachweis]",
+    "Auch für größere Flächen geeignet"
+  ],
+  "properties": [
+    "Gebrauchsfertig",
+    "Farblos",
+    "Chlorfrei",
+    "Sprühfähig",
+    "Mit Wasser abwaschbar"
+  ],
+  "technical_data_page1": [
+    {
+      "parameter": "Farbe",
+      "value": "Farblos"
+    },
+    {
+      "parameter": "Konsistenz",
+      "value": "Flüssig"
+    },
+    {
+      "parameter": "pH-Wert",
+      "value": "ca. 6,5 bei 20 °C"
+    },
+    {
+      "parameter": "VOC-Gehalt",
+      "value": "< 0,1 Gew.-%"
+    },
+    {
+      "parameter": "Verbrauch je Auftrag",
+      "value": "ca. 150 ml/m²"
+    },
+    {
+      "parameter": "Gesamtverbrauch bei zweimaligem Auftrag",
+      "value": "ca. 300 ml/m²"
+    },
+    {
+      "parameter": "Anzahl der Aufträge",
+      "value": "1–2, je nach Stärke der Verunreinigung mehrmalige Anwendung möglich"
+    },
+    {
+      "parameter": "Einwirkzeit",
+      "value": "ca. 15 Minuten-30 Minuten [ZU PRÜFEN: „ca.“ widerspricht „mindestens 15 bis maximal 30 Minuten“ in den Hinweisen]"
+    },
+    {
+      "parameter": "Auftrag",
+      "value": "Schwamm, Sprühgerät"
+    },
+    {
+      "parameter": "Verarbeitungs- und Umgebungstemperatur",
+      "value": "ab +8 °C"
+    }
+  ],
+  "packaging": [
+    {
+      "size": "1 Liter Kanister",
+      "article_number": "934266-01"
+    },
+    {
+      "size": "5 Liter Kanister",
+      "article_number": "934269-01"
+    }
+  ],
+  "applications": "BKM VR Vorreiniger eignet sich zur Reinigung von Oberflächen im Innenbereich, insbesondere auf Beton, Mauerwerk, mineralischen Putzen sowie Tapeten einschließlich Textiltapeten. Typische Einsatzbereiche sind kondensationsgefährdete Oberflächen, die für eine anschließende Behandlung mit der BKM AKB Anti-Kondensationsbeschichtung vorbereitet werden. Nicht geeignet ist das Produkt für Gipsputze und unbeschichtete Gipskartonplatten.",
+  "manual_reference": "Für eine detaillierte Erklärung zur Verwendung des Produktes nutze bitte unsere separate Verarbeitungsanleitung.",
+  "notes": "Der Materialverbrauch hängt von der Saugfähigkeit des Untergrundes und der Stärke der Verunreinigung ab. Bei starken Verunreinigungen kann ein weiterer Auftrag erforderlich sein. Die Einwirkzeit beträgt je nach Saugfähigkeit des Untergrundes und den Umgebungsbedingungen mindestens 15 bis maximal 30 Minuten. Der Reiniger darf während dieser Zeit nicht antrocknen. Nach der Einwirkzeit ist die behandelte Oberfläche mit klarem Wasser und einem Schwamm abzuwaschen. Eine anschließende Beschichtung mit BKM AKB ist nach vollständiger Trocknung der gereinigten Oberfläche möglich. Die Trocknungszeit ist untergrund- und klimabedingt. Die Materialverträglichkeit auf empfindlichen Oberflächen sollte vor der Anwendung an einer unauffälligen Stelle geprüft werden.",
+  "sds_reference": "Gefahrenhinweise und Sicherheitsratschläge sind auf den Gebinden und im Sicherheitsdatenblatt zu finden. Das aktuelle Sicherheitsdatenblatt ist auf Anfrage erhältlich.",
+  "storage": "Frostfrei bei Temperaturen zwischen +5 °C und +25 °C lagern. Im ungeöffneten Originalgebinde ist das Produkt 12 Monate haltbar. [ZU PRÜFEN: Bezugspunkt der Haltbarkeit (z. B. ab Herstellungsdatum) und Umgang mit angebrochenen Gebinden fehlen]",
+  "disposal": "Die Entsorgung muss gemäß den örtlichen Vorschriften erfolgen. Restentleerte Verpackungen können der Wiederverwertung zugeführt werden.",
+  "legal": [
+    "Diese Hinweise basieren auf unserem aktuellen Wissensstand und Erfahrungen, unter der Voraussetzung, dass unsere Produkte ordnungsgemäß gelagert und eingesetzt werden. Aufgrund unterschiedlicher Materialien und Bedingungen können wir keine Garantie für das Arbeitsergebnis übernehmen. Eine Haftung unsererseits besteht nur bei nachweislichem Vorsatz oder grober Fahrlässigkeit.",
+    "Der Anwender ist verantwortlich, die Produkte auf deren Eignung für den vorgesehenen Zweck zu prüfen. Die jeweils aktuelle Produktspezifikation sollte berücksichtigt werden. Änderungen sind vorbehalten. Eventuelle Schutzrechte Dritter sind zu beachten.",
+    "Für die Qualität unserer Produkte bürgen wir gemäß unseren Verkaufs- und Lieferbedingungen. Eine Garantie für den Anwendungserfolg wird nicht übernommen. Unsere technischen Datenblätter bieten eine unverbindliche Beratung und erfordern schriftliche Zustimmung für Zusicherungen, die darüber hinausgehen."
+  ],
+  "final_note": "Achten Sie bitte auf das neueste Produktdatenblatt als verbindliche Informationsquelle.",
+  "copyright_line": "Copyright BKM.MANNESMANN AG - Wideystraße 23 - 59174 Kamen - Germany - Phone: +49 (0) 2307 99 034 0 - www.bkm-mannesmann.de",
+  "copyright_line2": "All rights reserved. Reproduction only with our permission.",
+  "review_page_count": 2,
+  "review": {
+    "continuation_after": 5,
+    "open_points": [
+      "Vorteile „Hohe Reinigungsleistung“ und „Sehr ergiebig“: Wirkaussagen ohne Nachweis. Rechnerisch reicht 1 Liter bei ca. 150 ml/m² für ca. 6,7 m², bei zweimaligem Auftrag für ca. 3,3 m² — „sehr ergiebig“ bitte belegen oder streichen.",
+      "Einwirkzeit: Tabelle nennt „ca. 15 Minuten-30 Minuten“, die Hinweise „mindestens 15 bis maximal 30 Minuten“. „ca.“ und feste Grenzen widersprechen sich; Schreibweise nach 4.2 wäre „15–30 Minuten“.",
+      "Lagerbedingungen: Bezugspunkt der 12 Monate Haltbarkeit (ab Herstellungsdatum?) und Umgang mit angebrochenen Gebinden fehlen.",
+      "Pflichtkennwerte: Für Reiniger gibt es keine Produktgruppe in Abschnitt 5. Basis bzw. Wirkstoff und Dichte fehlen in der Vorlage — bitte entscheiden, ob sie geführt werden. VOC-Gehalt ohne Bezugsnorm.",
+      "Verarbeitungstemperatur „ab +8 °C“ ohne Obergrenze und ohne Angabe zur Untergrundtemperatur — bitte bestätigen.",
+      "Anwendungsgebiete nennen Tapeten einschließlich Textiltapeten. Die Hinweise verlangen danach Abwaschen mit klarem Wasser und Schwamm — Verträglichkeit mit Tapeten bitte fachlich bestätigen.",
+      "Anzahl der Aufträge „1–2“ neben „mehrmalige Anwendung möglich“ — Obergrenze bitte bestätigen.",
+      "P11: BKM AKB Anti-Kondensationsbeschichtung ist im Repository noch nicht als Datenblatt geführt — Produktname bitte bestätigen."
+    ],
+    "changes": [
+      "Wortlaut der Vorlage unverändert übernommen: Beschreibung (350 Zeichen, unter der Grenze von 360), fünf Vorteile, fünf Eigenschaften, Technische Daten in Reihenfolge und Bezeichnung der Vorlage, Anwendungsgebiete, Hinweise, Gebinde und Lagerbedingungen.",
+      "Produktlinie Pro Line, da der Name nicht den Bestandteil Novu trägt. Produktname im Kopf wie in der Vorlage „BKM VR Vorreiniger“, Untertitel „Gebrauchsfertiger Spezialreiniger“. Das Etikett auf dem Produktbild nennt abweichend „Vorreiniger für kondensationsgefährdete Innenflächen“ und andere Vorteile — nicht übernommen, Grundlage ist der Entwurf.",
+      "Eigenschaft „Mit Wasser abwaschbar“ ist eher ein Verarbeitungshinweis als eine technische Eigenschaft (Abschnitt 2, Block 4); im Wortlaut belassen, Entscheidung bei der Redaktion. „Farblos“ steht zugleich in den Technischen Daten.",
+      "Hinweise in unpersönlicher Form („ist … abzuwaschen“, „sollte … geprüft werden“) belassen, obwohl Abschnitt 4.1 die du-Form verlangt. Vorschlag: „Wasche die behandelte Oberfläche … ab“, „Prüfe die Materialverträglichkeit …“.",
+      "Fixbausteine auf den freigegebenen Wortlaut zurückgeführt: Die Vorlage schreibt in den rechtlichen Hinweisen „und unseren Erfahrungen“ sowie „dafür verantwortlich“ und im Schluss-Hinweis die du-Form „Beachte bitte …“.",
+      "Der Verweissatz auf die Verarbeitungsanleitung steht als eigenes Feld am Ende der Anwendungsgebiete, der Sicherheitsdatenblatt-Satz als eigenes Feld am Ende der Hinweise.",
+      "Die Vorlage trägt kein Ausgabedatum; der Kopf trägt das Erstelldatum dieser Datei. Eine Revisionsnummer wird nicht geführt.",
+      "Produktbild aus dem gelieferten Kanister-Rendering (5 Liter). Der Vermerk „AI created“ auf dem Etikettmotiv bleibt unverändert sichtbar."
+    ],
+    "protocol": "P01 Einheiten vorhanden; Einwirkzeit-Schreibweise offen · P02 1 Liter ≈ 6,7 m² bzw. 3,3 m² bei zwei Aufträgen, 5 Liter ≈ 33 m² bzw. 16,7 m² — rechnerisch schlüssig, Vorteil „Sehr ergiebig“ nicht belegt · P03/P04/P05 entfallen · P06 entfällt, keine Verbrauchsreihe · P07 keine Normen genannt; VOC ohne Bezugsnorm · P08 „Hohe Reinigungsleistung“ und „Sehr ergiebig“ ohne Nachweis · P09 Einwirkzeit zwischen Tabelle und Hinweisen uneinheitlich; Temperatur nur in der Tabelle · P10 entfällt · P11 BKM AKB verwiesen, Bestätigung offen · P12 beide Artikelnummern sechsstellig mit Suffix -01, Format konsistent."
+  }
+}
