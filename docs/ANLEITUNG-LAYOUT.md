@@ -68,7 +68,7 @@ das Standardmotiv `uploads/cover-hero-standard.jpg`.
 
 ```json
 "cover": {
-  "hero_image_path": "../../uploads/bkm-vr-titel.webp"
+  "hero_image_path": "../../uploads/bkm-vr-titel.jpg"
 }
 ```
 
@@ -79,6 +79,11 @@ dem Rand verschwindet der Vermerk „AI GENERATED". Ein KI-Motiv wird für die
 volle Seitenbreite gestempelt, `--druckbreite 210`, in der unteren Ecke, die
 das Keyvisual nicht überdeckt. `validate_anleitung.py` prüft, dass die Datei
 vorliegt.
+
+**Fotos als JPEG, nicht als WebP.** WeasyPrint bettet WebP verlustfrei als
+PNG ein, 2 bis 4 MB je Motiv; JPEG übernimmt es unverändert. Mit vier
+WebP-Fotos lag BKM VR bei 11,6 MB, als JPEG darunter. Abbildungen im
+Innenteil stehen 85 mm breit; 1400 px ergeben dort rund 420 dpi.
 
 **Die Subheadline läuft höchstens zwei Zeilen** (`type_scale.cover.
 subheadline.max_lines`). Wird die Grenze gerissen, ist der Text zu kürzen —

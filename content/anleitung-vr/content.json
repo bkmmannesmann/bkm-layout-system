@@ -13,7 +13,7 @@
     "subheadline": "Zur gezielten Oberflächenreinigung.",
     "intro_text": "BKM VR – Vorreiniger",
     "hero_image_alt": "BKM VR Vorreiniger: Abwaschen der Wandfläche",
-    "hero_image_path": "../../uploads/bkm-vr-titel.webp"
+    "hero_image_path": "../../uploads/bkm-vr-titel.jpg"
   },
   "pages": [
     {
@@ -126,11 +126,11 @@
       "figures": [
         {
           "caption": "Vorreiniger mit dem Sprühgerät auftragen",
-          "image": "../../uploads/bkm-vr-vorreiniger-aufspruehen.webp"
+          "image": "../../uploads/bkm-vr-vorreiniger-aufspruehen.jpg"
         },
         {
           "caption": "Einwirkzeit 15 bis 30 Minuten",
-          "image": "../../uploads/bkm-vr-einwirkzeit.webp"
+          "image": "../../uploads/bkm-vr-einwirkzeit.jpg"
         }
       ]
     },
@@ -157,7 +157,7 @@
       "figures": [
         {
           "caption": "Oberfläche mit klarem Wasser abwaschen",
-          "image": "../../uploads/bkm-vr-abwaschen.webp"
+          "image": "../../uploads/bkm-vr-abwaschen.jpg"
         }
       ]
     },
