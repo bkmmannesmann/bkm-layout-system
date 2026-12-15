@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouTube-Kanal – BKM Mannesmann AG</title>
+<style>
+/* ============================================================
+   BKM MANNESMANN AG – YOUTUBE-DASHBOARD
+   Farben ausschließlich aus brand.json (Palette und status_colors).
+   Schriften: Unbounded Black nur für Headlines, TT Norms Pro für alles
+   andere, auch für große Kennzahlen.
+   ============================================================ */
+@font-face { font-family: "Unbounded"; src: url("../../assets/fonts/Unbounded-Black.ttf") format("truetype"); font-weight: 900; font-display: swap; }
+@font-face { font-family: "TT Norms Pro"; src: url("../../assets/fonts/TT_Norms_Pro_Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "TT Norms Pro"; src: url("../../assets/fonts/TT_Norms_Pro_Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+
+:root {
+  --c-deep: #1c4b42;
+  --c-transition: #287d4b;
+  --c-pure: #4daf46;
+  --c-lime: #b4e717;
+  --c-stone: #494949;
+  --c-muted: #8a8a8a;
+  --c-sand: #f6f5f2;
+  --c-white: #ffffff;
+  --c-hairline: #e3e1dc;
+  --c-rule: #d9d7d3;
+  --c-rot: #b8372a;
+  --c-rot-flaeche: #faeeeb;
+  --c-amber: #a8741a;
+  --c-amber-text: #7a5a10;
+  --c-amber-flaeche: #fdf6e7;
+
+  /* Abgeleitete Töne, immer aus Palettenwerten gemischt */
+  --c-on-deep: color-mix(in srgb, var(--c-white) 78%, var(--c-deep));
+  --c-on-deep-soft: color-mix(in srgb, var(--c-white) 16%, var(--c-deep));
+  --c-heat-1: color-mix(in srgb, var(--c-transition) 26%, var(--c-white));
+  --c-heat-2: color-mix(in srgb, var(--c-transition) 55%, var(--c-white));
+
+  --font-display: "Unbounded", "TT Norms Pro", sans-serif;
+  --font-body: "TT Norms Pro", "Helvetica Neue", Arial, sans-serif;
+
+  --radius-card: 18px;
+  --radius-inner: 8px;
+  --gap: 20px;
+  --container: 1280px;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+* { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+body {
+  margin: 0;
+  background: var(--c-white);
+  color: var(--c-stone);
+  font: 400 16px/1.5 var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+h1, h2 { font-family: var(--font-display); font-weight: 900; margin: 0; overflow-wrap: break-word; min-width: 0; }
+h3 { font: 700 17px/1.3 var(--font-body); color: var(--c-deep); margin: 0; }
+p { margin: 0; }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--c-transition); outline-offset: 2px; }
+.on-deep :focus-visible { outline-color: var(--c-lime); }
+
+.wrap { max-width: var(--container); margin: 0 auto; padding: 0 32px; }
+@media (max-width: 720px) { .wrap { padding: 0 16px; } }
+
+/* ── Kopf ─────────────────────────────────────────────────── */
+.kopf { background: var(--c-deep); color: var(--c-white); }
+.kopf-inner { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; padding-top: 28px; padding-bottom: 32px; flex-wrap: wrap; }
+.kopf-logo { height: 30px; width: auto; display: block; margin-bottom: 28px; }
+.kopf h1 { font-size: clamp(28px, 3.4vw, 42px); line-height: 1.05; letter-spacing: -0.02em; }
+.kopf h1 span { color: var(--c-lime); }
+.kopf-stand { margin-top: 10px; color: var(--c-on-deep); font-size: 15px; }
+.kopf-aktionen { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+
+.auswahl { position: relative; }
+.auswahl select {
+  appearance: none; -webkit-appearance: none;
+  background: var(--c-on-deep-soft); color: var(--c-white);
+  border: 0; border-radius: 999px; padding: 10px 40px 10px 18px; font-weight: 700; font-size: 15px;
+  cursor: pointer; transition: background-color 160ms var(--ease-out);
+}
+.auswahl select:hover { background: color-mix(in srgb, var(--c-white) 24%, var(--c-deep)); }
+.auswahl select option { color: var(--c-stone); background: var(--c-white); }
+.auswahl::after { content: ""; position: absolute; right: 18px; top: 50%; width: 7px; height: 7px; border-right: 2px solid var(--c-lime); border-bottom: 2px solid var(--c-lime); transform: translateY(-70%) rotate(45deg); pointer-events: none; }
+
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; border: 0; border-radius: 999px;
+  padding: 10px 20px; font-weight: 700; font-size: 15px; cursor: pointer; white-space: nowrap;
+  transition: transform 120ms var(--ease-out), background-color 160ms var(--ease-out), box-shadow 160ms var(--ease-out);
+}
+.btn:active { transform: scale(0.97); }
+.btn svg { width: 18px; height: 18px; fill: currentColor; flex: none; }
+.btn-primaer { background: var(--c-lime); color: var(--c-deep); }
+.btn-primaer:hover { background: color-mix(in srgb, var(--c-lime) 88%, var(--c-white)); }
+.btn-still { background: transparent; color: var(--c-deep); box-shadow: inset 0 0 0 1.5px var(--c-rule); }
+.btn-still:hover { box-shadow: inset 0 0 0 1.5px var(--c-transition); }
+.btn-deep { background: var(--c-deep); color: var(--c-white); }
+.btn-deep:hover { background: var(--c-transition); }
+
+/* ── Reiter ───────────────────────────────────────────────── */
+.reiter-leiste {
+  position: sticky; top: 0; z-index: 20;
+  background: color-mix(in srgb, var(--c-white) 82%, transparent);
+  backdrop-filter: blur(18px) saturate(160%); -webkit-backdrop-filter: blur(18px) saturate(160%);
+  box-shadow: 0 1px 0 var(--c-hairline);
+}
+.reiter { display: flex; gap: 4px; position: relative; overflow-x: auto; scrollbar-width: none; }
+.reiter::-webkit-scrollbar { display: none; }
+.reiter a {
+  position: relative; padding: 16px 16px 15px; color: var(--c-stone); text-decoration: none; font-weight: 700; font-size: 16px;
+  white-space: nowrap; transition: color 160ms var(--ease-out);
+}
+.reiter a:hover { color: var(--c-deep); }
+.reiter a[aria-current="page"] { color: var(--c-deep); }
+.reiter-strich { position: absolute; left: 0; bottom: 0; height: 3px; width: 100px; border-radius: 3px 3px 0 0; background: var(--c-transition); transform-origin: left; transition: transform 320ms var(--ease-out); }
+
+/* ── Ansichten ────────────────────────────────────────────── */
+main.wrap { padding-top: 36px; padding-bottom: 80px; }
+.ansicht { display: none; }
+.ansicht.aktiv { display: block; animation: auftritt 260ms var(--ease-out); }
+@keyframes auftritt { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+.abschnitt + .abschnitt { margin-top: 48px; }
+.abschnitt-kopf { display: flex; flex-direction: column; gap: 6px; margin-bottom: 18px; }
+.abschnitt-kopf h2 { font-size: 22px; line-height: 1.15; color: var(--c-deep); letter-spacing: -0.01em; }
+.abschnitt-kopf p { color: var(--c-stone); font-size: 15px; max-width: 65ch; }
+
+.raster { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--gap); }
+.s-12 { grid-column: span 12; } .s-8 { grid-column: span 8; } .s-7 { grid-column: span 7; } .s-6 { grid-column: span 6; }
+.s-5 { grid-column: span 5; } .s-4 { grid-column: span 4; } .s-3 { grid-column: span 3; }
+@media (max-width: 1080px) { .s-8, .s-7, .s-6, .s-5 { grid-column: span 12; } .s-4, .s-3 { grid-column: span 6; } }
+@media (max-width: 640px) { .s-4, .s-3 { grid-column: span 12; } }
+
+/* ── Karten ───────────────────────────────────────────────── */
+.karte { background: var(--c-sand); border-radius: var(--radius-card); padding: 22px 24px 24px; min-width: 0; display: flex; flex-direction: column; }
+.karte.on-deep { background: var(--c-deep); color: var(--c-white); }
+.karte.on-deep h3 { color: var(--c-white); }
+.karte-kopf { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+.karte-unter { font-size: 14px; color: var(--c-stone); margin-top: 3px; }
+.on-deep .karte-unter { color: var(--c-on-deep); }
+.karte-fuss { margin-top: auto; padding-top: 14px; font-size: 14px; color: var(--c-stone); }
+.on-deep .karte-fuss { color: var(--c-on-deep); }
+
+.ikon-knopf {
+  flex: none; width: 36px; height: 36px; border-radius: 10px; border: 0; background: transparent; cursor: pointer;
+  display: grid; place-items: center; color: var(--c-stone);
+  transition: background-color 160ms var(--ease-out), transform 120ms var(--ease-out);
+}
+.ikon-knopf:hover { background: var(--c-hairline); color: var(--c-deep); }
+.ikon-knopf:active { transform: scale(0.94); }
+.ikon-knopf[aria-pressed="true"] { background: var(--c-deep); color: var(--c-white); }
+.ikon-knopf svg { width: 18px; height: 18px; fill: currentColor; }
+.on-deep .ikon-knopf { color: var(--c-on-deep); }
+.on-deep .ikon-knopf:hover { background: var(--c-on-deep-soft); color: var(--c-white); }
+.on-deep .ikon-knopf[aria-pressed="true"] { background: var(--c-lime); color: var(--c-deep); }
+
+.marke {
+  display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; line-height: 1;
+  padding: 6px 10px; border-radius: 999px; background: var(--c-white); color: var(--c-stone); white-space: nowrap;
+}
+.marke-amber { background: var(--c-amber-flaeche); color: var(--c-amber-text); }
+.marke-rot { background: var(--c-rot-flaeche); color: var(--c-rot); }
+.marke-gruen { background: color-mix(in srgb, var(--c-transition) 12%, var(--c-white)); color: var(--c-transition); }
+.on-deep .marke { background: var(--c-on-deep-soft); color: var(--c-white); }
+.marke svg { width: 14px; height: 14px; fill: currentColor; }
+
+/* ── Kennzahlen ───────────────────────────────────────────── */
+.held-zahl { font: 700 clamp(48px, 6vw, 68px)/1 var(--font-body); letter-spacing: -0.03em; color: var(--c-white); }
+.held-zeile { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 8px; }
+.held-teile { display: flex; gap: 28px; }
+.held-teile div { font-size: 14px; color: var(--c-on-deep); }
+.held-teile strong { display: block; font-size: 20px; color: var(--c-white); }
+
+.kachel-wert { font: 700 34px/1.05 var(--font-body); letter-spacing: -0.02em; color: var(--c-deep); margin-top: 4px; }
+.kachel-wert small { font-size: 18px; letter-spacing: 0; margin-left: 4px; }
+.kachel-label { font-weight: 700; color: var(--c-deep); font-size: 15px; display: flex; align-items: center; gap: 8px; }
+.kachel-label svg { width: 18px; height: 18px; fill: var(--c-transition); flex: none; }
+.kachel-zeitraum { font-size: 14px; color: var(--c-stone); }
+.kachel .karte-fuss { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.delta { font-size: 14px; font-weight: 700; display: inline-flex; align-items: center; gap: 4px; }
+.delta.auf { color: var(--c-transition); } .delta.ab { color: var(--c-rot); } .delta.gleich { color: var(--c-stone); }
+.stapel { display: grid; gap: var(--gap); grid-template-rows: repeat(4, auto); }
+.stapel .karte { padding: 18px 22px; }
+
+/* ── Diagramme ────────────────────────────────────────────── */
+.diagramm { position: relative; width: 100%; min-height: 160px; }
+.diagramm svg { display: block; width: 100%; overflow: visible; }
+.diagramm svg:focus-visible { outline-offset: 6px; border-radius: 8px; }
+.tick { font: 400 12px var(--font-body); font-variant-numeric: tabular-nums; fill: var(--c-stone); }
+.on-deep .tick { fill: var(--c-on-deep); }
+.direkt { font: 700 13px var(--font-body); fill: var(--c-deep); }
+.on-deep .direkt { fill: var(--c-white); }
+
+.tip {
+  position: fixed; z-index: 60; pointer-events: none; left: 0; top: 0;
+  background: var(--c-white); color: var(--c-stone); border-radius: 10px; padding: 9px 12px; font-size: 14px; line-height: 1.35;
+  box-shadow: 0 0 0 1px var(--c-hairline), 0 8px 24px color-mix(in srgb, var(--c-deep) 16%, transparent);
+  opacity: 0; transform: translateY(4px); transition: opacity 120ms var(--ease-out), transform 120ms var(--ease-out); white-space: nowrap;
+}
+.tip.sichtbar { opacity: 1; transform: none; }
+.tip strong { color: var(--c-deep); font-size: 16px; display: block; }
+
+/* Anteile wie im Studio: Name, Wert, dünner Balken darunter */
+.anteile { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.anteile li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 12px; row-gap: 7px; align-items: baseline; }
+.anteile .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.anteile .name small { display: block; font-size: 13px; color: var(--c-stone); white-space: normal; }
+.anteile .wert { font-weight: 700; color: var(--c-deep); font-variant-numeric: tabular-nums; }
+.anteile .spur { grid-column: 1 / -1; height: 6px; border-radius: 3px; background: var(--c-hairline); overflow: hidden; }
+.anteile .spur i { display: block; height: 100%; border-radius: 3px; background: var(--c-transition); transform-origin: left; animation: wachsen 520ms var(--ease-out) both; }
+.anteile .fehlt .wert { color: var(--c-amber-text); font-weight: 700; }
+@keyframes wachsen { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* Segmentierter Balken: ein Ganzes, in Teile zerlegt */
+.segmente { display: flex; gap: 2px; height: 10px; margin: 4px 0 18px; }
+.segmente i { display: block; height: 100%; border-radius: 5px; min-width: 2px; }
+.legende { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.legende li { display: grid; grid-template-columns: 12px minmax(0, 1fr) auto; gap: 12px; align-items: center; }
+.legende .punkt { width: 12px; height: 12px; border-radius: 4px; }
+.legende .wert { font-weight: 700; color: var(--c-deep); font-variant-numeric: tabular-nums; }
+
+/* Altersgruppen: Säulen */
+.saeulen { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 10px; align-items: end; height: 220px; padding-top: 24px; }
+.saeule { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 8px; min-width: 0; }
+.saeule .wert { font-weight: 700; color: var(--c-deep); font-size: 14px; font-variant-numeric: tabular-nums; }
+.saeule .koerper { width: min(100%, 36px); border-radius: 4px 4px 0 0; background: var(--c-transition); transform-origin: bottom; animation: steigen 520ms var(--ease-out) both; }
+.saeule.spitze .koerper { background: var(--c-deep); }
+.saeule.leer .koerper { background: transparent; box-shadow: inset 0 0 0 1.5px var(--c-amber); border-radius: 4px; height: 24px !important; animation: none; }
+.saeule.leer .wert { color: var(--c-amber-text); }
+.saeule .name { font-size: 13px; color: var(--c-stone); white-space: nowrap; }
+.saeulen-basis { height: 1px; background: var(--c-rule); margin-top: -29px; margin-bottom: 28px; position: relative; pointer-events: none; }
+@keyframes steigen { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+
+/* Aktivitätszeiten */
+.heat { display: grid; grid-template-columns: 28px repeat(24, minmax(0, 1fr)); gap: 3px; align-items: center; }
+.heat .tag { font-size: 13px; color: var(--c-stone); }
+.heat .zelle { aspect-ratio: 1 / 1.15; border-radius: 4px; position: relative; cursor: default; }
+.heat .zelle[data-s="0"] { background: var(--c-hairline); }
+.heat .zelle[data-s="1"] { background: var(--c-heat-1); }
+.heat .zelle[data-s="2"] { background: var(--c-heat-2); }
+.heat .zelle[data-s="3"] { background: var(--c-transition); }
+.heat .zelle[data-s="4"] { background: var(--c-deep); }
+.heat .zelle.empfohlen::after { content: ""; position: absolute; inset: -3px; border-radius: 6px; box-shadow: 0 0 0 2px var(--c-lime), 0 0 0 3.5px var(--c-deep); }
+.heat .stunde { font-size: 12px; color: var(--c-stone); text-align: left; font-variant-numeric: tabular-nums; }
+.heat-legende { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--c-stone); margin-top: 16px; flex-wrap: wrap; }
+.heat-legende i { width: 16px; height: 16px; border-radius: 4px; display: inline-block; }
+.heat-legende .abstand { margin-left: 18px; display: inline-flex; align-items: center; gap: 8px; }
+.heat-legende .ring { width: 14px; height: 14px; border-radius: 4px; box-shadow: 0 0 0 2px var(--c-lime), 0 0 0 3.5px var(--c-deep); background: var(--c-transition); }
+
+/* Tabellen */
+.tabelle-huelle { overflow-x: auto; }
+.tabelle-huelle.hoch { max-height: 340px; overflow-y: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th { text-align: left; font-weight: 700; color: var(--c-deep); font-size: 14px; padding: 0 12px 10px 0; border-bottom: 1px solid var(--c-rule); position: sticky; top: 0; background: var(--c-sand); }
+td { padding: 11px 12px 11px 0; border-bottom: 1px solid var(--c-hairline); vertical-align: middle; }
+tr:last-child td { border-bottom: 0; }
+td.zahl, th.zahl { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.leer { color: var(--c-muted); }
+.on-deep th { color: var(--c-white); background: var(--c-deep); border-bottom-color: var(--c-on-deep-soft); }
+.on-deep td { border-bottom-color: var(--c-on-deep-soft); color: var(--c-on-deep); }
+.video-zelle { width: 100%; max-width: 0; }
+.video-titel { color: var(--c-deep); font-weight: 700; display: block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.video-rang { width: 28px; color: var(--c-stone); font-variant-numeric: tabular-nums; }
+.zellbalken { display: flex; align-items: center; gap: 10px; justify-content: flex-end; }
+.zellbalken i { display: block; height: 6px; border-radius: 3px; background: var(--c-transition); transform-origin: right; }
+.zellbalken .spur { width: 96px; display: flex; justify-content: flex-end; }
+@media (max-width: 720px) { .zellbalken .spur { display: none; } }
+
+.ansicht-tabelle { display: none; }
+.karte.zeigt-tabelle .ansicht-diagramm { display: none; }
+.karte.zeigt-tabelle .ansicht-tabelle { display: block; }
+
+/* Befunde */
+.befunde { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); }
+@media (max-width: 1080px) { .befunde { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .befunde { grid-template-columns: minmax(0, 1fr); } }
+.befund { background: var(--c-sand); border-radius: var(--radius-card); padding: 20px 22px; display: flex; flex-direction: column; gap: 10px; position: relative; overflow: hidden; }
+.befund::before { content: ""; position: absolute; left: 0; top: 18px; bottom: 18px; width: 3px; border-radius: 0 3px 3px 0; background: var(--c-transition); }
+.befund.amber::before { background: var(--c-amber); }
+.befund.rot::before { background: var(--c-rot); }
+.befund-zahl { font: 700 28px/1.1 var(--font-body); color: var(--c-deep); letter-spacing: -0.02em; }
+.befund h3 { font-size: 16px; }
+.befund p { font-size: 15px; }
+.befund .rechnung { font-size: 13px; color: var(--c-stone); margin-top: auto; padding-top: 6px; border-top: 1px solid var(--c-hairline); }
+
+.ki-titel { font: 700 20px/1.35 var(--font-body); color: var(--c-deep); margin-bottom: 12px; max-width: 60ch; }
+.ki-text { max-width: 65ch; }
+
+.liste-leer { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.liste-leer li { display: flex; gap: 12px; align-items: center; padding: 14px 18px; background: var(--c-sand); border-radius: var(--radius-inner); }
+.liste-leer svg { width: 18px; height: 18px; fill: var(--c-muted); flex: none; }
+.liste-leer span { flex: 1; color: var(--c-deep); font-weight: 700; }
+.liste-leer em { font-style: normal; font-size: 14px; color: var(--c-stone); }
+
+.leerzustand { text-align: left; padding: 8px 0; max-width: 60ch; }
+.leerzustand h3 { margin-bottom: 8px; }
+.leerzustand p + p { margin-top: 8px; }
+
+.empfehlung-top { display: flex; align-items: baseline; gap: 12px; margin-bottom: 18px; }
+.empfehlung-top strong { font: 700 30px/1 var(--font-body); color: var(--c-deep); letter-spacing: -0.02em; }
+.wochentage { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+.wochentage div { background: var(--c-white); border-radius: var(--radius-inner); padding: 10px 4px; text-align: center; font-size: 13px; }
+.wochentage b { display: block; color: var(--c-deep); font-size: 15px; font-variant-numeric: tabular-nums; }
+.wochentage .ist { background: var(--c-deep); color: var(--c-on-deep); }
+.wochentage .ist b { color: var(--c-lime); }
+
+.hinweis-zeile { display: flex; gap: 8px; align-items: flex-start; font-size: 14px; color: var(--c-stone); }
+.hinweis-zeile svg { width: 16px; height: 16px; fill: var(--c-amber); flex: none; margin-top: 2px; }
+
+/* ── Erfassen: Seitenblatt ────────────────────────────────── */
+.schleier { position: fixed; inset: 0; z-index: 40; background: color-mix(in srgb, var(--c-deep) 42%, transparent); opacity: 0; pointer-events: none; transition: opacity 280ms var(--ease-out); }
+.schleier.offen { opacity: 1; pointer-events: auto; }
+.blatt {
+  position: fixed; z-index: 50; top: 0; right: 0; bottom: 0; width: min(640px, 100vw - 24px);
+  background: var(--c-white); box-shadow: -24px 0 60px color-mix(in srgb, var(--c-deep) 18%, transparent);
+  transform: translateX(104%); visibility: hidden; transition: transform 380ms var(--ease-out), visibility 0s linear 380ms; display: flex; flex-direction: column;
+  border-radius: 20px 0 0 20px;
+}
+.blatt.offen { transform: none; visibility: visible; transition: transform 380ms var(--ease-out), visibility 0s; }
+.blatt-kopf { padding: 24px 28px 18px; border-bottom: 1px solid var(--c-hairline); display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; }
+.blatt-kopf h2 { font-size: 22px; color: var(--c-deep); }
+.blatt-kopf p { font-size: 14px; margin-top: 6px; max-width: 52ch; }
+.blatt-inhalt { overflow-y: auto; padding: 8px 28px 28px; flex: 1; overscroll-behavior: contain; }
+.blatt-fuss { padding: 16px 28px; border-top: 1px solid var(--c-hairline); display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-end; background: var(--c-white); border-radius: 0 0 0 20px; }
+fieldset { border: 0; padding: 0; margin: 24px 0 0; }
+legend { font: 700 16px var(--font-body); color: var(--c-deep); padding: 0; margin-bottom: 4px; }
+.feld-hilfe { font-size: 14px; margin-bottom: 14px; }
+.felder { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+.felder.eins { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 560px) { .felder { grid-template-columns: minmax(0, 1fr); } }
+.feld label { display: block; font-size: 14px; font-weight: 700; color: var(--c-deep); margin-bottom: 5px; }
+.feld label small { font-weight: 400; color: var(--c-stone); }
+.feld input, .feld textarea {
+  width: 100%; border: 0; border-radius: 10px; padding: 10px 12px; background: var(--c-sand);
+  box-shadow: inset 0 0 0 1px var(--c-hairline); transition: box-shadow 140ms var(--ease-out); font-variant-numeric: tabular-nums;
+}
+.feld input:hover, .feld textarea:hover { box-shadow: inset 0 0 0 1px var(--c-rule); }
+.feld input:focus, .feld textarea:focus { outline: none; box-shadow: inset 0 0 0 2px var(--c-transition); background: var(--c-white); }
+.feld input[aria-invalid="true"] { box-shadow: inset 0 0 0 2px var(--c-rot); }
+.feld input::placeholder, .feld textarea::placeholder { color: var(--c-muted); }
+.feld-fehler { color: var(--c-rot); font-size: 13px; margin-top: 4px; min-height: 0; }
+.video-felder { display: grid; grid-template-columns: minmax(0, 2.2fr) repeat(3, minmax(0, 1fr)); gap: 8px; align-items: end; margin-bottom: 8px; }
+@media (max-width: 560px) { .video-felder { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .video-felder .feld:first-child { grid-column: 1 / -1; } }
+.datei { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 14px; border-radius: 12px; background: var(--c-sand); box-shadow: inset 0 0 0 1px var(--c-hairline); }
+.datei input { font-size: 14px; }
+.datei-status { font-size: 14px; }
+.meldung { position: fixed; z-index: 70; left: 50%; bottom: 28px; transform: translate(-50%, 16px); opacity: 0; background: var(--c-deep); color: var(--c-white); border-radius: 999px; padding: 12px 20px; font-weight: 700; font-size: 15px; transition: opacity 200ms var(--ease-out), transform 260ms var(--ease-out); pointer-events: none; display: flex; gap: 8px; align-items: center; }
+.meldung svg { width: 18px; height: 18px; fill: var(--c-lime); }
+.meldung.sichtbar { opacity: 1; transform: translate(-50%, 0); }
+
+.lokal-hinweis { background: var(--c-amber-flaeche); color: var(--c-amber-text); }
+.lokal-hinweis .wrap { display: flex; gap: 12px; align-items: center; justify-content: space-between; padding-top: 10px; padding-bottom: 10px; font-size: 15px; flex-wrap: wrap; }
+.lokal-hinweis button { background: transparent; border: 0; color: var(--c-amber-text); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; padding: 4px 0; }
+
+.fuss { border-top: 1px solid var(--c-hairline); padding: 24px 0 40px; font-size: 14px; color: var(--c-stone); }
+.fuss .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ansicht.aktiv { animation: einblenden 160ms linear; }
+  @keyframes einblenden { from { opacity: 0; } to { opacity: 1; } }
+  .anteile .spur i, .saeule .koerper { animation: none; }
+  .blatt { transition: opacity 200ms linear, visibility 0s linear 200ms; transform: none; opacity: 0; }
+  .blatt.offen { opacity: 1; transition: opacity 200ms linear, visibility 0s; }
+  .reiter-strich, .btn, .ikon-knopf, .tip, .meldung { transition-property: opacity, background-color, color, box-shadow; }
+  .btn:active, .ikon-knopf:active { transform: none; }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .reiter-leiste { background: var(--c-white); backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
+@media print {
+  .reiter-leiste, .kopf-aktionen, .ikon-knopf, .lokal-hinweis { display: none !important; }
+  .ansicht { display: block !important; break-before: page; }
+  .ansicht:first-of-type { break-before: auto; }
+  .karte, .befund { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+
+<header class="kopf on-deep">
+  <div class="wrap kopf-inner">
+    <div>
+      <img class="kopf-logo" src="../../assets/logos/bkm-logo-white-puregreen.svg" alt="BKM Mannesmann AG">
+      <h1>YouTube-Kanal <span>Analyse</span></h1>
+      <p class="kopf-stand" id="kopf-stand">Daten werden geladen.</p>
+    </div>
+    <div class="kopf-aktionen">
+      <label class="auswahl">
+        <span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Erfassung wählen</span>
+        <select id="erfassung-wahl"></select>
+      </label>
+      <button class="btn btn-primaer" id="erfassen-oeffnen" type="button"></button>
+    </div>
+  </div>
+</header>
+
+<div class="lokal-hinweis" id="lokal-hinweis" hidden>
+  <div class="wrap">
+    <span id="lokal-text"></span>
+    <span><button type="button" id="lokal-laden">daten.js herunterladen</button></span>
+  </div>
+</div>
+
+<nav class="reiter-leiste" aria-label="Bereiche">
+  <div class="wrap">
+    <div class="reiter" id="reiter">
+      <a href="#uebersicht" data-ansicht="uebersicht">Übersicht</a>
+      <a href="#inhalte" data-ansicht="inhalte">Inhalte</a>
+      <a href="#zielgruppe" data-ansicht="zielgruppe">Zielgruppe</a>
+      <a href="#verlauf" data-ansicht="verlauf">Verlauf</a>
+      <span class="reiter-strich" id="reiter-strich" aria-hidden="true"></span>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section class="ansicht" id="ansicht-uebersicht" aria-label="Übersicht"></section>
+  <section class="ansicht" id="ansicht-inhalte" aria-label="Inhalte"></section>
+  <section class="ansicht" id="ansicht-zielgruppe" aria-label="Zielgruppe"></section>
+  <section class="ansicht" id="ansicht-verlauf" aria-label="Verlauf"></section>
+  <noscript><p>Dieses Dashboard braucht JavaScript. Die Rohdaten stehen in daten.js.</p></noscript>
+</main>
+
+<footer class="fuss">
+  <div class="wrap">
+    <span id="fuss-quelle"></span>
+    <span>Werte aus YouTube Studio. Abgeleitete Kennzahlen sind als solche gekennzeichnet.</span>
+  </div>
+</footer>
+
+<div class="tip" id="tip" role="status" aria-live="polite"></div>
+<div class="meldung" id="meldung" role="status" aria-live="polite"></div>
+
+<div class="schleier" id="schleier"></div>
+<aside class="blatt" id="blatt" role="dialog" aria-modal="true" aria-labelledby="blatt-titel" aria-hidden="true" inert>
+  <div class="blatt-kopf">
+    <div>
+      <h2 id="blatt-titel">Daten erfassen</h2>
+      <p>Werte aus YouTube Studio übernehmen. Leere Felder bleiben leer und erscheinen im Dashboard als fehlend. Grau steht der letzte erfasste Wert.</p>
+    </div>
+    <button class="ikon-knopf" type="button" id="blatt-schliessen" aria-label="Schließen"></button>
+  </div>
+  <form class="blatt-inhalt" id="erfassen-form" novalidate></form>
+  <div class="blatt-fuss">
+    <button class="btn btn-still" type="button" id="blatt-abbrechen">Abbrechen</button>
+    <button class="btn btn-still" type="button" id="blatt-download">daten.js herunterladen</button>
+    <button class="btn btn-deep" type="button" id="blatt-speichern">Im Browser speichern</button>
+  </div>
+</aside>
+
+<script src="daten.js"></script>
+<script>
+"use strict";
+/* ============================================================
+   Ikonen: Phosphor Bold, Pfade aus assets/icons/phosphor/bold/
+   ============================================================ */
+const IKON = {
+  eye: 'M251,123.13c-.37-.81-9.13-20.26-28.48-39.61C196.63,57.67,164,44,128,44S59.37,57.67,33.51,83.52C14.16,102.87,5.4,122.32,5,123.13a12.08,12.08,0,0,0,0,9.75c.37.82,9.13,20.26,28.49,39.61C59.37,198.34,92,212,128,212s68.63-13.66,94.48-39.51c19.36-19.35,28.12-38.79,28.49-39.61A12.08,12.08,0,0,0,251,123.13Zm-46.06,33C183.47,177.27,157.59,188,128,188s-55.47-10.73-76.91-31.88A130.36,130.36,0,0,1,29.52,128,130.45,130.45,0,0,1,51.09,99.89C72.54,78.73,98.41,68,128,68s55.46,10.73,76.91,31.89A130.36,130.36,0,0,1,226.48,128,130.45,130.45,0,0,1,204.91,156.12ZM128,84a44,44,0,1,0,44,44A44.05,44.05,0,0,0,128,84Zm0,64a20,20,0,1,1,20-20A20,20,0,0,1,128,148Z',
+  clock: 'M128,20A108,108,0,1,0,236,128,108.12,108.12,0,0,0,128,20Zm0,192a84,84,0,1,1,84-84A84.09,84.09,0,0,1,128,212Zm68-84a12,12,0,0,1-12,12H128a12,12,0,0,1-12-12V72a12,12,0,0,1,24,0v44h44A12,12,0,0,1,196,128Z',
+  user: 'M234.38,210a123.36,123.36,0,0,0-60.78-53.23,76,76,0,1,0-91.2,0A123.36,123.36,0,0,0,21.62,210a12,12,0,1,0,20.77,12c18.12-31.32,50.12-50,85.61-50s67.49,18.69,85.61,50a12,12,0,0,0,20.77-12ZM76,96a52,52,0,1,1,52,52A52.06,52.06,0,0,1,76,96Z',
+  globe: 'M128,20A108,108,0,1,0,236,128,108.12,108.12,0,0,0,128,20ZM107.07,172h41.86A115.75,115.75,0,0,1,128,209.85,115.75,115.75,0,0,1,107.07,172Zm-5.66-24a142.55,142.55,0,0,1,0-40h53.18a142.55,142.55,0,0,1,0,40ZM44,128a83.49,83.49,0,0,1,2.43-20H77.22a164.54,164.54,0,0,0,0,40H46.43A83.49,83.49,0,0,1,44,128ZM148.93,84H107.07A115.75,115.75,0,0,1,128,46.15,115.75,115.75,0,0,1,148.93,84Zm29.85,24h30.79a83.52,83.52,0,0,1,0,40H178.78a164.54,164.54,0,0,0,0-40Zm20.74-24H174a148.59,148.59,0,0,0-13.95-33.63A84.5,84.5,0,0,1,199.52,84ZM96,50.37A148.59,148.59,0,0,0,82,84H56.48A84.5,84.5,0,0,1,96,50.37ZM56.48,172H82a148.59,148.59,0,0,0,14,33.63A84.5,84.5,0,0,1,56.48,172Zm103.57,33.63A148.59,148.59,0,0,0,174,172h25.52A84.5,84.5,0,0,1,160.05,205.63Z',
+  target: 'M229.26,90.4a108,108,0,0,1-177.63,114A108,108,0,0,1,195.41,43.63l20.1-20.11a12,12,0,0,1,17,17l-96,96a12,12,0,1,1-17-17l24-24a36,36,0,1,0,19.76,39.65,12,12,0,0,1,23.53,4.74,60,60,0,1,1-25.73-62L178.3,60.74a84,84,0,1,0,28.46,38,12,12,0,1,1,22.5-8.35Z',
+  search: 'M232.49,215.51,185,168a92.12,92.12,0,1,0-17,17l47.53,47.54a12,12,0,0,0,17-17ZM44,112a68,68,0,1,1,68,68A68.07,68.07,0,0,1,44,112Z',
+  warning: 'M240.26,186.1,152.81,34.23h0a28.74,28.74,0,0,0-49.62,0L15.74,186.1a27.45,27.45,0,0,0,0,27.71A28.31,28.31,0,0,0,40.55,228h174.9a28.31,28.31,0,0,0,24.79-14.19A27.45,27.45,0,0,0,240.26,186.1Zm-20.8,15.7a4.46,4.46,0,0,1-4,2.2H40.55a4.46,4.46,0,0,1-4-2.2,3.56,3.56,0,0,1,0-3.73L124,46.2a4.77,4.77,0,0,1,8,0l87.44,151.87A3.56,3.56,0,0,1,219.46,201.8ZM116,136V104a12,12,0,0,1,24,0v32a12,12,0,0,1-24,0Zm28,40a16,16,0,1,1-16-16A16,16,0,0,1,144,176Z',
+  check: 'M176.49,95.51a12,12,0,0,1,0,17l-56,56a12,12,0,0,1-17,0l-24-24a12,12,0,1,1,17-17L112,143l47.51-47.52A12,12,0,0,1,176.49,95.51ZM236,128A108,108,0,1,1,128,20,108.12,108.12,0,0,1,236,128Zm-24,0a84,84,0,1,0-84,84A84.09,84.09,0,0,0,212,128Z',
+  table: 'M224,44H32A12,12,0,0,0,20,56V192a20,20,0,0,0,20,20H216a20,20,0,0,0,20-20V56A12,12,0,0,0,224,44ZM44,116H76v24H44Zm56,0H212v24H100ZM212,68V92H44V68ZM44,164H76v24H44Zm56,24V164H212v24Z',
+  arrowRight: 'M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z',
+  clipboard: 'M172,156a12,12,0,0,1-12,12H96a12,12,0,0,1,0-24h64A12,12,0,0,1,172,156Zm-12-52H96a12,12,0,0,0,0,24h64a12,12,0,0,0,0-24Zm60-56V216a20,20,0,0,1-20,20H56a20,20,0,0,1-20-20V48A20,20,0,0,1,56,28H90.53a51.88,51.88,0,0,1,74.94,0H200A20,20,0,0,1,220,48ZM128,36a28,28,0,0,0-27.71,24h55.42A28,28,0,0,0,128,36Zm68,16H178.59A52.13,52.13,0,0,1,180,64v8a12,12,0,0,1-12,12H88A12,12,0,0,1,76,72V64a52.13,52.13,0,0,1,1.41-12H60V212H196Z',
+  list: 'M76,64A12,12,0,0,1,88,52H216a12,12,0,0,1,0,24H88A12,12,0,0,1,76,64Zm140,52H88a12,12,0,0,0,0,24H216a12,12,0,0,0,0-24Zm0,64H88a12,12,0,0,0,0,24H216a12,12,0,0,0,0-24ZM44,112a16,16,0,1,0,16,16A16,16,0,0,0,44,112Zm0-64A16,16,0,1,0,60,64,16,16,0,0,0,44,48Zm0,128a16,16,0,1,0,16,16A16,16,0,0,0,44,176Z',
+  squares: 'M100,36H56A20,20,0,0,0,36,56v44a20,20,0,0,0,20,20h44a20,20,0,0,0,20-20V56A20,20,0,0,0,100,36ZM96,96H60V60H96ZM200,36H156a20,20,0,0,0-20,20v44a20,20,0,0,0,20,20h44a20,20,0,0,0,20-20V56A20,20,0,0,0,200,36Zm-4,60H160V60h36Zm-96,40H56a20,20,0,0,0-20,20v44a20,20,0,0,0,20,20h44a20,20,0,0,0,20-20V156A20,20,0,0,0,100,136Zm-4,60H60V160H96Zm104-60H156a20,20,0,0,0-20,20v44a20,20,0,0,0,20,20h44a20,20,0,0,0,20-20V156A20,20,0,0,0,200,136Zm-4,60H160V160h36Z'
+};
+const ik = (n) => `<svg viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="${IKON[n]}"/></svg>`;
+const KREUZ = '<svg viewBox="0 0 256 256" aria-hidden="true"><path d="M208.49,191.51a12,12,0,0,1-17,17L128,145,64.49,208.49a12,12,0,0,1-17-17L111,128,47.51,64.49a12,12,0,0,1,17-17L128,111l63.51-63.52a12,12,0,0,1,17,17L145,128Z"/></svg>';
+
+/* ============================================================
+   Formatierung
+   ============================================================ */
+const NF = new Intl.NumberFormat("de-DE");
+const NF1 = new Intl.NumberFormat("de-DE", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const zahl = (v) => (v == null || Number.isNaN(v) ? "–" : NF.format(v));
+const proz = (v) => (v == null ? "–" : NF1.format(v) + "\u00a0%");
+const vorz = (v) => (v == null ? "–" : (v > 0 ? "+" : v < 0 ? "−" : "±") + NF.format(Math.abs(v)));
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const tagDatum = (iso) => { const [y, m, d] = iso.split("-").map(Number); return new Date(Date.UTC(y, m - 1, d)); };
+const isoAus = (dt) => dt.toISOString().slice(0, 10);
+const datum = (iso) => tagDatum(iso).toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit", year: "numeric", timeZone: "UTC" });
+const datumKurz = (dt) => dt.toLocaleDateString("de-DE", { day: "2-digit", month: "2-digit", timeZone: "UTC" }) ;
+const wochentag = (dt) => dt.toLocaleDateString("de-DE", { weekday: "short", timeZone: "UTC" });
+const plusTage = (iso, n) => { const d = tagDatum(iso); d.setUTCDate(d.getUTCDate() + n); return d; };
+const TAGE_LANG = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
+const TAGE_KURZ = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
+const zeitraum = (o) => (o && o.tage ? `letzte ${o.tage} Tage` : o && o.stunden ? `letzte ${o.stunden} Stunden` : "");
+
+/* Deutsche Zahleneingabe: 328.052 / 90,6 / 1 436 */
+function leseZahl(t) {
+  if (t == null) return null;
+  let s = String(t).trim().replace(/\s|%| /g, "").replace(/^\+/, "").replace(/^[−–]/, "-");
+  if (s === "") return null;
+  if (s.includes(",")) s = s.replace(/\./g, "").replace(",", ".");
+  else if (/^-?\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, "");
+  const n = Number(s);
+  return Number.isFinite(n) ? n : NaN;
+}
+
+/* ============================================================
+   Daten: Datei + lokal gespeicherte Erfassungen
+   ============================================================ */
+const LOKAL_KEY = "bkm-youtube-erfassungen-lokal";
+const DATEI = window.BKM_YOUTUBE || { kanal: "BKM Mannesmann AG", erfassungen: [] };
+function lokale() { try { return JSON.parse(localStorage.getItem(LOKAL_KEY) || "[]"); } catch { return []; } }
+function speichereLokal(liste) { try { localStorage.setItem(LOKAL_KEY, JSON.stringify(liste)); return true; } catch { return false; } }
+function alleErfassungen() {
+  const ids = new Set(DATEI.erfassungen.map((e) => e.id));
+  // Steht eine lokale Erfassung inzwischen in daten.js, gilt die Datei.
+  const lok = lokale().filter((e) => !ids.has(e.id)).map((e) => ({ ...e, lokal: true }));
+  if (lok.length !== lokale().length) speichereLokal(lok.map(({ lokal, ...r }) => r));
+  return [...DATEI.erfassungen, ...lok].sort((a, b) => a.stand.localeCompare(b.stand));
+}
+let ERF = alleErfassungen();
+let aktiveId = ERF.length ? ERF[ERF.length - 1].id : null;
+const aktiv = () => ERF.find((e) => e.id === aktiveId);
+const vorher = () => { const i = ERF.findIndex((e) => e.id === aktiveId); return i > 0 ? ERF[i - 1] : null; };
+const kz = (e, k) => e?.kennzahlen?.[k]?.wert ?? null;
+const vt = (e, k) => e?.verteilungen?.[k];
+const anteil = (e, k, name) => vt(e, k)?.werte?.find((w) => w.name === name)?.anteil ?? null;
+
+/* ============================================================
+   Bausteine
+   ============================================================ */
+function karte({ titel, unter, inhalt, tabelle, klasse = "", spalte = "s-6", marke = "", fuss = "" }) {
+  const id = "k" + Math.random().toString(36).slice(2, 8);
+  const knopf = tabelle ? `<button class="ikon-knopf" type="button" data-tabelle="${id}" aria-pressed="false" aria-label="${esc(titel)} als Tabelle zeigen" title="Als Tabelle zeigen">${ik("table")}</button>` : "";
+  return `<article class="karte ${klasse} ${spalte}" id="${id}">
+    <div class="karte-kopf"><div><h3>${titel}</h3>${unter ? `<div class="karte-unter">${unter}</div>` : ""}</div>
+      <div style="display:flex;gap:8px;align-items:center">${marke}${knopf}</div></div>
+    <div class="ansicht-diagramm">${inhalt}</div>
+    ${tabelle ? `<div class="ansicht-tabelle">${tabelle}</div>` : ""}
+    ${fuss ? `<div class="karte-fuss">${fuss}</div>` : ""}
+  </article>`;
+}
+const naeherung = (text) => `<span class="marke marke-amber" title="${esc(text)}">${ik("warning")}Näherung</span>`;
+
+function deltaHtml(jetzt, alt, { gutHoch = true, einheit = "" } = {}) {
+  if (jetzt == null || alt == null) return "";
+  const d = jetzt - alt;
+  const p = alt !== 0 ? (d / Math.abs(alt)) * 100 : null;
+  const klasse = d === 0 ? "gleich" : (d > 0) === gutHoch ? "auf" : "ab";
+  const pfeil = d === 0 ? "" : d > 0 ? "↑" : "↓";
+  return `<span class="delta ${klasse}"><span aria-hidden="true">${pfeil}</span>${vorz(d)}${einheit}${p != null && d !== 0 ? ` (${NF1.format(p)} %)` : ""}</span><span class="kachel-zeitraum">zur Erfassung vom ${datum(vorher().stand)}</span>`;
+}
+
+function kachel({ label, icon, wert, roh = null, einheit = "", zr = "", alt, gutHoch = true, extra = "" }) {
+  const fuss = [alt !== undefined ? deltaHtml(roh, alt, { gutHoch }) : "", extra].filter(Boolean).join("");
+  return `<article class="karte kachel">
+    <div class="kachel-label">${icon ? ik(icon) : ""}${label}</div>
+    <div class="kachel-zeitraum">${zr || "&nbsp;"}</div>
+    <div class="kachel-wert">${wert == null ? "–" : wert}${einheit ? `<small>${einheit}</small>` : ""}</div>
+    ${fuss ? `<div class="karte-fuss">${fuss}</div>` : ""}
+  </article>`;
+}
+
+function anteileListe(werte, { max } = {}) {
+  const m = max ?? Math.max(...werte.map((w) => w.anteil ?? 0), 1);
+  return `<ul class="anteile">${werte.map((w) => {
+    if (w.anteil == null) return `<li class="fehlt"><span class="name">${esc(w.name)}<small>Im Studio nicht abgelesen</small></span><span class="wert">fehlt</span><span class="spur"></span></li>`;
+    return `<li><span class="name">${esc(w.name)}${w.hinweis ? `<small>${esc(w.hinweis)}</small>` : ""}</span><span class="wert">${proz(w.anteil)}</span><span class="spur"><i style="width:${(w.anteil / m) * 100}%"></i></span></li>`;
+  }).join("")}</ul>`;
+}
+const FARBEN = ["var(--c-deep)", "var(--c-pure)", "var(--c-lime)", "var(--c-muted)", "var(--c-rule)"];
+function segmentiert(werte) {
+  const s = werte.filter((w) => w.anteil != null);
+  const summe = s.reduce((a, w) => a + w.anteil, 0) || 1;
+  return `<div class="segmente" role="img" aria-label="${esc(s.map((w) => `${w.name} ${proz(w.anteil)}`).join(", "))}">${s.map((w, i) => w.anteil > 0 ? `<i style="flex:${w.anteil / summe} 0 0;background:${FARBEN[Math.min(i, FARBEN.length - 1)]}"></i>` : "").join("")}</div>
+  <ul class="legende">${s.map((w, i) => `<li><span class="punkt" style="background:${FARBEN[Math.min(i, FARBEN.length - 1)]}"></span><span>${esc(w.name)}</span><span class="wert">${proz(w.anteil)}</span></li>`).join("")}</ul>`;
+}
+function tabelleAnteile(werte, kopf = "Anteil") {
+  return `<div class="tabelle-huelle"><table><thead><tr><th>Kategorie</th><th class="zahl">${kopf}</th></tr></thead><tbody>${werte.map((w) => `<tr><td>${esc(w.name)}</td><td class="zahl ${w.anteil == null ? "leer" : ""}">${w.anteil == null ? "fehlt" : proz(w.anteil)}</td></tr>`).join("")}</tbody></table></div>`;
+}
+function tabelleReihe(reihe, kopf) {
+  return `<div class="tabelle-huelle hoch"><table><thead><tr><th>Datum</th><th class="zahl">${kopf}</th></tr></thead><tbody>${reihe.werte.map((v, i) => { const d = plusTage(reihe.start, i); return `<tr><td>${wochentag(d)}, ${datum(isoAus(d))}</td><td class="zahl">${zahl(v)}</td></tr>`; }).join("")}</tbody></table></div>`;
+}
+const leerKarte = (titel, text, spalte = "s-6") => `<article class="karte ${spalte}"><div class="leerzustand"><h3>${titel}</h3><p>${text}</p></div></article>`;
+const vtUnter = (v) => v ? `${esc(v.basis)}, ${zeitraum(v)}` : "";
+
+/* ============================================================
+   Liniendiagramm (SVG, misst seine Breite selbst)
+   ============================================================ */
+const DIAGRAMME = new Map();
+function niceMax(v) {
+  if (v <= 0) return 1;
+  const exp = Math.pow(10, Math.floor(Math.log10(v)));
+  for (const f of [1, 1.2, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10]) if (f * exp >= v) return f * exp;
+  return 10 * exp;
+}
+function linie(id, reihe, opt) { DIAGRAMME.set(id, { reihe, opt }); return `<div class="diagramm" id="${id}" style="height:${opt.hoehe}px"></div>`; }
+
+function zeichneLinie(el, { reihe, opt }) {
+  const W = el.clientWidth; if (!W) return;
+  const H = opt.hoehe, mL = 4, mR = 58, mT = 30, mB = 30;
+  const pw = W - mL - mR, ph = H - mT - mB, n = reihe.werte.length;
+  const max = niceMax(Math.max(...reihe.werte) * 1.02);
+  const x = (i) => mL + (n === 1 ? pw / 2 : (i / (n - 1)) * pw);
+  const y = (v) => mT + ph - (v / max) * ph;
+  const dunkel = opt.dunkel;
+  const linienFarbe = dunkel ? "var(--c-lime)" : "var(--c-transition)";
+  const gitter = dunkel ? "var(--c-on-deep-soft)" : "var(--c-hairline)";
+  const flaeche = dunkel ? "var(--c-lime)" : "var(--c-transition)";
+  const ring = dunkel ? "var(--c-deep)" : "var(--c-sand)";
+  let s = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" tabindex="0" aria-label="${esc(opt.beschreibung)}">`;
+  // Fenster der letzten 28 Tage
+  if (opt.band && n > opt.band) {
+    const x0 = x(n - opt.band) - pw / (n - 1) / 2;
+    s += `<rect x="${x0}" y="${mT - 22}" width="${mL + pw - x0}" height="${ph + 22}" rx="6" fill="${dunkel ? "var(--c-white)" : "var(--c-deep)"}" opacity="${dunkel ? 0.06 : 0.04}"/>`;
+    s += `<text class="tick" x="${x0 + 8}" y="${mT - 8}">${esc(opt.bandText)}</text>`;
+  }
+  for (let t = 0; t <= 4; t++) {
+    const v = (max / 4) * t, yy = y(v);
+    s += `<line x1="${mL}" x2="${mL + pw}" y1="${yy}" y2="${yy}" stroke="${t === 0 ? (dunkel ? "var(--c-on-deep)" : "var(--c-rule)") : gitter}" stroke-width="1" ${t === 0 && dunkel ? 'opacity=".35"' : ""}/>`;
+    s += `<text class="tick" x="${mL + pw + 10}" y="${yy + 4}">${zahl(v)}</text>`;
+  }
+  // Monatsanfänge und Enden auf der x-Achse
+  const ticks = [0];
+  for (let i = 1; i < n - 1; i++) if (plusTage(reihe.start, i).getUTCDate() === 1) ticks.push(i);
+  ticks.push(n - 1);
+  ticks.forEach((i, k) => {
+    const d = plusTage(reihe.start, i);
+    const txt = k === 0 || k === ticks.length - 1 ? datum(isoAus(d)) : d.toLocaleDateString("de-DE", { month: "long", timeZone: "UTC" });
+    const anchor = k === 0 ? "start" : k === ticks.length - 1 ? "end" : "middle";
+    if (k > 0 && k < ticks.length - 1 && (x(i) - x(0) < 90 || x(n - 1) - x(i) < 90)) return;
+    s += `<text class="tick" x="${x(i)}" y="${H - 8}" text-anchor="${anchor}">${txt}</text>`;
+    if (k > 0 && k < ticks.length - 1) s += `<line x1="${x(i)}" x2="${x(i)}" y1="${mT + ph}" y2="${mT + ph + 5}" stroke="${dunkel ? "var(--c-on-deep)" : "var(--c-rule)"}" opacity=".6"/>`;
+  });
+  const pfad = reihe.werte.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join("");
+  s += `<path d="${pfad}L${x(n - 1)},${mT + ph}L${x(0)},${mT + ph}Z" fill="${flaeche}" opacity=".1"/>`;
+  s += `<path d="${pfad}" fill="none" stroke="${linienFarbe}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+  // Direkte Beschriftung: Höchstwert und Endwert
+  const iMax = reihe.werte.indexOf(Math.max(...reihe.werte));
+  const markiere = (i, text, oben) => {
+    const xx = x(i), yy = y(reihe.werte[i]);
+    let anchor = "middle"; if (xx > W - mR - 60) anchor = "end"; if (xx < 70) anchor = "start";
+    s += `<circle cx="${xx}" cy="${yy}" r="4.5" fill="${linienFarbe}" stroke="${ring}" stroke-width="2"/>`;
+    s += `<text class="direkt" x="${anchor === "end" ? xx - 8 : anchor === "start" ? xx + 8 : xx}" y="${oben ? yy - 12 : yy + 20}" text-anchor="${anchor}">${text}</text>`;
+  };
+  if (opt.spitze && iMax !== n - 1) markiere(iMax, `${zahl(reihe.werte[iMax])} am ${datumKurz(plusTage(reihe.start, iMax))}`, true);
+  markiere(n - 1, zahl(reihe.werte[n - 1]), opt.endeOben ?? false);
+  // Hover-Ebene
+  s += `<line class="faden" x1="0" x2="0" y1="${mT - 4}" y2="${mT + ph}" stroke="${dunkel ? "var(--c-white)" : "var(--c-stone)"}" stroke-width="1" opacity="0"/>`;
+  s += `<circle class="fokus" r="5" fill="${linienFarbe}" stroke="${ring}" stroke-width="2" opacity="0"/>`;
+  s += `<rect class="treffer" x="${mL}" y="0" width="${pw}" height="${H}" fill="transparent"/></svg>`;
+  el.innerHTML = s;
+
+  const svg = el.querySelector("svg"), faden = svg.querySelector(".faden"), fokus = svg.querySelector(".fokus");
+  let idx = n - 1;
+  const zeige = (i, cx, cy) => {
+    idx = Math.max(0, Math.min(n - 1, i));
+    const xx = x(idx), yy = y(reihe.werte[idx]);
+    faden.setAttribute("x1", xx); faden.setAttribute("x2", xx); faden.setAttribute("opacity", dunkel ? ".5" : ".35");
+    fokus.setAttribute("cx", xx); fokus.setAttribute("cy", yy); fokus.setAttribute("opacity", "1");
+    const d = plusTage(reihe.start, idx);
+    const r = svg.getBoundingClientRect();
+    tip(`<strong>${zahl(reihe.werte[idx])}</strong>${esc(opt.einheit)}, ${wochentag(d)} ${datum(isoAus(d))}`, cx ?? r.left + xx, cy ?? r.top + yy);
+  };
+  const weg = () => { faden.setAttribute("opacity", "0"); fokus.setAttribute("opacity", "0"); tipWeg(); };
+  svg.addEventListener("pointermove", (ev) => { const r = svg.getBoundingClientRect(); zeige(Math.round(((ev.clientX - r.left - mL) / pw) * (n - 1)), ev.clientX, ev.clientY); });
+  svg.addEventListener("pointerleave", weg);
+  svg.addEventListener("blur", weg);
+  svg.addEventListener("focus", () => zeige(idx));
+  svg.addEventListener("keydown", (ev) => {
+    const schritt = { ArrowLeft: -1, ArrowRight: 1, PageUp: -7, PageDown: 7 }[ev.key];
+    if (schritt) { ev.preventDefault(); zeige(idx + schritt); }
+    if (ev.key === "Home") { ev.preventDefault(); zeige(0); }
+    if (ev.key === "End") { ev.preventDefault(); zeige(n - 1); }
+  });
+}
+const beobachter = new ResizeObserver((eintraege) => { for (const e of eintraege) { const d = DIAGRAMME.get(e.target.id); if (d) zeichneLinie(e.target, d); } });
+function diagrammeZeichnen(root) { root.querySelectorAll(".diagramm").forEach((el) => { const d = DIAGRAMME.get(el.id); if (d) { zeichneLinie(el, d); beobachter.observe(el); } }); }
+
+/* Tooltip */
+const TIP = document.getElementById("tip");
+function tip(html, cx, cy) {
+  TIP.innerHTML = html; TIP.classList.add("sichtbar");
+  const r = TIP.getBoundingClientRect();
+  let l = cx + 14, t = cy - r.height - 14;
+  if (l + r.width > innerWidth - 8) l = cx - r.width - 14;
+  if (t < 8) t = cy + 18;
+  TIP.style.left = l + "px"; TIP.style.top = t + "px";
+}
+const tipWeg = () => TIP.classList.remove("sichtbar");
+
+/* ============================================================
+   Befunde: aus den erfassten Werten gerechnet
+   ============================================================ */
+function befunde(e) {
+  const b = [];
+  const aufr = kz(e, "aufrufe"), wz = kz(e, "wiedergabezeit_h"), abo = kz(e, "abonnenten_netto");
+  const werbung = anteil(e, "traffic", "YouTube-Werbung");
+  if (werbung != null) b.push({
+    stufe: werbung >= 50 ? "amber" : "gruen", titel: werbung >= 50 ? "Reichweite kommt fast nur aus Werbung" : "Reichweite überwiegend organisch",
+    zahl: proz(werbung), text: `der Aufrufe stammen aus YouTube-Werbung. Über Suche, externe Seiten und Empfehlungen kommen ${proz(100 - werbung)}.`,
+    rechnung: `Quelle: ${vt(e, "traffic").titel}, ${zeitraum(vt(e, "traffic"))}. Organisch = 100 − ${NF1.format(werbung)}`
+  });
+  if (aufr && wz != null) {
+    const sek = (wz * 3600) / aufr;
+    b.push({ stufe: sek < 60 ? "amber" : "gruen", titel: "Kurze Sehdauer je Aufruf", zahl: `${NF1.format(sek)} s`,
+      text: "werden im Schnitt pro Aufruf angesehen. Das passt zu vielen Werbeaufrufen, die früh übersprungen werden.",
+      rechnung: `Abgeleitet: ${zahl(wz)} h × 3.600 ÷ ${zahl(aufr)} Aufrufe, ${zeitraum(e.kennzahlen.aufrufe)}` });
+  }
+  if (aufr && abo) b.push({ stufe: aufr / abo > 5000 ? "amber" : "gruen", titel: "Kaum Abos aus den Aufrufen", zahl: `1 : ${zahl(Math.round(aufr / abo))}`,
+    text: `Ein neues Abo (netto) auf ${zahl(Math.round(aufr / abo))} Aufrufe. Insgesamt ${vorz(abo)} Abonnenten im Zeitraum.`,
+    rechnung: `Abgeleitet: ${zahl(aufr)} ÷ ${zahl(abo)}, ${zeitraum(e.kennzahlen.abonnenten_netto)}` });
+  const regel = anteil(e, "wiedergabeverhalten", "Regelmäßige Zuschauer"), aboWz = anteil(e, "abo_wiedergabe", "Abonniert");
+  if (regel != null) b.push({ stufe: regel < 5 ? "amber" : "gruen", titel: "Fast nur Erstkontakte", zahl: proz(regel),
+    text: `der Zuschauer kommen regelmäßig wieder${aboWz != null ? `, und nur ${proz(aboWz)} der Wiedergabezeit entfällt auf Abonnenten` : ""}.`,
+    rechnung: `Quelle: ${vt(e, "wiedergabeverhalten").titel}${aboWz != null ? " und " + vt(e, "abo_wiedergabe").titel : ""}` });
+  const alter = vt(e, "alter")?.werte || [];
+  const kern = ["25–34", "35–44"].map((n) => alter.find((w) => w.name === n)?.anteil).filter((v) => v != null);
+  const de = anteil(e, "regionen", "Deutschland"), mobil = anteil(e, "geraete", "Mobiltelefon");
+  if (kern.length === 2 || de != null || mobil != null) b.push({ stufe: "gruen", titel: "Zielgruppe trifft den Markt",
+    zahl: kern.length === 2 ? proz(kern[0] + kern[1]) : proz(de),
+    text: [kern.length === 2 ? "der Aufrufe kommen von 25- bis 44-Jährigen" : "", de != null ? `${proz(de)} aus Deutschland` : "", mobil != null ? `${proz(mobil)} der Wiedergabezeit auf dem Smartphone` : ""].filter(Boolean).join(", ") + ".",
+    rechnung: kern.length === 2 ? `Abgeleitet: ${NF1.format(kern[0])} + ${NF1.format(kern[1])} (Alter, ${zeitraum(vt(e, "alter"))})` : "Quelle: Top-Regionen" });
+  const st = e.aktivitaet?.stufen;
+  if (st) {
+    const mittel = Array.from({ length: 24 }, (_, h) => st.reduce((a, t) => a + t[h], 0) / 7);
+    const top = Math.max(...mittel), stunden = mittel.map((v, h) => (v >= top - 0.3 ? h : -1)).filter((h) => h >= 0);
+    const emp = e.upload_empfehlung?.woechentlich;
+    b.push({ stufe: "gruen", titel: "Zuschauer sind abends aktiv", zahl: `${stunden[0]}–${stunden[stunden.length - 1] + 1} Uhr`,
+      text: `ist die aktivste Zeit über alle Wochentage.${emp ? ` TubeBuddy empfiehlt ${TAGE_LANG[emp.tag]}, ${emp.uhrzeit} Uhr für Uploads.` : ""}`,
+      rechnung: "Abgeleitet aus den Farbstufen der Studio-Heatmap (Näherung)" });
+  }
+  return b;
+}
+
+/* ============================================================
+   Ansichten
+   ============================================================ */
+function renderUebersicht(e) {
+  const v = vorher(), k = e.kennzahlen || {};
+  const reihe = e.reihen?.aufrufe_taeglich;
+  const held = `<article class="karte on-deep s-8">
+    <div class="karte-kopf">
+      <div><h3>Aufrufe</h3><div class="karte-unter">${zeitraum(k.aufrufe) ? zeitraum(k.aufrufe)[0].toUpperCase() + zeitraum(k.aufrufe).slice(1) : ""}, bis ${datum(e.stand)}</div></div>
+      <div style="display:flex;gap:8px;align-items:center">${reihe?.genauigkeit === "naeherung" ? naeherung(reihe.hinweis) : ""}${reihe ? `<button class="ikon-knopf" type="button" data-tabelle="held" aria-pressed="false" aria-label="Aufrufe als Tabelle zeigen" title="Als Tabelle zeigen">${ik("table")}</button>` : ""}</div>
+    </div>
+    <div class="held-zeile">
+      <div class="held-zahl">${zahl(kz(e, "aufrufe"))}</div>
+      <div class="held-teile">
+        <div><strong>${zahl(kz(e, "aufrufe_28"))}</strong>letzte 28 Tage</div>
+        <div><strong>${zahl(kz(e, "aufrufe_videos"))}</strong>Videos</div>
+        <div><strong>${zahl(kz(e, "aufrufe_shorts"))}</strong>Shorts</div>
+      </div>
+    </div>
+    ${v ? `<div style="margin-bottom:8px">${deltaHtml(kz(e, "aufrufe"), kz(v, "aufrufe")).replace('class="kachel-zeitraum"', 'class="karte-unter" style="display:inline;margin-left:8px"')}</div>` : ""}
+    <div class="ansicht-diagramm">${reihe ? linie("d-aufrufe", reihe, { hoehe: 330, dunkel: true, spitze: true, band: 28, bandText: "letzte 28 Tage", einheit: " Aufrufe", beschreibung: `Aufrufe pro Tag vom ${datum(reihe.start)} bis ${datum(e.stand)}. Pfeiltasten wählen einen Tag.` }) : `<p class="karte-unter">Keine Tageswerte erfasst. Im Erfassungsdialog lässt sich der CSV-Export aus YouTube Studio laden.</p>`}</div>
+    <div class="ansicht-tabelle">${reihe ? tabelleReihe(reihe, "Aufrufe") : ""}</div>
+    ${reihe?.genauigkeit === "naeherung" ? `<div class="karte-fuss">${esc(reihe.hinweis)}</div>` : ""}
+  </article>`;
+  const wzTrend = k.wiedergabezeit_h?.trend === "runter" ? `<span class="marke marke-amber">laut Studio unter dem Üblichen</span>` : "";
+  const stapel = `<div class="stapel s-4">
+    ${kachel({ label: "Aufrufe in den letzten 48 Std.", icon: "eye", wert: zahl(kz(e, "aufrufe_48h")), roh: kz(e, "aufrufe_48h"), alt: v ? kz(v, "aufrufe_48h") : undefined })}
+    ${kachel({ label: "Abonnenten insgesamt", icon: "user", wert: zahl(kz(e, "abonnenten_gesamt")), roh: kz(e, "abonnenten_gesamt"), alt: v ? kz(v, "abonnenten_gesamt") : undefined })}
+    ${kachel({ label: "Abonnenten, Saldo", icon: "user", zr: zeitraum(k.abonnenten_netto), wert: vorz(kz(e, "abonnenten_netto")), roh: kz(e, "abonnenten_netto"), alt: v ? kz(v, "abonnenten_netto") : undefined })}
+    ${kachel({ label: "Wiedergabezeit", icon: "clock", zr: zeitraum(k.wiedergabezeit_h), wert: zahl(kz(e, "wiedergabezeit_h")), roh: kz(e, "wiedergabezeit_h"), einheit: "Std.", alt: v ? kz(v, "wiedergabezeit_h") : undefined, extra: wzTrend })}
+  </div>`;
+  const bf = befunde(e);
+  const befundHtml = bf.length ? `<div class="befunde">${bf.map((x) => `<article class="befund ${x.stufe}">
+      <div style="display:flex;justify-content:space-between;gap:10px;align-items:center"><h3>${esc(x.titel)}</h3>
+      <span class="marke ${x.stufe === "amber" ? "marke-amber" : x.stufe === "rot" ? "marke-rot" : "marke-gruen"}">${ik(x.stufe === "gruen" ? "check" : "warning")}${x.stufe === "gruen" ? "Stärke" : "Beobachten"}</span></div>
+      <div class="befund-zahl">${x.zahl}</div><p>${x.text}</p><div class="rechnung">${esc(x.rechnung)}</div></article>`).join("")}</div>` : `<p>Für Befunde fehlen noch Werte.</p>`;
+  const ga = (e.videos || []).filter((x) => x.aufrufe_48h != null).sort((a, b) => b.aufrufe_48h - a.aufrufe_48h);
+  const gerade = ga.length ? karte({ titel: "Gerade angesehen", unter: "Aufrufe, letzte 48 Stunden", spalte: "s-6",
+    inhalt: anteileListe(ga.map((x) => ({ name: x.titel, anteil: x.aufrufe_48h }))).replace(/(\d+),0 %/g, "$1"),
+  }) : "";
+  const ki = e.ki_zusammenfassung ? `<article class="karte s-6"><div class="karte-kopf"><div><h3>Zusammenfassung von YouTube</h3><div class="karte-unter">${esc(e.ki_zusammenfassung.quelle)}. Wortlaut aus dem Studio, nicht geprüft.</div></div></div>
+    <p class="ki-titel">${esc(e.ki_zusammenfassung.titel)}</p><p class="ki-text">${esc(e.ki_zusammenfassung.text)}</p></article>` : "";
+  return `<div class="abschnitt"><div class="raster">${held}${stapel}</div></div>
+    <div class="abschnitt"><div class="abschnitt-kopf"><h2>Befunde</h2><p>Aus den erfassten Werten gerechnet. Jede Karte nennt ihre Rechnung, damit sie sich am Studio nachprüfen lässt.</p></div>${befundHtml}</div>
+    <div class="abschnitt"><div class="raster">${gerade}${ki}</div></div>`;
+}
+
+function renderInhalte(e) {
+  const v = vorher(), k = e.kennzahlen || {};
+  const typ = k.typische_aufrufe;
+  const kacheln = `<div class="raster">
+    <div class="s-3">${kachel({ label: "Neue Zuschauer", icon: "user", zr: zeitraum(k.neue_zuschauer), wert: zahl(kz(e, "neue_zuschauer")), roh: kz(e, "neue_zuschauer"), alt: v ? kz(v, "neue_zuschauer") : undefined })}</div>
+    <div class="s-3">${kachel({ label: "Regelmäßige Zuschauer", icon: "user", zr: zeitraum(k.regelm_zuschauer), wert: zahl(kz(e, "regelm_zuschauer")), roh: kz(e, "regelm_zuschauer"), alt: v ? kz(v, "regelm_zuschauer") : undefined })}</div>
+    <div class="s-3">${kachel({ label: "Abonnenten, Saldo", icon: "user", zr: zeitraum(k.abonnenten_netto_28), wert: vorz(kz(e, "abonnenten_netto_28")), roh: kz(e, "abonnenten_netto_28"), alt: v ? kz(v, "abonnenten_netto_28") : undefined })}</div>
+    <div class="s-3">${kachel({ label: "Typische Aufrufzahlen", icon: "target", zr: typ?.hinweis || "", wert: typ ? `${zahl(typ.von)}–${zahl(typ.bis)}` : null })}</div>
+  </div>`;
+  const vids = e.videos || [];
+  const maxA = Math.max(...vids.map((x) => x.aufrufe_28 ?? 0), 1);
+  const reihen = [...vids].sort((a, b) => (b.aufrufe_28 ?? -1) - (a.aufrufe_28 ?? -1) || (b.neue_zuschauer_28 ?? 0) - (a.neue_zuschauer_28 ?? 0));
+  const tab = `<div class="tabelle-huelle"><table><thead><tr><th class="video-rang">#</th><th>Video</th><th class="zahl">Aufrufe</th><th class="zahl">Neue Zuschauer</th><th class="zahl">48 Std.</th></tr></thead><tbody>
+    ${reihen.map((x, i) => `<tr><td class="video-rang">${i + 1}</td><td class="video-zelle"><span class="video-titel" title="${esc(x.titel)}">${esc(x.titel)}</span></td>
+      <td class="zahl ${x.aufrufe_28 == null ? "leer" : ""}">${x.aufrufe_28 == null ? "nicht erfasst" : `<span class="zellbalken"><span class="spur"><i style="width:${(x.aufrufe_28 / maxA) * 100}%"></i></span>${zahl(x.aufrufe_28)}</span>`}</td>
+      <td class="zahl ${x.neue_zuschauer_28 == null ? "leer" : ""}">${x.neue_zuschauer_28 == null ? "nicht erfasst" : zahl(x.neue_zuschauer_28)}</td>
+      <td class="zahl ${x.aufrufe_48h == null ? "leer" : ""}">${x.aufrufe_48h == null ? "–" : zahl(x.aufrufe_48h)}</td></tr>`).join("")}
+    </tbody></table></div>`;
+  const abgeschnitten = vids.some((x) => /…$/.test(x.titel));
+  const videoKarte = vids.length ? `<article class="karte s-8"><div class="karte-kopf"><div><h3>Beliebteste Videos</h3><div class="karte-unter">Aufrufe und neue Zuschauer, letzte 28 Tage</div></div></div>${tab}
+    ${abgeschnitten ? `<div class="karte-fuss hinweis-zeile">${ik("warning")}<span>Titel sind im Studio abgeschnitten und bleiben es hier, bis der volle Titel in daten.js steht. „Nicht erfasst“ heißt: Das Video stand in dieser Liste im Studio nicht.</span></div>` : ""}</article>` : leerKarte("Beliebteste Videos", "Noch keine Videos erfasst.", "s-8");
+  const tr = vt(e, "traffic");
+  const trKarte = tr ? karte({ titel: tr.titel, unter: vtUnter(tr), spalte: "s-4", inhalt: segmentiert(tr.werte), tabelle: tabelleAnteile(tr.werte) }) : "";
+  const leer = (e.ohne_daten || []).length ? `<div class="abschnitt"><div class="abschnitt-kopf"><h2>Noch ohne Daten</h2><p>Für diese Karten meldet YouTube Studio „Nicht genügend Daten“. Sie erscheinen hier, sobald Werte erfasst sind.</p></div>
+    <ul class="liste-leer">${e.ohne_daten.map((t) => `<li>${ik("clock")}<span>${esc(t)}</span><em>Nicht genügend Daten</em></li>`).join("")}</ul></div>` : "";
+  return `<div class="abschnitt">${kacheln}</div><div class="abschnitt"><div class="raster">${videoKarte}${trKarte}</div></div>${leer}`;
+}
+
+function renderZielgruppe(e) {
+  const zm = e.reihen?.zuschauer_monat;
+  const zmKarte = zm ? `<article class="karte s-8" id="k-zm"><div class="karte-kopf"><div><h3>Zuschauer pro Monat</h3><div class="karte-unter">Gleitend über 28 Tage, bis ${datum(e.stand)}</div></div>
+    <div style="display:flex;gap:8px;align-items:center">${zm.genauigkeit === "naeherung" ? naeherung(zm.hinweis) : ""}<button class="ikon-knopf" type="button" data-tabelle="k-zm" aria-pressed="false" aria-label="Zuschauer pro Monat als Tabelle zeigen" title="Als Tabelle zeigen">${ik("table")}</button></div></div>
+    <div class="ansicht-diagramm">${linie("d-zm", zm, { hoehe: 250, spitze: false, endeOben: true, einheit: " Zuschauer", beschreibung: `Zuschauer pro Monat vom ${datum(zm.start)} bis ${datum(e.stand)}.` })}</div>
+    <div class="ansicht-tabelle">${tabelleReihe(zm, "Zuschauer")}</div>
+    <div class="karte-fuss">Der Sprung Anfang November und der Abfall 28 Tage später gehören zusammen: Die Werbespitze am ${datumKurz(plusTage(e.reihen.aufrufe_taeglich.start, e.reihen.aufrufe_taeglich.werte.indexOf(Math.max(...e.reihen.aufrufe_taeglich.werte))))} läuft nach vier Wochen aus dem Fenster.</div></article>` : "";
+  const wv = vt(e, "wiedergabeverhalten");
+  const wvKarte = wv ? karte({ titel: "Wiedergabeverhalten", unter: vtUnter(wv), spalte: "s-4", inhalt: segmentiert(wv.werte), tabelle: tabelleAnteile(wv.werte) }) : "";
+
+  const al = vt(e, "alter");
+  let alKarte = "";
+  if (al) {
+    const max = Math.max(...al.werte.map((w) => w.anteil ?? 0));
+    const summe = al.werte.reduce((a, w) => a + (w.anteil ?? 0), 0);
+    const fehlt = al.werte.filter((w) => w.anteil == null);
+    const saeulen = `<div class="saeulen" role="img" aria-label="${esc(al.werte.map((w) => `${w.name} Jahre ${w.anteil == null ? "fehlt" : proz(w.anteil)}`).join(", "))}">${al.werte.map((w) => w.anteil == null
+      ? `<div class="saeule leer"><span class="wert">fehlt</span><span class="koerper"></span><span class="name">${esc(w.name)}</span></div>`
+      : `<div class="saeule ${w.anteil === max ? "spitze" : ""}"><span class="wert">${proz(w.anteil)}</span><span class="koerper" style="height:${Math.max(2, (w.anteil / max) * 150)}px"></span><span class="name">${esc(w.name)}</span></div>`).join("")}</div>`;
+    alKarte = karte({ titel: "Alter", unter: vtUnter(al), spalte: "s-6", inhalt: saeulen, tabelle: tabelleAnteile(al.werte),
+      fuss: fehlt.length ? `<div class="hinweis-zeile">${ik("warning")}<span>${fehlt.map((w) => w.name).join(", ")} war im Screenshot nicht sichtbar. Die übrigen Gruppen ergeben ${proz(summe)}; den Rest bitte aus dem Studio nachtragen.</span></div>` : "" });
+  }
+  const ge = vt(e, "geschlecht");
+  const geKarte = ge ? karte({ titel: "Geschlecht", unter: vtUnter(ge), spalte: "s-3", inhalt: segmentiert(ge.werte), tabelle: tabelleAnteile(ge.werte) }) : "";
+  const ab = vt(e, "abo_wiedergabe");
+  const abKarte = ab ? karte({ titel: "Abonnenten an der Wiedergabezeit", unter: vtUnter(ab), spalte: "s-3", inhalt: segmentiert(ab.werte), tabelle: tabelleAnteile(ab.werte) }) : "";
+
+  const listenKarte = (key, spalte, extra) => { const x = vt(e, key); if (!x) return ""; const w = extra ? extra(x.werte) : x.werte; return karte({ titel: x.titel, unter: vtUnter(x), spalte, inhalt: anteileListe(w, { max: 100 }), tabelle: tabelleAnteile(w) }); };
+  const regionenRest = (w) => { const s = w.reduce((a, r) => a + (r.anteil ?? 0), 0); return s < 99.95 ? [...w, { name: "Übrige Länder", anteil: Math.round((100 - s) * 10) / 10, hinweis: "Rechnerisch: 100 % minus angezeigte Länder" }] : w; };
+
+  const st = e.aktivitaet?.stufen;
+  let heatKarte = "";
+  if (st) {
+    const reihenfolge = [1, 2, 3, 4, 5, 6, 0];
+    const emp = e.upload_empfehlung;
+    const empStunde = (t) => emp?.taeglich?.[t] ? parseInt(emp.taeglich[t], 10) : -1;
+    const stufenText = ["sehr wenig", "wenig", "mittel", "viel", "am meisten"];
+    let g = `<div class="heat" role="grid" aria-label="Aktivität nach Wochentag und Stunde">`;
+    reihenfolge.forEach((t) => {
+      g += `<span class="tag">${TAGE_KURZ[t]}</span>`;
+      for (let h = 0; h < 24; h++) g += `<span class="zelle ${emp?.woechentlich?.tag === t && parseInt(emp.woechentlich.uhrzeit, 10) === h ? "empfohlen" : ""}" data-s="${st[t][h]}" data-t="${t}" data-h="${h}" tabindex="-1" aria-label="${TAGE_LANG[t]}, ${h} bis ${h + 1} Uhr: ${stufenText[st[t][h]]}"></span>`;
+    });
+    g += `<span></span>${Array.from({ length: 24 }, (_, h) => `<span class="stunde">${h % 3 === 0 ? h : ""}</span>`).join("")}</div>`;
+    const leg = `<div class="heat-legende"><span>weniger</span>${[0, 1, 2, 3, 4].map((s) => `<i class="zelle" style="background:${["var(--c-hairline)", "var(--c-heat-1)", "var(--c-heat-2)", "var(--c-transition)", "var(--c-deep)"][s]}"></i>`).join("")}<span>mehr</span>${emp ? `<span class="abstand"><span class="ring"></span>Upload-Empfehlung</span>` : ""}</div>`;
+    const tabH = `<div class="tabelle-huelle hoch"><table><thead><tr><th>Stunde</th>${reihenfolge.map((t) => `<th class="zahl">${TAGE_KURZ[t]}</th>`).join("")}</tr></thead><tbody>${Array.from({ length: 24 }, (_, h) => `<tr><td>${h}–${h + 1} Uhr</td>${reihenfolge.map((t) => `<td class="zahl">${st[t][h]}</td>`).join("")}</tr>`).join("")}</tbody></table><p class="karte-unter" style="margin-top:10px">Stufe 0 = sehr wenig, 4 = am meisten.</p></div>`;
+    heatKarte = karte({ titel: "Wann Zuschauer aktiv sind", unter: `Ortszeit ${esc(e.aktivitaet.zeitzone)}, ${zeitraum(e.aktivitaet)}`, spalte: "s-8", klasse: "heat-karte",
+      marke: e.aktivitaet.genauigkeit === "naeherung" ? naeherung("Studio zeigt nur Farbstufen ohne Zahlen. Die Stufen sind daraus abgelesen.") : "",
+      inhalt: g + leg, tabelle: tabH, fuss: "YouTube weist darauf hin, dass der Veröffentlichungszeitpunkt keine nachgewiesene direkte Auswirkung auf die langfristige Leistung eines Videos hat." });
+    if (emp) {
+      heatKarte += `<article class="karte s-4"><div class="karte-kopf"><div><h3>Upload-Empfehlung</h3><div class="karte-unter">${esc(emp.quelle)}</div></div></div>
+        <div class="empfehlung-top"><strong>${emp.woechentlich ? `${TAGE_KURZ[emp.woechentlich.tag]}, ${esc(emp.woechentlich.uhrzeit)}` : "–"}</strong><span>wöchentlich, MEZ</span></div>
+        <div class="kachel-label" style="margin-bottom:10px">Täglich</div>
+        <div class="wochentage">${reihenfolge.map((t) => `<div class="${emp.woechentlich?.tag === t ? "ist" : ""}">${TAGE_KURZ[t]}<b>${esc((emp.taeglich?.[t] || "–").replace(":00", ""))}</b></div>`).join("")}</div>
+        <div class="karte-fuss">Stundenangaben in Uhr. Die Empfehlung stammt aus einer Browser-Erweiterung, nicht aus YouTube Studio.</div></article>`;
+    }
+  }
+  return `<div class="abschnitt"><div class="raster">${zmKarte}${wvKarte}</div></div>
+    <div class="abschnitt"><div class="abschnitt-kopf"><h2>Wer zuschaut</h2></div><div class="raster">${alKarte}${geKarte}${abKarte}
+      ${listenKarte("geraete", "s-4")}${listenKarte("regionen", "s-4", regionenRest)}${listenKarte("untertitel", "s-4")}</div></div>
+    <div class="abschnitt"><div class="abschnitt-kopf"><h2>Wann sie zuschauen</h2></div><div class="raster">${heatKarte}</div></div>`;
+}
+
+function renderVerlauf() {
+  const spalten = [
+    ["Aufrufe", (e) => kz(e, "aufrufe"), (e) => zeitraum(e.kennzahlen?.aufrufe), true],
+    ["Wiedergabezeit (Std.)", (e) => kz(e, "wiedergabezeit_h"), () => "", true],
+    ["Abonnenten insgesamt", (e) => kz(e, "abonnenten_gesamt"), () => "", true],
+    ["Zuschauer/Monat", (e) => kz(e, "zuschauer_monat"), () => "", true],
+    ["Neue Zuschauer", (e) => kz(e, "neue_zuschauer"), () => "", true],
+    ["Anteil Werbung", (e) => anteil(e, "traffic", "YouTube-Werbung"), () => "", false, true]
+  ];
+  const zeilen = [...ERF].reverse().map((e, i, arr) => {
+    const alt = arr[i + 1];
+    return `<tr><td><strong style="color:var(--c-deep)">${datum(e.stand)}</strong>${e.lokal ? ` <span class="marke marke-amber">lokal</span>` : ""}<div class="karte-unter">erfasst am ${datum(e.erfasst_am || e.stand)}</div></td>
+      ${spalten.map(([, f, , gut, prozent]) => { const w = f(e), a = alt ? f(alt) : null; const d = w != null && a != null ? w - a : null;
+        return `<td class="zahl">${w == null ? "–" : prozent ? proz(w) : zahl(w)}${d != null && d !== 0 ? `<div class="delta ${(d > 0) === gut ? "auf" : "ab"}" style="justify-content:flex-end;display:flex">${prozent ? (d > 0 ? "+" : "−") + NF1.format(Math.abs(d)) + " Pkt." : vorz(d)}</div>` : ""}</td>`; }).join("")}</tr>`;
+  }).join("");
+  const naechste = ERF.length ? datum(isoAus(plusTage(ERF[ERF.length - 1].stand, 30))) : "";
+  const hinweis = ERF.length < 2 ? `<article class="karte s-12" style="flex-direction:row;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between"><div class="leerzustand"><h3>Erst eine Erfassung</h3>
+      <p>Der Verlauf entsteht, sobald eine zweite Erfassung vorliegt. Dann zeigen alle Kacheln die Veränderung zur vorherigen.</p>
+      <p>Vorschlag: monatlich erfassen, immer mit dem Zeitraum „90 Tage“ im Studio. Nächster Termin etwa am ${naechste}.</p></div>
+      <button class="btn btn-deep" type="button" data-erfassen>${ik("clipboard")}Daten erfassen</button></article>` : "";
+  return `<div class="abschnitt"><div class="abschnitt-kopf"><h2>Verlauf der Erfassungen</h2><p>Jede Zeile ist ein Stand aus YouTube Studio. Veränderungen beziehen sich auf die Zeile darunter.</p></div>
+    <div class="raster">${hinweis}<article class="karte s-12"><div class="tabelle-huelle"><table><thead><tr><th>Stand</th>${spalten.map(([n]) => `<th class="zahl">${n}</th>`).join("")}</tr></thead><tbody>${zeilen}</tbody></table></div></article></div></div>`;
+}
+
+/* ============================================================
+   Steuerung
+   ============================================================ */
+const ANSICHTEN = ["uebersicht", "inhalte", "zielgruppe", "verlauf"];
+function rendern() {
+  const e = aktiv();
+  DIAGRAMME.clear(); beobachter.disconnect();
+  document.getElementById("erfassen-oeffnen").innerHTML = `${ik("clipboard")}Daten erfassen`;
+  const wahl = document.getElementById("erfassung-wahl");
+  wahl.innerHTML = [...ERF].reverse().map((x) => `<option value="${esc(x.id)}" ${x.id === aktiveId ? "selected" : ""}>Stand ${datum(x.stand)}${x.lokal ? " (lokal)" : ""}</option>`).join("");
+  wahl.parentElement.style.display = ERF.length ? "" : "none";
+  if (!e) {
+    document.getElementById("kopf-stand").textContent = "Noch keine Erfassung. Über „Daten erfassen“ den ersten Stand anlegen.";
+    ANSICHTEN.forEach((a) => (document.getElementById("ansicht-" + a).innerHTML = leerKarte("Keine Daten", "daten.js enthält noch keine Erfassung.", "s-12")));
+    return;
+  }
+  document.getElementById("kopf-stand").textContent = `Stand ${datum(e.stand)}, erfasst am ${datum(e.erfasst_am || e.stand)}`;
+  document.getElementById("fuss-quelle").textContent = e.quelle || "";
+  document.getElementById("ansicht-uebersicht").innerHTML = renderUebersicht(e);
+  document.getElementById("ansicht-inhalte").innerHTML = renderInhalte(e);
+  document.getElementById("ansicht-zielgruppe").innerHTML = renderZielgruppe(e);
+  document.getElementById("ansicht-verlauf").innerHTML = renderVerlauf();
+  const lok = ERF.filter((x) => x.lokal);
+  const lh = document.getElementById("lokal-hinweis");
+  lh.hidden = !lok.length;
+  document.getElementById("lokal-text").textContent = lok.length === 1 ? "Eine Erfassung ist nur in diesem Browser gespeichert. Für alle sichtbar wird sie erst, wenn daten.js ersetzt ist." : `${lok.length} Erfassungen sind nur in diesem Browser gespeichert. Für alle sichtbar werden sie erst, wenn daten.js ersetzt ist.`;
+  zeigeAnsicht(aktuelleAnsicht(), false);
+}
+const aktuelleAnsicht = () => { const h = location.hash.slice(1); return ANSICHTEN.includes(h) ? h : "uebersicht"; };
+function zeigeAnsicht(name, animiert = true) {
+  ANSICHTEN.forEach((a) => {
+    const el = document.getElementById("ansicht-" + a);
+    const an = a === name;
+    if (an && !el.classList.contains("aktiv")) { el.classList.add("aktiv"); if (!animiert) el.style.animation = "none"; else el.style.animation = ""; }
+    if (!an) el.classList.remove("aktiv");
+  });
+  document.querySelectorAll("#reiter a").forEach((a) => { if (a.dataset.ansicht === name) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  strich();
+  diagrammeZeichnen(document.getElementById("ansicht-" + name));
+}
+function strich() {
+  const a = document.querySelector('#reiter a[aria-current="page"]'), s = document.getElementById("reiter-strich");
+  if (!a) return;
+  s.style.width = "100px";
+  s.style.transform = `translateX(${a.offsetLeft + 16}px) scaleX(${(a.offsetWidth - 32) / 100})`;
+}
+addEventListener("hashchange", () => { zeigeAnsicht(aktuelleAnsicht()); });
+addEventListener("resize", strich);
+document.getElementById("erfassung-wahl").addEventListener("change", (ev) => { aktiveId = ev.target.value; rendern(); });
+
+document.addEventListener("click", (ev) => {
+  const t = ev.target.closest("[data-tabelle]");
+  if (t) {
+    const k = t.closest(".karte"); const an = !k.classList.contains("zeigt-tabelle");
+    k.classList.toggle("zeigt-tabelle", an); t.setAttribute("aria-pressed", String(an));
+    t.title = an ? "Als Diagramm zeigen" : "Als Tabelle zeigen";
+    if (!an) diagrammeZeichnen(k);
+  }
+  if (ev.target.closest("[data-erfassen]")) oeffneBlatt();
+});
+/* Tooltip für die Heatmap */
+document.addEventListener("pointerover", (ev) => {
+  const z = ev.target.closest(".heat .zelle[data-t]");
+  if (!z) return;
+  tip(`<strong>${TAGE_LANG[z.dataset.t]}, ${z.dataset.h}–${+z.dataset.h + 1} Uhr</strong>${["sehr wenig", "wenig", "mittel", "viel", "am meisten"][z.dataset.s]} aktiv (Stufe ${z.dataset.s} von 4)${z.classList.contains("empfohlen") ? "<br>Upload-Empfehlung" : ""}`, ev.clientX, ev.clientY);
+});
+document.addEventListener("pointerout", (ev) => { if (ev.target.closest(".heat .zelle")) tipWeg(); });
+
+/* ============================================================
+   Erfassen
+   ============================================================ */
+const KZ_FELDER = [
+  ["Zeitraum 90 Tage (Übersicht)", [
+    ["aufrufe", "Aufrufe", 90], ["aufrufe_videos", "davon Videos", 90], ["aufrufe_shorts", "davon Shorts", 90],
+    ["wiedergabezeit_h", "Wiedergabezeit (Std.)", 90], ["abonnenten_netto", "Abonnenten, Saldo", 90]]],
+  ["Ohne Zeitraum", [["abonnenten_gesamt", "Abonnenten insgesamt"], ["zuschauer_monat", "Zuschauer/Monat"], ["aufrufe_48h", "Aufrufe letzte 48 Std.", null, 48]]],
+  ["Zeitraum 28 Tage (Inhalte)", [["aufrufe_28", "Aufrufe", 28], ["neue_zuschauer", "Neue Zuschauer", 28], ["regelm_zuschauer", "Regelmäßige Zuschauer", 28], ["abonnenten_netto_28", "Abonnenten, Saldo", 28]]]
+];
+let csvReihe = null;
+function formular() {
+  const b = ERF[ERF.length - 1] || {};
+  const ph = (v) => (v == null ? "" : `zuletzt ${typeof v === "number" ? NF.format(v) : v}`);
+  const feld = (name, label, alt, { typ = "text", wert = "", hilfe = "" } = {}) => `<div class="feld"><label for="f-${name}">${label}${hilfe ? ` <small>${hilfe}</small>` : ""}</label><input id="f-${name}" name="${name}" type="${typ}" inputmode="${typ === "text" ? "decimal" : ""}" autocomplete="off" placeholder="${esc(ph(alt))}" value="${esc(wert)}"><div class="feld-fehler" aria-live="polite"></div></div>`;
+  const heute = new Date().toISOString().slice(0, 10);
+  let h = `<fieldset><legend>Stand</legend><p class="feld-hilfe">Der letzte Tag des Zeitraums, wie im Studio unter dem Diagramm angegeben.</p>
+    <div class="felder">${feld("stand", "Stand", null, { typ: "date", wert: heute })}${feld("erfasst_am", "Erfasst am", null, { typ: "date", wert: heute })}</div></fieldset>`;
+  KZ_FELDER.forEach(([titel, felder]) => {
+    h += `<fieldset><legend>${titel}</legend><div class="felder">${felder.map(([k, l]) => feld("kz." + k, l, kz(b, k))).join("")}</div></fieldset>`;
+  });
+  h += `<fieldset><legend>Typische Aufrufzahlen</legend><div class="felder">${feld("typ.von", "von", b.kennzahlen?.typische_aufrufe?.von)}${feld("typ.bis", "bis", b.kennzahlen?.typische_aufrufe?.bis)}</div></fieldset>`;
+  h += `<fieldset><legend>Beliebteste Videos</legend><p class="feld-hilfe">Titel wie im Studio, Werte für die letzten 28 Tage.</p>
+    ${Array.from({ length: 5 }, (_, i) => { const v = b.videos?.[i] || {}; return `<div class="video-felder">${feld(`v${i}.titel`, i === 0 ? "Titel" : "&nbsp;", v.titel)}${feld(`v${i}.aufrufe_28`, i === 0 ? "Aufrufe" : "&nbsp;", v.aufrufe_28)}${feld(`v${i}.neue_zuschauer_28`, i === 0 ? "Neue Zuschauer" : "&nbsp;", v.neue_zuschauer_28)}${feld(`v${i}.aufrufe_48h`, i === 0 ? "48 Std." : "&nbsp;", v.aufrufe_48h)}</div>`; }).join("")}</fieldset>`;
+  Object.entries(b.verteilungen || {}).forEach(([key, x]) => {
+    h += `<fieldset><legend>${esc(x.titel)}</legend><p class="feld-hilfe">${esc(x.basis)}, ${zeitraum(x)}. Anteile in Prozent.</p><div class="felder">${x.werte.map((w, i) => feld(`vt.${key}.${i}`, esc(w.name), w.anteil == null ? null : NF1.format(w.anteil) + " %")).join("")}</div></fieldset>`;
+  });
+  h += `<fieldset><legend>Aufrufe pro Tag</legend><p class="feld-hilfe">Im Studio unter „Erweiterter Modus“ den Zeitraum wählen, Aufrufe als Messwert, dann „Aktuelle Ansicht exportieren“ als CSV. Die Datei „Diagrammdaten.csv“ hier laden. Ohne Datei bleibt die bisherige Reihe stehen.</p>
+    <div class="datei"><input type="file" id="f-csv" accept=".csv,text/csv"><span class="datei-status" id="csv-status"></span></div></fieldset>`;
+  h += `<fieldset><legend>Zusammenfassung von YouTube</legend><div class="felder eins">${feld("ki.titel", "Überschrift", null)}<div class="feld"><label for="f-ki.text">Text</label><textarea id="f-ki.text" name="ki.text" rows="4"></textarea></div></div></fieldset>`;
+  h += `<fieldset><legend>Quelle</legend><div class="felder eins">${feld("quelle", "Quelle", null, { wert: "YouTube Studio, Kanalanalyse" })}</div></fieldset>`;
+  return h;
+}
+function leseCsv(text) {
+  const zeilen = text.replace(/^﻿/, "").split(/\r?\n/).filter((z) => z.trim());
+  if (zeilen.length < 2) throw new Error("Die Datei enthält keine Zeilen.");
+  const trenn = (zeilen[0].match(/;/g) || []).length > (zeilen[0].match(/,/g) || []).length ? ";" : ",";
+  const teile = (z) => z.split(trenn).map((s) => s.replace(/^"|"$/g, "").trim());
+  const kopf = teile(zeilen[0]).map((s) => s.toLowerCase());
+  const iD = kopf.findIndex((s) => /datum|date/.test(s)), iV = kopf.findIndex((s) => /aufrufe|views/.test(s));
+  if (iD < 0 || iV < 0) throw new Error("Spalten „Datum“ und „Aufrufe“ nicht gefunden.");
+  const paare = zeilen.slice(1).map(teile).filter((t) => /^\d{4}-\d{2}-\d{2}$/.test(t[iD])).map((t) => [t[iD], leseZahl(t[iV].replace(/,(?=\d{3}\b)/g, ""))]).sort((a, b) => a[0].localeCompare(b[0]));
+  if (!paare.length) throw new Error("Keine Tageszeilen mit Datum im Format JJJJ-MM-TT gefunden.");
+  const start = paare[0][0], werte = [];
+  const map = new Map(paare);
+  for (let i = 0; ; i++) { const d = isoAus(plusTage(start, i)); if (d > paare[paare.length - 1][0]) break; werte.push(map.get(d) ?? 0); }
+  return { start, genauigkeit: "export", hinweis: "Aus dem CSV-Export von YouTube Studio.", werte };
+}
+function sammle() {
+  const f = document.getElementById("erfassen-form");
+  const val = (n) => f.querySelector(`[name="${CSS.escape(n)}"]`)?.value ?? "";
+  let fehler = 0;
+  f.querySelectorAll("input[type=text]").forEach((i) => {
+    const istZahl = !/titel$|^quelle$|^ki\./.test(i.name);
+    const n = istZahl ? leseZahl(i.value) : null;
+    const bad = istZahl && Number.isNaN(n);
+    i.setAttribute("aria-invalid", bad ? "true" : "false");
+    i.parentElement.querySelector(".feld-fehler").textContent = bad ? "Bitte eine Zahl eingeben, etwa 328.052 oder 90,6." : "";
+    if (bad) fehler++;
+  });
+  if (!val("stand")) { fehler++; meldung("Bitte das Stand-Datum angeben."); }
+  if (fehler) { f.querySelector('[aria-invalid="true"]')?.focus(); return null; }
+  const b = ERF[ERF.length - 1] || {};
+  const z = (n) => leseZahl(val(n));
+  const kennzahlen = {};
+  KZ_FELDER.forEach(([, felder]) => felder.forEach(([k, , tage, stunden]) => { const w = z("kz." + k); kennzahlen[k] = { wert: w, ...(tage ? { tage } : {}), ...(stunden ? { stunden } : {}) }; }));
+  if (z("typ.von") != null || z("typ.bis") != null) kennzahlen.typische_aufrufe = { von: z("typ.von"), bis: z("typ.bis"), tage: 28, hinweis: "erste 28 Tage nach Veröffentlichung" };
+  const videos = Array.from({ length: 5 }, (_, i) => ({ titel: val(`v${i}.titel`).trim(), aufrufe_28: z(`v${i}.aufrufe_28`), neue_zuschauer_28: z(`v${i}.neue_zuschauer_28`), aufrufe_48h: z(`v${i}.aufrufe_48h`) })).filter((v) => v.titel);
+  const verteilungen = {};
+  Object.entries(b.verteilungen || {}).forEach(([key, x]) => {
+    const werte = x.werte.map((w, i) => ({ name: w.name, anteil: z(`vt.${key}.${i}`), ...(w.hinweis ? { hinweis: w.hinweis } : {}) }));
+    if (werte.some((w) => w.anteil != null)) verteilungen[key] = { ...x, werte };
+  });
+  const stand = val("stand");
+  const neu = { id: stand, stand, erfasst_am: val("erfasst_am") || stand, quelle: val("quelle").trim(), kennzahlen, videos, verteilungen, reihen: {}, ohne_daten: [] };
+  if (csvReihe) neu.reihen.aufrufe_taeglich = csvReihe;
+  if (val("ki.titel").trim()) neu.ki_zusammenfassung = { titel: val("ki.titel").trim(), text: val("ki.text").trim(), quelle: "Von KI generiert (YouTube Studio)" };
+  return neu;
+}
+function dateiText(liste) {
+  const sauber = liste.map(({ lokal, ...r }) => r);
+  return `/* ============================================================
+   BKM MANNESMANN AG – YOUTUBE-DASHBOARD, DATEN
+   Erzeugt am ${datum(new Date().toISOString().slice(0, 10))} über „daten.js herunterladen“.
+   Regeln: Werte wie in YouTube Studio, fehlende Werte als null,
+   Anteile als Zahl in Prozent. Siehe dashboards/youtube/README.md.
+   ============================================================ */
+
+window.BKM_YOUTUBE = ${JSON.stringify({ kanal: DATEI.kanal, erfassungen: sauber }, null, 2)};
+`;
+}
+function herunterladen(liste) {
+  const blob = new Blob([dateiText(liste)], { type: "text/javascript;charset=utf-8" });
+  const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: "daten.js" });
+  document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  meldung("daten.js heruntergeladen. Im Ordner dashboards/youtube/ ersetzen.");
+}
+let meldungTimer;
+function meldung(text) { const m = document.getElementById("meldung"); m.innerHTML = ik("check") + esc(text); m.classList.add("sichtbar"); clearTimeout(meldungTimer); meldungTimer = setTimeout(() => m.classList.remove("sichtbar"), 3200); }
+
+const BLATT = document.getElementById("blatt"), SCHLEIER = document.getElementById("schleier");
+let zuvorFokus = null;
+function oeffneBlatt() {
+  zuvorFokus = document.activeElement; csvReihe = null;
+  document.getElementById("erfassen-form").innerHTML = formular();
+  document.getElementById("f-csv").addEventListener("change", async (ev) => {
+    const st = document.getElementById("csv-status"); const datei = ev.target.files[0];
+    if (!datei) return;
+    try { csvReihe = leseCsv(await datei.text()); st.textContent = `${csvReihe.werte.length} Tage ab ${datum(csvReihe.start)}, zusammen ${zahl(csvReihe.werte.reduce((a, b) => a + b, 0))} Aufrufe.`; st.style.color = "var(--c-transition)"; }
+    catch (err) { csvReihe = null; st.textContent = err.message; st.style.color = "var(--c-rot)"; }
+  });
+  BLATT.removeAttribute("inert"); BLATT.setAttribute("aria-hidden", "false");
+  BLATT.classList.add("offen"); SCHLEIER.classList.add("offen"); document.body.style.overflow = "hidden";
+  setTimeout(() => document.getElementById("f-kz.aufrufe")?.focus({ preventScroll: true }), 60);
+}
+function schliesseBlatt() {
+  BLATT.classList.remove("offen"); SCHLEIER.classList.remove("offen"); document.body.style.overflow = "";
+  BLATT.setAttribute("aria-hidden", "true"); BLATT.setAttribute("inert", ""); zuvorFokus?.focus?.();
+}
+document.getElementById("blatt-schliessen").innerHTML = KREUZ;
+document.getElementById("erfassen-oeffnen").addEventListener("click", oeffneBlatt);
+document.getElementById("blatt-schliessen").addEventListener("click", schliesseBlatt);
+document.getElementById("blatt-abbrechen").addEventListener("click", schliesseBlatt);
+SCHLEIER.addEventListener("click", schliesseBlatt);
+addEventListener("keydown", (ev) => { if (ev.key === "Escape" && BLATT.classList.contains("offen")) schliesseBlatt(); });
+document.getElementById("blatt-speichern").addEventListener("click", () => {
+  const neu = sammle(); if (!neu) return;
+  const lok = lokale().filter((x) => x.id !== neu.id); lok.push(neu);
+  if (!speichereLokal(lok)) { meldung("Speichern im Browser nicht möglich. Bitte daten.js herunterladen."); return; }
+  ERF = alleErfassungen(); aktiveId = neu.id; schliesseBlatt(); rendern(); meldung(`Stand ${datum(neu.stand)} gespeichert.`);
+});
+document.getElementById("blatt-download").addEventListener("click", () => {
+  const neu = sammle(); if (!neu) return;
+  const liste = [...ERF.filter((x) => x.id !== neu.id), neu].sort((a, b) => a.stand.localeCompare(b.stand));
+  herunterladen(liste);
+});
+document.getElementById("lokal-laden").addEventListener("click", () => herunterladen(ERF));
+
+rendern();
+if (document.fonts) document.fonts.ready.then(strich);
+</script>
+</body>
+</html>

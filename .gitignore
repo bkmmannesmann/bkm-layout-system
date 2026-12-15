@@ -30,3 +30,6 @@ Thumbs.db
 
 # Instagram: entpackte Claude-Design-Archive (entstehen beim Bau neu)
 incoming/instagram/*/_entpackt/
+
+# Gebündeltes YouTube-Dashboard (abgeleitet, enthält die Schriften)
+dashboards/youtube/export/
