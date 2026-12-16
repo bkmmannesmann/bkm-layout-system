@@ -107,7 +107,7 @@
   "packaging": [
     {
       "size": "30 l Hobbock (Komp. A = 17,6 kg; Komp. B = 4,4 kg)",
-      "article_number": "H-001-921"
+      "article_number": "213622-01"
     }
   ],
   "storage": "6 Monate (kühl und trocken, +5 °C bis +35 °C im Originalgebinde)",
@@ -128,9 +128,7 @@
       "Untergrund: Hinweise „trocken oder feucht“, Anwendungsgebiete „trockenen und leicht feuchten“ — eine Formulierung festlegen, ggf. mit Grenzwert und Messverfahren.",
       "Fehlende Pflichtkennwerte für Beschichtungen (Abschnitt 5): Mischungsverhältnis (nur über Gebindemengen 17,6 kg : 4,4 kg ableitbar), Feststoffgehalt, Trocknungs- und Regenfestigkeitszeit, Rissüberbrückung und Klassen nach DIN EN 15814 mit Prüfzeugnis, Untergrundfeuchte mit Messverfahren. Nicht ergänzt, nicht geschätzt.",
       "Vorteile und Eigenschaften gibt es im Quellblatt nicht als Listen. Beide Listen sind aus Sätzen der Produktbeschreibung und der Anwendungsgebiete gebildet und von der Fachabteilung zu bestätigen.",
-      "Lagerfähigkeit „6 Monate“ ohne Bezug (ab Herstellungsdatum?); „kühl“ bei bis +35 °C prüfen. Frostempfindlichkeit fehlt.",
-      "Artikelnummer H-001-921 folgt einer anderen Systematik als die übrigen Blätter (z. B. 125137-01); Einzelartikelnummern für Komponente A und B fehlen.",
-      "Produktbild fehlt: freigestelltes PNG nach assets/images/products/pmbc-2k.png legen."
+      "Lagerfähigkeit „6 Monate“ ohne Bezug (ab Herstellungsdatum?); „kühl“ bei bis +35 °C prüfen. Frostempfindlichkeit fehlt."
     ],
     "changes": [
       "Layout auf das aktuelle BKM-TDS übertragen. Wortlaut von Produktbeschreibung, Technischen Daten, Verbrauch, Anwendungsgebieten, Hinweisen, Gebinde und Lagerung aus dem Quellblatt übernommen; Sie-/Passivform nicht in die Du-Form umgeschrieben (Abschnitt 4.5).",
@@ -139,6 +137,7 @@
       "Aus Platzgründen ganze Sätze weggelassen, weil sie inhaltlich doppelt sind: „… kann durch spritzen, spachteln und rollen … aufgebracht werden“ (Konsistenz nennt nur spritz- und spachtelfähig — rollen offen), „Die beiden Komponenten sind von den Mengen aufeinander abgestimmt“, „Die frische Beschichtung ist vor Regen und starker Sonneneinstrahlung zu schützen!“ und „Die Flächenabdichtung ist vor Beschädigung zu schützen“.",
       "Armierungsgewebe nach Vorgabe der Fachabteilung nur noch als Empfehlung bei hohem Wasserdruck; der Hinweis „Gemäß DIN 18533 Teil 3 ist ein Armierungsgewebe einzubetten“ entfällt. „zu erwartenden hohem“ zu „zu erwartendem hohem“ korrigiert.",
       "Änderungen der Fachabteilung vom 16.12.2026: Eigenschaften ohne „und wasserdicht“ und „Nicht reemulgierbar“; Konsistenz nur „pastös“; Bedingung der Durchhärtungszeit in die Wertespalte; „Wassereinwirkungsklasse“ → „Wasserbeanspruchungsklasse“; W2-E gestrichen; W4-E neu „Spritzwasser am Wandsockel sowie Kapillarwasser in und unter erdberührten Wänden“ (Tabelle und Anwendungsgebiete); Verbrauchsspalte „ohne Zuschlag“; „BKM HS Hohlkehlen- und Sperrmörtel“; Vertiefungen mit BKM BRM Betonreparaturmörtel; „Dichtkehle“; Kratzspachtelung als Voraussetzung ergänzt; Armierungsgewebe bei W3-E in zwei Arbeitsgängen einzubetten.",
+      "Artikelnummer durch die Fachabteilung auf 213622-01 geändert; Produktbild geliefert. Die Angebots-PDF trägt auf Wunsch das Datum des alten Blatts (12/2023) statt des Erstelldatums.",
       "Verbrauch als Verbrauchstabelle nach 5.2; Datentabelle trägt nur den Verweis. Einheiten in die Spaltenköpfe, Zahlen mit gleicher Dezimalstelle (3 mm → 3,00). Kratzspachtelung 1–2 l/m² als eigene Datenzeile; „Alle Angaben sind Laborwerte“ und die Fußnoten unter die Tabelle.",
       "Schreibweisen nach 4.2: „+ 5°C bis + 30°C“ → „+5 °C bis +30 °C“, „0.8 mm“ → „0,8 mm“, „>5 mm“ → „> 5 mm“, „Eintauchtiefe >3m“ → „> 3 m“; Trennstriche „Beschädi-gung“, „aufzu-bringen“ entfernt. Parameter „Schichtdichte“ als Tippfehler zu „Schichtdicke“ korrigiert.",
       "Durchhärtungszeit als Bedingungszeile; die Bedingung steht wörtlich in der Vorlage.",
@@ -146,7 +145,7 @@
       "Verweissatz auf die Verarbeitungsanleitung ersetzt durch Verweis auf den Hinweisblock, da es keine Anleitung gibt.",
       "„Ausgegeben am: 12/2023“ nicht übernommen. Der Kopf trägt das Erstelldatum dieser Datei."
     ],
-    "protocol": "P01 Einheiten vollständig · P02 30 l Hobbock bei 3,75 l/m² ≈ 8 m², bei 5,00 l/m² = 6 m², ohne 25 % Zuschlag · NSD = MTSD / 0,8 stimmt mit „1 mm nass ≈ 0,8 mm trocken“ überein; Verbrauch in l/m² = NSD in mm, schlüssig · P07 W2-E gestrichen · P08 Rissüberbrückung ohne Kennwert · P09 offen: Untergrundfeuchte, Auftragsart rollen; Armierungsgewebe bei W3-E durch Fachabteilung festgelegt · P10 nur Durchhärtung angegeben · P11 BKM HS Hohlkehlen- und Sperrmörtel und BKM MHG haben eigene Datenblätter · P12 offen.",
+    "protocol": "P01 Einheiten vollständig · P02 30 l Hobbock bei 3,75 l/m² ≈ 8 m², bei 5,00 l/m² = 6 m², ohne 25 % Zuschlag · NSD = MTSD / 0,8 stimmt mit „1 mm nass ≈ 0,8 mm trocken“ überein; Verbrauch in l/m² = NSD in mm, schlüssig · P07 W2-E gestrichen · P08 Rissüberbrückung ohne Kennwert · P09 offen: Untergrundfeuchte, Auftragsart rollen; Armierungsgewebe bei W3-E durch Fachabteilung festgelegt · P10 nur Durchhärtung angegeben · P11 BKM HS Hohlkehlen- und Sperrmörtel und BKM MHG haben eigene Datenblätter · P12 213622-01, Format wie übrige Blätter.",
     "continuation_after": 5
   }
 }
