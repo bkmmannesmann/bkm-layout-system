@@ -1,0 +1,159 @@
+{
+  "title": "Technisches Datenblatt – BKM PMBC-2K",
+  "product_name": "BKM PMBC-2K",
+  "product_subtitle": "Bitumendickbeschichtung",
+  "product_short": "Bitumendickbeschichtung",
+  "product_line": "PRO LINE",
+  "line_badge": "../../assets/images/badge-proline.png",
+  "product_image": "../../assets/images/products/pmbc-2k.png",
+  "page_count": 3,
+  "logo": "../../assets/images/logos/logo-deepgreen-green.png",
+  "keyvisual": "../../assets/images/keyvisual-on-light.png",
+  "created_date": "16.12.2026",
+  "description": "BKM PMBC-2K Bitumendickbeschichtung ist eine zweikomponentige, polystyrolschaumgefüllte, thixotrope und polymermodifizierte Bitumen-Dickbeschichtung (PMBC) mit hohem Latexanteil. Das Produkt ist lösungsmittelfrei. Die Verwendung ermöglicht eine nahtlose Flächenabdichtung.",
+  "advantages": [
+    "Nahtlose Flächenabdichtung",
+    "Hohe Schichtdicken in einem Arbeitsgang",
+    "Spritz- und Spachtelverfahren möglich",
+    "Für waagerechte und senkrechte Flächen",
+    "Auch als Zwischenabdichtung einsetzbar",
+    "Haftet auf mineralischen und bituminösen Untergründen"
+  ],
+  "properties": [
+    "Zweikomponentig, polymermodifiziert",
+    "Polystyrolschaumgefüllt",
+    "Hoher Latexanteil",
+    "Lösungsmittelfrei",
+    "Hoch rissüberbrückend, flexibel und wasserdicht",
+    "Nicht reemulgierbar",
+    "Resistent gegen übliche Medien im Erdreich"
+  ],
+  "technical_data_page1": [
+    {
+      "parameter": "Basis",
+      "value": "Bitumenemulsion, Polymer, Latex, Additive und Reaktionspulver (zementhaltig)"
+    },
+    {
+      "parameter": "Farbe",
+      "value": "schwarz"
+    },
+    {
+      "parameter": "Verarbeitungstemperatur",
+      "value": "+5 °C bis +30 °C"
+    },
+    {
+      "parameter": "Konsistenz",
+      "value": "pastös, spritz- und spachtelfähig"
+    },
+    {
+      "parameter": "Dichte",
+      "value": "ca. 0,75 g/cm³"
+    },
+    {
+      "parameter": "Schichtdicke",
+      "value": "1 mm Nassschichtdicke entspricht ca. 0,8 mm Trockenschichtdicke"
+    },
+    {
+      "parameter": "Durchhärtungszeit",
+      "condition": "in Abhängigkeit von Luftfeuchte, Temperatur, Schichtdicke und Untergrund",
+      "value": "2 bis mehrere Tage"
+    },
+    {
+      "parameter": "Verbrauch",
+      "value": "abhängig von der Wassereinwirkungsklasse (siehe Verbrauchstabelle)"
+    },
+    {
+      "parameter": "Verbrauch Kratzspachtelung",
+      "value": "1–2 l/m²"
+    },
+    {
+      "parameter": "GISCODE",
+      "value": "BBP10"
+    }
+  ],
+  "matrix": {
+    "title": "Verbrauchstabelle",
+    "columns": [
+      "Wassereinwirkungsklasse",
+      "MTSD* (mm)",
+      "NSD* (mm)",
+      "Verbrauch (l/⁠m²)"
+    ],
+    "rows": [
+      [
+        "W1-E · Bodenfeuchte und nicht drückendes Wasser",
+        "3,00",
+        "3,75",
+        "3,75"
+      ],
+      [
+        "W2-E · mäßige Einwirkung von drückendem Wasser; Eintauchtiefe > 3 m",
+        "4,00",
+        "5,00",
+        "5,00"
+      ],
+      [
+        "W3-E · Nicht drückendes Wasser auf erdüberschütteten Decken",
+        "4,00",
+        "5,00",
+        "5,00"
+      ],
+      [
+        "W4-E · Spritzwasser & Bodenfeuchte am Wandsockel sowie Kapillarwasser in & unter Wänden",
+        "3,00",
+        "3,75",
+        "3,75"
+      ]
+    ],
+    "note": "Die angegebenen Verbrauchswerte sind Mindestwerte. Eine separate fachgerechte Egalisierung des Untergrundes z. B. durch eine Kratzspachtelung wird vorausgesetzt. Nach DIN 18533 Teil 3 ist ein Schichtdickenzuschlag von mindestens 25 % der Mindesttrockenschichtdicke hinzuzufügen. *MTSD = Mindesttrockenschichtdicke, *NSD = Nassschichtdicke. Alle Angaben sind Laborwerte."
+  },
+  "applications": "BKM PMBC-2K Bitumendickbeschichtung dient zur Ausführung von Bauwerksaußenabdichtungen von Gebäudeteilen in erdberührten Bereichen gemäß DIN EN 15814 und DIN 18533. Es schützt erdberührte Bauteile nach DIN 18533 Teil 3 dauerhaft im Anwendungsbereich W1-E (Bodenfeuchte und nicht drückendes Wasser), W3-E (Nicht drückendes Wasser auf erdüberschütteten Decken) und W4-E (Spritzwasser und Bodenfeuchte am Wandsockel sowie Kapillarwasser in und unter Wänden). Das Produkt ist für den Einsatz auf waagerechten/horizontalen und an senkrechten/vertikalen Flächen geeignet. Darüber hinaus kann die BKM PMBC-2K Bitumendickbeschichtung als Zwischenabdichtung (unter Zementböden) von Bodenplatten, Balkonen und Terrassen eingesetzt werden. Das Material haftet auf allen trockenen und leicht feuchten, mineralischen Untergründen, sowie auf bituminösen Untergründen.",
+  "manual_reference": "Die Hinweise zur Verarbeitung findest du im Abschnitt Hinweise.",
+  "notes": "Der Untergrund muss trocken oder feucht, tragfähig, eben, saugend, fest und sauber sein. Lose Bestandteile, Trennmittel, Schalöl, Fett und andere haftungsvermindernde Trennschichten sind vor der Anwendung von BKM PMBC-2K Bitumendickbeschichtung zu entfernen. Schadhafte Stellen, Risse und Löcher sind vorher mit BKM HS Sperrmörtel zu egalisieren. Vertiefungen > 5 mm sind mit BKM HS Sperrmörtel zu verschließen. Risse sind separat zu behandeln bzw. abzudichten, in der Regel durch Injektion. Betonoberflächen sind ggfs. vorzubereiten in Form von z. B. Sandstrahlen. Ein Voranstrich ist grundsätzlich empfehlenswert und erhöht die Haftung zum Untergrund und dient als Staubbindung. Als Voranstrich eignet sich BKM MHG. Die Komponente A wird vor der Verarbeitung mit einem langsam laufenden Rührwerk kurz aufgemischt. Die Zugabe des Reaktionspulvers erfolgt dann portionsweise. Beide Komponenten werden dann mit dem Rührwerk intensiv gemischt (mind. 3 Minuten). Das Material ist verarbeitungsfähig, wenn eine homogene, knotenfreie Masse entstanden ist. BKM PMBC-2K Bitumendickbeschichtung darf nicht bei Frost oder drohendem Regen verarbeitet werden. Eine Hohlkehle/Dichtungskehle ist vor der Flächenabdichtung mit BKM HS Sperrmörtel herzustellen. Auf eine ordnungsgemäße Ausführung der Abdichtung im Bereich von Fugen, An- und Abschlüssen sowie Durchdringungen ist besonders zu achten. Bei zu erwartenden hohem Wasserdruck empfehlen wir eine Verarbeitung in 2 Arbeitsgängen unter mittiger Einlage eines Armierungsgewebes. Schutz- und Drainschichten sind erst nach vollständiger Durchtrocknung der Abdichtungsschicht aufzubringen. Wir empfehlen zum Abdichtungsschutz den Einsatz von geeigneten Schutzschichten wie Noppenbahnen. Die gesamte Abdichtung ist vor zu schneller Austrocknung (Wind, Sonne), Frost und Regen zu schützen. Die geforderte Trockenschichtdicke darf an keiner Stelle unterschritten werden. Die geforderte Nassschichtdicke darf an keiner Stelle um mehr als 100 % überschritten werden. Bei Arbeitsunterbrechungen muss die PMBC auf „Null ausgezogen“ werden und darf nicht an der Gebäudeecke enden. Gemäß DIN 18533 Teil 3 ist ein Armierungsgewebe einzubetten. Die Abdichtung ist gemäß DIN 18533 Teil 1 zu schützen. Die Schichtdickenkontrolle erfolgt durch Messungen der Nassschichtdicken nach DIN 18533 Beiblatt 2. Sie muss gemäß DIN 18533 Teil 3 an mindestens 20 Messungen je Ausführungsobjekt bzw. mindestens 20 Messungen je 100 m² erfolgen. Zur Prüfung der Durchtrocknung und Haftung der aufgetragenen PMBC-Abdichtung ist die PMBC in Teilbereichen über den 15 cm-Anschlussbereich weiter zu führen. In diesen Bereichen ist die Durchtrocknung und Haftung zerstörend zu prüfen. Das Ergebnis dieser Überprüfung ist zu dokumentieren. Die Ergebnisse der Schichtdicken- und Durchtrocknungskontrollen müssen gemäß DIN 18533 Teil 3 in einem Ausführungsprotokoll dokumentiert werden. Arbeitsgeräte sind im frischen Zustand mit Wasser, abgebundene Rückstände sind mit Lösungsmitteln zu entfernen.",
+  "notes_on_page3": true,
+  "sds_reference": "Die Gefahrenhinweise und Sicherheitsratschläge auf den Sicherheitsdatenblättern und den Gebindeetiketten sind zu beachten.",
+  "packaging": [
+    {
+      "size": "30 l Hobbock (Komp. A = 17,6 kg; Komp. B = 4,4 kg)",
+      "article_number": "H-001-921"
+    }
+  ],
+  "storage": "6 Monate (kühl und trocken, +5 °C bis +35 °C im Originalgebinde)",
+  "disposal": "Die Entsorgung muss gemäß den örtlichen Vorschriften erfolgen. Restentleerte Verpackungen können der Wiederverwertung zugeführt werden.",
+  "legal": [
+    "Diese Hinweise basieren auf unserem aktuellen Wissensstand und Erfahrungen, unter der Voraussetzung, dass unsere Produkte ordnungsgemäß gelagert und eingesetzt werden. Aufgrund unterschiedlicher Materialien und Bedingungen können wir keine Garantie für das Arbeitsergebnis übernehmen. Eine Haftung unsererseits besteht nur bei nachweislichem Vorsatz oder grober Fahrlässigkeit.",
+    "Der Anwender ist verantwortlich, die Produkte auf deren Eignung für den vorgesehenen Zweck zu prüfen. Die jeweils aktuelle Produktspezifikation sollte berücksichtigt werden. Änderungen sind vorbehalten. Eventuelle Schutzrechte Dritter sind zu beachten.",
+    "Für die Qualität unserer Produkte bürgen wir gemäß unseren Verkaufs- und Lieferbedingungen. Eine Garantie für den Anwendungserfolg wird nicht übernommen. Unsere technischen Datenblätter bieten eine unverbindliche Beratung und erfordern schriftliche Zustimmung für Zusicherungen, die darüber hinausgehen."
+  ],
+  "final_note": "Achten Sie bitte auf das neueste Produktdatenblatt als verbindliche Informationsquelle.",
+  "copyright_line": "Copyright BKM.MANNESMANN AG - Wideystraße 23 - 59174 Kamen - Germany - Phone: +49 (0) 2307 99 034 0 - www.bkm-mannesmann.de",
+  "copyright_line2": "All rights reserved. Reproduction only with our permission.",
+  "review_page_count": 2,
+  "review": {
+    "open_points": [
+      "Kurzfristige Angebotsfassung: Grundlage ist allein das bisherige Datenblatt (Ausgabe 12/2023). Eine Verarbeitungsanleitung gibt es nicht; die Prüfung durch Anwendungstechnik und Qualitätsmanagement steht aus. Die Widersprüche unten sind bewusst nicht als sichtbare Marker in die Seiten 1–3 gesetzt, damit das Blatt einem Angebot beiliegen kann — vor einem Release sind sie als ZU-PRÜFEN-Marker nachzutragen oder zu klären.",
+      "W2-E: Die Verbrauchstabelle führt W2-E (drückendes Wasser, Eintauchtiefe > 3 m), die Anwendungsgebiete nennen nur W1-E, W3-E und W4-E. Nach DIN 18533 ist eine PMBC bei Eintauchtiefe > 3 m (W2.2-E) nicht vorgesehen. Zeile streichen oder auf W2.1-E (≤ 3 m) korrigieren und in die Anwendungsgebiete aufnehmen.",
+      "Armierungsgewebe: Hinweis „Gemäß DIN 18533 Teil 3 ist ein Armierungsgewebe einzubetten“ (immer) gegenüber „Bei zu erwartenden hohem Wasserdruck empfehlen wir … Armierungsgewebe“ (nur bei hohem Wasserdruck). Bedingung klären; „hohem Wasserdruck“ passt zudem nicht zu den genannten Klassen W1-E, W3-E, W4-E.",
+      "Untergrund: Hinweise „trocken oder feucht“, Anwendungsgebiete „trockenen und leicht feuchten“ — eine Formulierung festlegen, ggf. mit Grenzwert und Messverfahren.",
+      "Fehlende Pflichtkennwerte für Beschichtungen (Abschnitt 5): Mischungsverhältnis (nur über Gebindemengen 17,6 kg : 4,4 kg ableitbar), Feststoffgehalt, Trocknungs- und Regenfestigkeitszeit, Rissüberbrückung und Klassen nach DIN EN 15814 mit Prüfzeugnis, Untergrundfeuchte mit Messverfahren. Nicht ergänzt, nicht geschätzt.",
+      "Vorteile und Eigenschaften gibt es im Quellblatt nicht als Listen. Beide Listen sind aus Sätzen der Produktbeschreibung und der Anwendungsgebiete gebildet und von der Fachabteilung zu bestätigen.",
+      "Lagerfähigkeit „6 Monate“ ohne Bezug (ab Herstellungsdatum?); „kühl“ bei bis +35 °C prüfen. Frostempfindlichkeit fehlt.",
+      "Artikelnummer H-001-921 folgt einer anderen Systematik als die übrigen Blätter (z. B. 125137-01); Einzelartikelnummern für Komponente A und B fehlen.",
+      "Produktbild fehlt: freigestelltes PNG nach assets/images/products/pmbc-2k.png legen."
+    ],
+    "changes": [
+      "Layout auf das aktuelle BKM-TDS übertragen. Wortlaut von Produktbeschreibung, Technischen Daten, Verbrauch, Anwendungsgebieten, Hinweisen, Gebinde und Lagerung aus dem Quellblatt übernommen; Sie-/Passivform nicht in die Du-Form umgeschrieben (Abschnitt 4.5).",
+      "Produktbeschreibung von ca. 800 auf 272 Zeichen gekürzt, durch Weglassen ganzer Sätze (Verdunstung/Durchtrocknung, pastös standfeste Einstellung, nicht reemulgierbar, Resistenz im Erdreich). Deren Aussagen stehen in Eigenschaften und Vorteilen. Fehlender Schlusspunkt ergänzt.",
+      "Untergrundvorbereitung, Verarbeitung, Hinweise und Reinigung zu einem Hinweisblock zusammengeführt (Vorlage hat nur einen Absatz); Block wegen Länge geschlossen auf Seite 3 (notes_on_page3).",
+      "Aus Platzgründen ganze Sätze weggelassen, weil sie inhaltlich doppelt sind: „… kann durch spritzen, spachteln und rollen … aufgebracht werden“ (Konsistenz nennt nur spritz- und spachtelfähig — rollen offen), „Die beiden Komponenten sind von den Mengen aufeinander abgestimmt“, „Die frische Beschichtung ist vor Regen und starker Sonneneinstrahlung zu schützen!“ und „Die Flächenabdichtung ist vor Beschädigung zu schützen“.",
+      "Verbrauch als Verbrauchstabelle nach 5.2; Datentabelle trägt nur den Verweis. Einheiten in die Spaltenköpfe, Zahlen mit gleicher Dezimalstelle (3 mm → 3,00). Kratzspachtelung 1–2 l/m² als eigene Datenzeile; „Alle Angaben sind Laborwerte“ und die Fußnoten unter die Tabelle.",
+      "Schreibweisen nach 4.2: „+ 5°C bis + 30°C“ → „+5 °C bis +30 °C“, „0.8 mm“ → „0,8 mm“, „>5 mm“ → „> 5 mm“, „Eintauchtiefe >3m“ → „> 3 m“; Trennstriche „Beschädi-gung“, „aufzu-bringen“ entfernt. Parameter „Schichtdichte“ als Tippfehler zu „Schichtdicke“ korrigiert.",
+      "Durchhärtungszeit als Bedingungszeile; die Bedingung steht wörtlich in der Vorlage.",
+      "Fixbausteine Entsorgung, Rechtliche Hinweise und Schluss-Hinweis auf den freigegebenen Wortlaut zurückgeführt; die abweichende Langfassung der rechtlichen Hinweise aus 2023 und die alte Telefonnummer im Copyright nicht übernommen.",
+      "Verweissatz auf die Verarbeitungsanleitung ersetzt durch Verweis auf den Hinweisblock, da es keine Anleitung gibt.",
+      "„Ausgegeben am: 12/2023“ nicht übernommen. Der Kopf trägt das Erstelldatum dieser Datei."
+    ],
+    "protocol": "P01 Einheiten vollständig · P02 30 l Hobbock bei 3,75 l/m² ≈ 8 m², bei 5,00 l/m² = 6 m², ohne 25 % Zuschlag · NSD = MTSD / 0,8 stimmt mit „1 mm nass ≈ 0,8 mm trocken“ überein; Verbrauch in l/m² = NSD in mm, schlüssig · P07 offen: W2-E bei > 3 m Eintauchtiefe (siehe Punkt 2) · P08 Rissüberbrückung ohne Kennwert · P09 offen: Untergrundfeuchte, Armierungsgewebe, Auftragsart rollen · P10 nur Durchhärtung angegeben · P11 BKM HS Sperrmörtel und BKM MHG haben eigene Datenblätter · P12 offen.",
+    "continuation_after": 5
+  }
+}
