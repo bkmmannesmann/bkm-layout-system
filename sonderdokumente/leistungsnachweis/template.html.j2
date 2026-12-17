@@ -26,11 +26,9 @@
       <div>Erstelldatum: {{ created_date }}</div>
     </div>
   </header>
-  <div class="band"></div>
 
   <h1 class="title">Technischer Leistungsnachweis</h1>
   <p class="subtitle">{{ product_name }} · Art.-Nr. {{ article_number }}</p>
-  <img class="badge" src="{{ root }}/assets/images/badge-proline.png" alt="{{ product_line }}">
 
   <ol class="fields">
     {% for s in sections %}

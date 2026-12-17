@@ -2,12 +2,12 @@
   "$comment": "Leistungserklärung nach Art. 4 und 6 sowie Anhang III der Verordnung (EU) Nr. 305/2011 in der Fassung der Delegierten Verordnung (EU) Nr. 574/2014. Entwurf: Felder mit [ANGABE FEHLT …] oder [ZU PRÜFEN …] müssen vor Unterschrift und Veröffentlichung geklärt sein.",
   "created_date": "17.12.2026",
   "status": "Entwurf – nicht unterschreiben, nicht veröffentlichen",
-  "dop_number": "[ZU PRÜFEN: Vorschlag DoP-P-001-233-01]",
+  "dop_number": "[ZU PRÜFEN: Vorschlag DoP-1220276-01]",
   "product_name": "BKM FS Aqua",
-  "article_number": "P-001-233",
+  "article_number": "1220276-01",
   "language": "Deutsch",
   "fields": {
-    "kenncode": "BKM FS Aqua – Art.-Nr. P-001-233",
+    "kenncode": "BKM FS Aqua – Art.-Nr. 1220276-01",
     "kenncode_note": "Gebrauchsfertige wasserbasierte Hydrophobierung. Chargennummer siehe Gebinde.",
     "verwendungszweck": "Oberflächenschutzprodukt für Beton nach EN 1504-2 – hydrophobierende Imprägnierung (H) für Verwendungszwecke mit niedrigen Leistungsanforderungen in Hochbau und Ingenieurbau: Schutz gegen das Eindringen von Stoffen (Prinzip 1, Verfahren 1.1), Regulierung des Feuchtehaushalts (Prinzip 2, Verfahren 2.1), Erhöhung des elektrischen Widerstands (Prinzip 8, Verfahren 8.1).",
     "hersteller": "BKM Mannesmann AG\nWideystraße 23\n59174 Kamen\nDeutschland",
@@ -73,7 +73,7 @@
     },
     {
       "title": "Nummer und Kenncode",
-      "text": "Die Nummer der Leistungserklärung ist frei wählbar, muss aber eindeutig und dauerhaft sein und auf der CE-Kennzeichnung erscheinen. Der Vorschlag folgt der Artikelnummer. Der Kenncode muss das Produkt eindeutig bezeichnen – bei mehreren Rezepturen je Rezeptur eine eigene Erklärung."
+      "text": "Die Nummer der Leistungserklärung ist frei wählbar, muss aber eindeutig und dauerhaft sein und auf der CE-Kennzeichnung erscheinen. Der Vorschlag folgt der Artikelnummer 1220276-01. Der Kenncode muss das Produkt eindeutig bezeichnen – bei mehreren Rezepturen je Rezeptur eine eigene Erklärung."
     },
     {
       "title": "Unterschrift",
