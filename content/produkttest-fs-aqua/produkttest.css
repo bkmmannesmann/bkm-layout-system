@@ -1,0 +1,69 @@
+/* Produkttest FS Aqua – Ergänzungen zum TDS-Layout.
+   Nur Palettenwerte aus brand.json; Grundschrift 12 px wie im Datenblatt. */
+
+.pt-head { height: 92mm; }
+.pt-head .tds-head__main { padding-right: calc(var(--tds-keyvisual-w) + 10px); }
+.pt-head .tds-lead { max-width: 132mm; }
+
+.tds-icon img { width: 13px; height: 13px; display: block; }
+
+/* Kennwerte: Kästen wie Gebinde, vier nebeneinander */
+.pt-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 18px; }
+.pt-kpi { background: var(--tds-deep); border-radius: var(--tds-radius); padding: 11px 12px 12px; }
+.pt-kpi strong {
+  display: block; margin-bottom: 6px;
+  font-family: var(--font-display), 'Unbounded', sans-serif; font-weight: 900;
+  font-size: 17px; line-height: 1.15; letter-spacing: -0.025em; color: var(--tds-lime);
+}
+.pt-kpi span { display: block; font-size: 11px; line-height: 1.35; letter-spacing: -0.015em; color: #fff; }
+
+.pt-list { margin: 0 0 18px; padding-left: 14px; font-size: 12px; line-height: 1.6; letter-spacing: -0.015em; color: var(--tds-stone); }
+.pt-list li { margin-bottom: 2px; }
+
+/* Ergebnistabelle: Kopf Deep Green, Zebra Sand */
+.pt-results { width: 100%; border-collapse: separate; border-spacing: 0; border-radius: var(--tds-radius); overflow: hidden; margin-bottom: 8px; }
+.pt-results th {
+  background: var(--tds-deep); color: #fff; font-weight: 700; padding: 6px 8px;
+  font-size: 9.5px; letter-spacing: 0.02em; text-align: left; text-transform: uppercase;
+}
+.pt-results td { padding: 6px 8px; font-size: 11px; line-height: 1.4; letter-spacing: -0.015em; color: var(--tds-stone); vertical-align: top; }
+.pt-results td:first-child { width: 30%; font-weight: 700; color: var(--tds-deep); }
+.pt-results td:nth-child(2) { width: 30%; font-weight: 700; color: var(--tds-transition); }
+.pt-results tbody tr:nth-child(even) { background: var(--tds-sand); }
+
+.pt-text { margin: 0 0 9px; font-size: 12px; line-height: 1.55; letter-spacing: -0.015em; color: var(--tds-stone); text-align: justify; hyphens: auto; }
+.pt-text b { color: var(--tds-deep); }
+.pt-note { margin: 0 0 18px; font-size: 10px; line-height: 1.45; letter-spacing: -0.015em; color: #8a8a8a; }
+
+/* Prüfablauf: nummerierte Schritte */
+.pt-steps { margin: 0 0 14px; padding: 0; list-style: none; counter-reset: s; }
+.pt-steps li {
+  position: relative; padding: 0 0 5px 30px; margin-bottom: 5px;
+  border-bottom: 1px solid var(--tds-hairline);
+  font-size: 12px; line-height: 1.5; letter-spacing: -0.015em; color: var(--tds-stone);
+}
+.pt-steps li:last-child { border-bottom: 0; }
+.pt-steps li::before {
+  counter-increment: s; content: counter(s);
+  position: absolute; left: 0; top: 1px; width: 19px; height: 19px; border-radius: var(--tds-radius);
+  background: var(--tds-deep); color: var(--tds-lime); text-align: center;
+  font-family: var(--font-display), 'Unbounded', sans-serif; font-weight: 900; font-size: 10px; line-height: 19px;
+}
+.pt-steps b { color: var(--tds-deep); }
+
+.pt-formula {
+  background: var(--tds-sand); border-left: 4px solid var(--tds-pure); border-radius: var(--tds-radius);
+  padding: 10px 14px; margin-bottom: 18px; font-size: 12px; line-height: 1.5; letter-spacing: -0.015em; color: var(--tds-stone);
+}
+.pt-formula strong { display: block; margin: 3px 0; font-size: 13px; color: var(--tds-deep); }
+
+.pt-figure { margin: 0 0 18px; }
+.pt-figure svg { width: 100%; height: auto; display: block; border-radius: var(--tds-radius); }
+.pt-figure figcaption { margin-top: 6px; font-size: 10px; line-height: 1.45; color: #8a8a8a; }
+
+.pt-norms { margin: 0 0 18px; padding: 0; list-style: none; }
+.pt-norms li { padding: 5px 0; border-bottom: 1px solid var(--tds-hairline); font-size: 11.5px; letter-spacing: -0.015em; color: var(--tds-stone); }
+.pt-norms li b { display: inline-block; width: 34mm; color: var(--tds-deep); }
+
+.tds-section-title { flex: 1; white-space: nowrap; }
+.tds-runhead__sub { white-space: nowrap; }
