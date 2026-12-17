@@ -16,8 +16,8 @@
       "n": "2",
       "title": "Verwendungszweck",
       "text": [
-        "Hydrophobierende Imprägnierung für saugende, poröse mineralische Fassadenuntergründe, einschließlich geeigneter historischer Fassaden sowie saugenden, porösen Betons und Stahlbetons.",
-        "Im BKM-Labor geprüft: Ziegel, Kalksandstein, saugfähiger Sandstein, Mineralputz und Beton."
+        "Hydrophobierende Imprägnierung für saugende, poröse mineralische Fassadenuntergründe, einschließlich geeigneter historischer Fassaden.",
+        "Im BKM-Labor geprüft: Ziegel, Kalksandstein, saugfähiger Sandstein und Mineralputz."
       ]
     },
     {
@@ -81,7 +81,7 @@
   "review": [
     {
       "title": "Abgrenzung zur Leistungserklärung",
-      "text": "Dieser Nachweis ist eine freiwillige Herstellerangabe auf Grundlage von BKM-Laborprüfungen und enthält Untergründe und Merkmale außerhalb von EN 1504-2. Er trägt deshalb kein CE-Zeichen. CE-Kennzeichnung und Leistungserklärung nach System 4 laufen getrennt, siehe sonderdokumente/leistungserklaerung/ (Leistungserklärung und Etikettvorlage)."
+      "text": "Dieser Nachweis ist eine freiwillige Herstellerangabe auf Grundlage von BKM-Laborprüfungen. Für die Hydrophobierung mineralischer Fassadenuntergründe gibt es keine harmonisierte Norm – deshalb keine Leistungserklärung und kein CE-Zeichen; ein freiwillig angebrachtes CE-Zeichen wäre unzulässig. Beton ist bewusst nicht als Verwendung genannt (Entscheidung 17.12.2026). Soll Beton später aufgenommen werden, ist eine Leistungserklärung nach EN 1504-2 nötig, Entwurf unter sonderdokumente/leistungserklaerung/."
     },
     {
       "title": "Prüfbericht",
