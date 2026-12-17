@@ -81,7 +81,7 @@
   "review": [
     {
       "title": "Abgrenzung zur Leistungserklärung",
-      "text": "Dieser Nachweis ist eine freiwillige Herstellerangabe auf Grundlage von BKM-Laborprüfungen. Er ersetzt keine Leistungserklärung und berechtigt nicht zur CE-Kennzeichnung. Deshalb trägt er kein CE-Zeichen und keinen Verweis auf die Verordnung (EU) Nr. 305/2011."
+      "text": "Dieser Nachweis ist eine freiwillige Herstellerangabe auf Grundlage von BKM-Laborprüfungen und enthält Untergründe und Merkmale außerhalb von EN 1504-2. Er trägt deshalb kein CE-Zeichen. CE-Kennzeichnung und Leistungserklärung nach System 4 laufen getrennt, siehe sonderdokumente/leistungserklaerung/ (Leistungserklärung und Etikettvorlage)."
     },
     {
       "title": "Prüfbericht",

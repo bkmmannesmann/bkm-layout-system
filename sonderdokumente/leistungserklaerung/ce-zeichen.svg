@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 100" style="fill:#000000">
+  <!-- CE-Kennzeichnung nach Anhang II Verordnung (EG) Nr. 765/2008: zwei Halbkreise, E mit verkürztem Mittelstrich.
+       Vor dem Druck mit der Originalvorlage der EU-Kommission abgleichen. -->
+  <path d="M50 0 A50 50 0 0 0 50 100 L50 88 A38 38 0 0 1 50 12 Z"/>
+  <path d="M140 0 A50 50 0 0 0 140 100 L140 88 A38 38 0 0 1 102.5 56 L132 56 L132 44 L102.5 44 A38 38 0 0 1 140 12 Z"/>
+</svg>

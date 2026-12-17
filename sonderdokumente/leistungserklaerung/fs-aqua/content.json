@@ -6,22 +6,18 @@
   "product_name": "BKM FS Aqua",
   "article_number": "P-001-233",
   "language": "Deutsch",
-
   "fields": {
     "kenncode": "BKM FS Aqua – Art.-Nr. P-001-233",
     "kenncode_note": "Gebrauchsfertige wasserbasierte Hydrophobierung. Chargennummer siehe Gebinde.",
-    "verwendungszweck": "Oberflächenschutzprodukt für Beton nach EN 1504-2 – hydrophobierende Imprägnierung (H) für Hochbau und Ingenieurbau: Schutz gegen das Eindringen von Stoffen (Prinzip 1, Verfahren 1.1), Regulierung des Feuchtehaushalts (Prinzip 2, Verfahren 2.1), Erhöhung des elektrischen Widerstands (Prinzip 8, Verfahren 8.1).",
-    "verwendungszweck_marker": "[ZU PRÜFEN: Die Vorlage nennt zusätzlich Ziegel, Kalksandstein, Sandstein, Mineralputz und historische Fassaden. Dafür gibt es keine harmonisierte Norm – diese Verwendungen dürfen nicht in die Leistungserklärung.]",
+    "verwendungszweck": "Oberflächenschutzprodukt für Beton nach EN 1504-2 – hydrophobierende Imprägnierung (H) für Verwendungszwecke mit niedrigen Leistungsanforderungen in Hochbau und Ingenieurbau: Schutz gegen das Eindringen von Stoffen (Prinzip 1, Verfahren 1.1), Regulierung des Feuchtehaushalts (Prinzip 2, Verfahren 2.1), Erhöhung des elektrischen Widerstands (Prinzip 8, Verfahren 8.1).",
     "hersteller": "BKM Mannesmann AG\nWideystraße 23\n59174 Kamen\nDeutschland",
     "bevollmaechtigter": "Nicht zutreffend",
-    "avcp": "System 2+",
-    "avcp_marker": "[ZU PRÜFEN: System 2+ (notifizierte Stelle) oder System 4 – richtet sich nach EN 1504-2, Anhang ZA, und der erklärten Verwendung]",
+    "avcp": "System 4",
     "hen": "EN 1504-2:2004",
-    "notified_body": "[ANGABE FEHLT: Name und Kennnummer der notifizierten Stelle, Nummer der Bescheinigung der Konformität der werkseigenen Produktionskontrolle]",
+    "notified_body": "Nicht relevant (System 4)",
     "ead": "Nicht zutreffend",
     "atd": "Nicht zutreffend"
   },
-
   "performance": [
     {
       "merkmal": "Eindringtiefe",
@@ -46,21 +42,18 @@
     {
       "merkmal": "Gefährliche Stoffe",
       "pruefnorm": "EN 1504-2, Abschnitt 5.3",
-      "leistung": "[ZU PRÜFEN: z. B. „Siehe Sicherheitsdatenblatt“ – Formulierung mit der notifizierten Stelle abstimmen]"
+      "leistung": "[ZU PRÜFEN: z. B. „Siehe Sicherheitsdatenblatt“ – mit dem Sicherheitsdatenblatt abgleichen]"
     }
   ],
   "hts_all": "EN 1504-2:2004",
-
   "website": "[ANGABE FEHLT: Webadresse, unter der die Leistungserklärung abrufbar ist (Art. 7 Abs. 3)]",
   "reach_note": "Das Sicherheitsdatenblatt nach Art. 31 der Verordnung (EG) Nr. 1907/2006 (REACH) wird mit dieser Leistungserklärung bereitgestellt.",
-
   "signature": {
     "intro": "Unterzeichnet für den Hersteller und im Namen des Herstellers von:",
     "name_label": "Name und Funktion",
     "place_label": "Ort und Datum der Ausstellung",
     "sign_label": "Unterschrift"
   },
-
   "review": [
     {
       "title": "Rechtsgrundlage",
@@ -72,11 +65,11 @@
     },
     {
       "title": "Prüfwerte aus der Vorlage nicht verwendbar",
-      "text": "Die Werte des Leistungsnachweises (RILEM-Prüfrohr, Diffusionsproben, Farbmessung, Bewitterung nach SAE J1960, VOC, Schwermetalle) stammen aus BKM-Laborprüfungen nach BKM-Kriterien. Sie sind keine Prüfungen nach EN 14630, EN 13580, EN 13579 oder EN 13581 und dürfen in Abschnitt 7 nicht eingesetzt werden. Erforderlich ist eine Erstprüfung des Produkttyps nach EN 1504-2."
+      "text": "Die Werte des Leistungsnachweises (RILEM-Prüfrohr, Diffusionsproben, Farbmessung, Bewitterung nach SAE J1960, VOC, Schwermetalle) sind keine Prüfungen nach EN 14630, EN 13580, EN 13579 oder EN 13581 und dürfen in Abschnitt 7 und auf der CE-Kennzeichnung nicht eingesetzt werden. Fehlen die Normprüfungen, müssen sie im BKM-Labor nachgeholt werden – erst dann ist die Erklärung unterschriftsreif."
     },
     {
-      "title": "Notifizierte Stelle",
-      "text": "Bei System 2+ muss eine notifizierte Stelle die werkseigene Produktionskontrolle erstbegutachten, laufend überwachen und bescheinigen. Name, Kennnummer und Zertifikatsnummer gehören in Abschnitt 6a. Ohne diese Bescheinigung darf das Produkt nicht mit CE-Kennzeichnung nach EN 1504-2 in Verkehr gebracht werden."
+      "title": "System 4 – Pflichten des Herstellers",
+      "text": "Bei System 4 ist keine notifizierte Stelle beteiligt. Der Hersteller bestimmt den Produkttyp selbst und betreibt eine werkseigene Produktionskontrolle. Die Erstprüfung darf im BKM-Labor stattfinden, muss aber nach den Prüfverfahren der Norm laufen (EN 14630, EN 13580, EN 13579, ggf. EN 13581). Prüfbericht und WPK-Dokumentation zehn Jahre aufbewahren. System 4 gilt nur für Verwendungszwecke mit niedrigen Leistungsanforderungen; wird später ein Merkmal mit System 2+ erklärt, ist doch eine notifizierte Stelle nötig."
     },
     {
       "title": "Nummer und Kenncode",
@@ -85,6 +78,15 @@
     {
       "title": "Unterschrift",
       "text": "Unterschreibt eine vertretungsberechtigte Person des Herstellers (Vorstand, Prokura oder schriftlich bevollmächtigt) mit Name und Funktion. Erst unterschreiben, wenn alle Marker aufgelöst sind. Die Leistungserklärung ist zehn Jahre nach Inverkehrbringen aufzubewahren und in der Sprache des Vertriebslandes bereitzustellen."
+    },
+    {
+      "title": "CE-Kennzeichnung",
+      "text": "Das CE-Zeichen gehört auf das Produkt, das Gebinde-Etikett oder die Begleitunterlagen – nicht auf den Technischen Leistungsnachweis, weil der auch Untergründe und Merkmale außerhalb der Norm enthält. Die beiliegende Etikettvorlage enthält die Pflichtangaben: CE-Zeichen, Jahr der ersten Anbringung, Hersteller, Kenncode, DoP-Nummer, EN 1504-2:2004, Verwendungszweck und erklärte Leistungen. Das CE-Zeichen vor dem Druck mit der Originalvorlage der EU-Kommission abgleichen (Mindesthöhe 5 mm, Proportionen nicht verändern)."
     }
-  ]
+  ],
+  "ce": {
+    "year": "[ANGABE FEHLT: JJ]",
+    "product_type": "Oberflächenschutzprodukt – Hydrophobierende Imprägnierung",
+    "intended_use": "Schutz gegen das Eindringen von Stoffen (1.1), Regulierung des Feuchtehaushalts (2.1), Erhöhung des elektrischen Widerstands (8.1)"
+  }
 }
