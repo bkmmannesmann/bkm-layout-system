@@ -67,3 +67,15 @@
 
 .tds-section-title { flex: 1; white-space: nowrap; }
 .tds-runhead__sub { white-space: nowrap; }
+
+/* Fotostrecke Prüfröhrchen */
+.pt-photos { display: grid; grid-template-columns: 1fr 64mm 64mm; gap: 10px 6px; margin-bottom: 6px; }
+.pt-photos figure { margin: 0; }
+.pt-photos img { width: 100%; height: auto; display: block; border-radius: var(--tds-radius); }
+.pt-photos figcaption { margin-top: 3px; font-size: 10px; font-weight: 700; color: var(--tds-transition); }
+.pt-photos__label { padding-top: 2px; border-top: 3px solid var(--tds-deep); }
+.pt-photos__head {
+  margin: 6px 0 5px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.02em;
+  text-transform: uppercase; color: var(--tds-deep);
+}
+.pt-photos__label p { margin: 0; font-size: 11px; line-height: 1.45; letter-spacing: -0.015em; color: var(--tds-stone); hyphens: auto; }
