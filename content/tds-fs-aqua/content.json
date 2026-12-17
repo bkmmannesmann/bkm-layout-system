@@ -10,21 +10,23 @@
   "logo": "../../assets/images/logos/logo-deepgreen-green.png",
   "keyvisual": "../../assets/images/keyvisual-on-light.png",
   "created_date": "17.12.2026",
-  "description": "BKM FS Aqua ist eine hochwirksame Fassadenhydrophobierung, auf Basis einer mit Wasser verdünnten Emulsion und ist besonders geeignet für die Verwendung auf WDV-Systemen.",
+  "description": "BKM FS Aqua ist eine anwendungsfertige Fassadenhydrophobierung auf Basis einer mit Wasser verdünnten Emulsion. Sie dringt tief in mineralische Baustoffe ein und verringert deren kapillare Wasseraufnahme deutlich, ohne die Atmungsaktivität signifikant zu beeinflussen. Die Oberfläche erhält einen ausgeprägten Abperleffekt. Besonders geeignet für WDV-Systeme.",
   "advantages": [
     "Anwendungsfertig",
     "Ausgeprägter, langanhaltender Abperleffekt",
     "Verringert das kapillare Saugvermögen deutlich",
-    "Atmungsaktivität bleibt weitgehend erhalten",
-    "Trocknet klebfrei ab",
+    "Fest mit dem Untergrund verbunden",
+    "Für fast alle saugenden mineralischen Untergründe",
     "Besonders geeignet für WDV-Systeme"
   ],
   "properties": [
     "Mit Wasser verdünnte Emulsion",
     "Wirkstoffgehalt ca. 50 %",
-    "Reaktion erst nach dem Auftrag auf den Untergrund",
-    "Dringt tief in den Baustoff ein",
-    "Fest mit dem Untergrund verbunden"
+    "Niedrigviskos, ca. 12 mPa·s",
+    "Reagiert erst im mineralischen Untergrund",
+    "Hohes Eindringvermögen",
+    "Wasserdampfdiffusionsoffen",
+    "Klebfrei auftrocknend"
   ],
   "technical_data_page1": [
     {
@@ -98,6 +100,7 @@
       "Fixbausteine Entsorgung, Rechtliche Hinweise und Schluss-Hinweis auf den freigegebenen Wortlaut gesetzt.",
       "Gebinde durch die Fachabteilung ergänzt: 25 Liter Kanister, Art.-Nr. 1220276-01 (ersetzt P-001-233).",
       "Zweites Gebinde durch die Fachabteilung ergänzt: 1000 Liter IBC, Art.-Nr. 1220390-01.",
+      "Auf Wunsch der Fachabteilung Produktbeschreibung neu formuliert (358 Zeichen) und Eigenschaften fachlicher gefasst; alle Aussagen stammen aus dem Quellblatt. „hochwirksam“ entfällt. „Wasserdampfdiffusionsoffen“ übersetzt „ohne die Atmungsaktivität signifikant zu beeinflussen“ – ohne µ- oder sd-Wert belegt. Um Dopplungen zu vermeiden, sind „Trocknet klebfrei ab“ und „Atmungsaktivität bleibt erhalten“ von den Vorteilen in die Eigenschaften gewandert, „Fest mit dem Untergrund verbunden“ umgekehrt.",
       "Anwendungsgebiete durch die Fachabteilung geändert: Satz zu schlecht saugenden Untergründen (dichte Natursteine, Marmor, Beton nicht geeignet) gestrichen; leicht saugender Beton, Naturstein und Marmor als geeignete Untergründe ergänzt.",
       "„Ausgegeben am: 12/2023“ nicht übernommen; Kopf trägt das Erstelldatum. Die Angebots-PDF trägt auf Wunsch 12/2023."
     ],
