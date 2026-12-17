@@ -1,0 +1,23 @@
+/* Technischer Leistungsnachweis – ergänzt ../leistungserklaerung/style.css. */
+
+.badge { height: 7mm; width: auto; margin-top: 3mm; display: block; }
+.title { font-size: 24px; }
+
+.fields > li { padding: 2.6mm 0; }
+.fields p + p { margin-top: 1mm; }
+
+.perf--nachweis th:nth-child(1) { width: 30%; }
+.perf--nachweis th:nth-child(2) { width: 34%; }
+.perf--nachweis td.res { font-weight: 700; color: #1c4b42; }
+
+.sign--compact { margin-top: 6mm; }
+.sign--compact .sign__line { height: 14mm; }
+
+/* Verdichtung, damit Unterschriftsfeld und Fuß auf Seite 1 passen */
+.title { margin-top: 6mm; }
+.fields { margin-top: 4mm; }
+.fields > li { padding: 2mm 0; }
+.perf--nachweis td { padding: 1.5mm 2.5mm; }
+.perf--nachweis th { padding: 1.6mm 2.5mm; }
+.sign--compact { margin-top: 4mm; }
+.sign--compact .sign__line { height: 11mm; }

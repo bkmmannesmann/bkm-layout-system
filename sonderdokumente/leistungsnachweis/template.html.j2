@@ -1,0 +1,77 @@
+{%- macro marked(text) -%}
+{%- if text and (text.startswith('[ANGABE FEHLT') or text.startswith('[ZU PRÜFEN')) -%}
+<span class="marker">{{ text }}</span>
+{%- else -%}{{ text }}{%- endif -%}
+{%- endmacro -%}
+{%- set foot -%}
+  <footer class="foot">
+    <div>BKM.MANNESMANN AG · Wideystraße 23 · 59174 Kamen · Germany · <span style="white-space:nowrap">Phone: +49 (0) 2307 99 034 0</span> · <span style="white-space:nowrap">www.bkm-mannesmann.de</span></div>
+    <div class="foot__right">Technischer Leistungsnachweis {{ product_name }}</div>
+  </footer>
+{%- endset -%}
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Technischer Leistungsnachweis {{ product_name }}</title>
+  <link rel="stylesheet" href="../leistungserklaerung/style.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="page">
+  <header class="head">
+    <img class="head__logo" src="{{ root }}/assets/logos/bkm-logo-deepgreen-puregreen.svg" alt="BKM Mannesmann">
+    <div class="head__meta">
+      <div>Erstelldatum: {{ created_date }}</div>
+    </div>
+  </header>
+  <div class="band"></div>
+
+  <h1 class="title">Technischer Leistungsnachweis</h1>
+  <p class="subtitle">{{ product_name }} · Art.-Nr. {{ article_number }}</p>
+  <img class="badge" src="{{ root }}/assets/images/badge-proline.png" alt="{{ product_line }}">
+
+  <ol class="fields">
+    {% for s in sections %}
+    <li><span class="n">{{ s.n }}</span><div><h2>{{ s.title }}</h2>
+      {% for t in s.text %}<p>{{ t }}</p>{% endfor %}
+      {% if s.marker %}<p class="sub">{{ marked(s.marker) }}</p>{% endif %}</div></li>
+    {% endfor %}
+    <li class="wide"><span class="n">5</span><div><h2>{{ performance_title }}</h2>
+      <p>{{ performance_intro }}</p>
+      <table class="perf perf--nachweis">
+        <thead><tr><th>Merkmal</th><th>Prüfgrundlage</th><th>Ergebnis</th></tr></thead>
+        <tbody>
+        {% for r in performance %}
+          <tr><td>{{ r.merkmal }}</td><td>{{ r.grundlage }}</td><td class="res">{{ marked(r.ergebnis) }}</td></tr>
+        {% endfor %}
+        </tbody>
+      </table></div></li>
+  </ol>
+
+  <div class="sign sign--compact">
+    <div class="sign__grid">
+      <div class="sign__field"><div class="sign__line"></div><div class="sign__label">{{ signature.name_label }}</div></div>
+      <div class="sign__field"><div class="sign__line"></div><div class="sign__label">{{ signature.sign_label }}</div></div>
+    </div>
+  </div>
+
+  {{ foot }}
+</section>
+
+{% if review %}
+<section class="page page--review">
+  <header class="runhead runhead--review">
+    <div><strong>Interner Prüfteil</strong> – nicht Bestandteil des Leistungsnachweises, vor Ausgabe entfernen</div>
+    <div>{{ product_name }}</div>
+  </header>
+  <h2 class="review__title">Offene Punkte vor der Unterschrift</h2>
+  {% for r in review %}
+  <div class="review__item"><h3>{{ loop.index }}. {{ r.title }}</h3><p>{{ r.text }}</p></div>
+  {% endfor %}
+</section>
+{% endif %}
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+{
+  "$comment": "Technischer Leistungsnachweis – Wortlaut aus der angelieferten Vorlage übernommen. Kein CE-Dokument, keine Leistungserklärung nach VO (EU) 305/2011.",
+  "created_date": "17.12.2026",
+  "product_name": "BKM FS Aqua",
+  "article_number": "P-001-233",
+  "product_line": "Pro Line",
+
+  "sections": [
+    {
+      "n": "1",
+      "title": "Identifizierung des Produkts",
+      "text": ["BKM FS Aqua, gebrauchsfertige wasserbasierte Fassadenhydrophobierung."]
+    },
+    {
+      "n": "2",
+      "title": "Verwendungszweck",
+      "text": [
+        "Hydrophobierende Imprägnierung für saugende, poröse mineralische Fassadenuntergründe, einschließlich geeigneter historischer Fassaden sowie saugenden, porösen Betons und Stahlbetons.",
+        "Im BKM-Labor geprüft: Ziegel, Kalksandstein, saugfähiger Sandstein und Mineralputz."
+      ],
+      "marker": "[ZU PRÜFEN: Beton und Stahlbeton sind als Verwendung genannt, aber nicht unter den geprüften Untergründen]"
+    },
+    {
+      "n": "3",
+      "title": "Hersteller",
+      "text": ["BKM Mannesmann AG, Wideystraße 23, 59174 Kamen, Deutschland."]
+    },
+    {
+      "n": "4",
+      "title": "Grundlage des Leistungsnachweises",
+      "text": ["Produkttests im BKM-Labor nach BKM-Kriterien, Bericht vom 17.12.2026. Vergleich mit unbehandelten Kontrollen."]
+    }
+  ],
+
+  "performance_title": "Nachgewiesene Leistungen",
+  "performance_intro": "Die Spannweiten beziehen sich auf die im Bericht geprüften Substrate und Prüfbedingungen.",
+  "performance": [
+    {"merkmal": "Wasseraufnahme", "grundlage": "RILEM-Prüfrohr", "ergebnis": "86–96 % Reduzierung"},
+    {"merkmal": "Wasseraufnahme nach Bewitterung", "grundlage": "RILEM-Prüfrohr nach 448 Zyklen", "ergebnis": "73–100 % Wirksamkeit"},
+    {"merkmal": "Wasserdampfdurchlässigkeit", "grundlage": "Randabgedichtete Diffusionsproben", "ergebnis": "Reduzierung unter 10 %. sᴅ = 0,02 m laut BKM-Bericht."},
+    {"merkmal": "Farbveränderung", "grundlage": "Farbmessung vor und nach Behandlung", "ergebnis": "ΔE = 2,4–5,2 je nach Substrat"},
+    {"merkmal": "Optik nach Bewitterung", "grundlage": "In Anlehnung an SAE J1960 und 1–2 Jahre Freibewitterung", "ergebnis": "Keine auffällige Farbveränderung oder Vergilbung beobachtet"},
+    {"merkmal": "VOC-Gehalt", "grundlage": "Rezepturberechnung", "ergebnis": "Unter 0,5 %"},
+    {"merkmal": "Ausgewählte Schwermetalle", "grundlage": "Rezepturangabe", "ergebnis": "Pb, Cr(VI), Cd und Hg nicht absichtlich zugesetzt"}
+  ],
+
+  "signature": {
+    "name_label": "Ort, Datum, Name und Funktion",
+    "sign_label": "Unterschrift für BKM Mannesmann AG"
+  },
+
+  "review": [
+    {
+      "title": "Verwendungszweck und geprüfte Untergründe",
+      "text": "Abschnitt 2 nennt saugenden, porösen Beton und Stahlbeton als Verwendung. Geprüft wurden laut Vorlage nur Ziegel, Kalksandstein, saugfähiger Sandstein und Mineralputz. Entweder Betonprüfung nachreichen oder Beton aus dem Verwendungszweck nehmen. Für Beton als Bauprodukt nach EN 1504-2 ist zusätzlich die Leistungserklärung nötig, siehe sonderdokumente/leistungserklaerung/."
+    },
+    {
+      "title": "Abgrenzung zur Leistungserklärung",
+      "text": "Dieser Nachweis ist eine freiwillige Herstellerangabe auf Grundlage von BKM-Laborprüfungen. Er ersetzt keine Leistungserklärung und berechtigt nicht zur CE-Kennzeichnung. Deshalb trägt er kein CE-Zeichen und keinen Verweis auf die Verordnung (EU) Nr. 305/2011."
+    },
+    {
+      "title": "Prüfbericht",
+      "text": "Der Nachweis verweist auf den Bericht vom 17.12.2026. Vor Ausgabe sicherstellen, dass der Bericht mit diesem Datum vorliegt und auf Anfrage vorgelegt werden kann. Optional die Berichtsnummer ergänzen, falls vorhanden."
+    }
+  ]
+}
