@@ -63,8 +63,8 @@
   "sds_reference": "Gefahrenhinweise und Sicherheitsratschläge sind auf den Gebinden und im Sicherheitsdatenblatt zu finden. Das aktuelle Sicherheitsdatenblatt ist auf Anfrage erhältlich.",
   "packaging": [
     {
-      "size": "[ANGABE FEHLT: Gebindegröße]",
-      "article_number": "P-001-233"
+      "size": "25 Liter Kanister",
+      "article_number": "1220276-01"
     }
   ],
   "storage": "BKM FS Aqua ist im dicht verschlossenen Originalgebinde und Lagertemperaturen zwischen +5 °C und +40 °C ca. 6 Monate lagerbeständig. Eine Lagerung über diesen Zeitraum hinaus ist unproblematisch, allerdings sollte vor der Verarbeitung eine Überprüfung an einer kleineren Testfläche erfolgen. Die Gebinde frostfrei und vor direkter Sonneneinstrahlung geschützt lagern.",
@@ -79,7 +79,6 @@
   "copyright_line2": "All rights reserved. Reproduction only with our permission.",
   "review": {
     "open_points": [
-      "Gebindegröße fehlt im Quellblatt; nur Art.-Nr. P-001-233 angegeben. Artikelnummer folgt der alten Systematik – aktuelle Nummer bestätigen.",
       "„besonders geeignet für die Verwendung auf WDV-Systemen“ gegenüber „saugende mineralische Untergründe“: WDV-Oberputze sind häufig nicht mineralisch. Eignung für WDV-Systeme mit Putzart eingrenzen oder belegen.",
       "Wirkaussagen ohne Kennwert: „hochwirksam“, „langanhaltender Abperleffekt“, „Atmungsaktivität nicht signifikant beeinflusst“ (kein w-Wert, kein sd-/µ-Wert, keine Eindringtiefe).",
       "Basis (Silan, Siloxan, Silikonharz) nicht genannt; Pflichtkennwerte für Hydrophobierungen fehlen: pH-Wert, VOC-Gehalt, Verarbeitungstemperatur, Untergrundfeuchte, Wasseraufnahmekoeffizient, Eindringtiefe, Alkalibeständigkeit.",
@@ -93,8 +92,9 @@
       "Produktverarbeitung in den Hinweisblock übernommen (keine Verarbeitungsanleitung vorhanden). In der Angebots-PDF als eigener Block „Verarbeitung“ wie bei BKM PMBC-2K.",
       "Tippfehler korrigiert: „erfolgt der erst“ → „erfolgt erst“, „BKMFS Aqua“ → „BKM FS Aqua“, „Anwendungsfertig“/„Lagerbeständig“ kleingeschrieben, „250-350 ml/ qm“ → „250–350 ml/m²“, „+5°C“ → „+5 °C“; Ausrufezeichen durch Punkt ersetzt.",
       "Fixbausteine Entsorgung, Rechtliche Hinweise und Schluss-Hinweis auf den freigegebenen Wortlaut gesetzt.",
+      "Gebinde durch die Fachabteilung ergänzt: 25 Liter Kanister, Art.-Nr. 1220276-01 (ersetzt P-001-233).",
       "„Ausgegeben am: 12/2023“ nicht übernommen; Kopf trägt das Erstelldatum. Die Angebots-PDF trägt auf Wunsch 12/2023."
     ],
-    "protocol": "P01 Einheiten ergänzt · P02 entfällt ohne Gebindegröße · P07 keine Normangaben · P08 offen, Wirkaussagen ohne Kennwert · P09 WDV-System gegenüber mineralischen Untergründen offen · P12 Artikelnummer alte Systematik."
+    "protocol": "P01 Einheiten ergänzt · P02 25 l bei 250–350 ml/m² ≈ 70–100 m² · P07 keine Normangaben · P08 offen, Wirkaussagen ohne Kennwert · P09 WDV-System gegenüber mineralischen Untergründen offen · P12 1220276-01 bestätigt."
   }
 }
