@@ -1,5 +1,6 @@
 {
   "$comment": "Technischer Leistungsnachweis – Wortlaut aus der angelieferten Vorlage übernommen. Kein CE-Dokument, keine Leistungserklärung nach VO (EU) 305/2011.",
+  "file_stem": "BKM_FS-Aqua_1220276-01",
   "created_date": "17.12.2026",
   "product_name": "BKM FS Aqua",
   "article_number": "1220276-01",
@@ -81,7 +82,7 @@
   "review": [
     {
       "title": "Abgrenzung zur Leistungserklärung",
-      "text": "Dieser Nachweis ist eine freiwillige Herstellerangabe auf Grundlage von BKM-Laborprüfungen. Für die Hydrophobierung mineralischer Fassadenuntergründe gibt es keine harmonisierte Norm – deshalb keine Leistungserklärung und kein CE-Zeichen; ein freiwillig angebrachtes CE-Zeichen wäre unzulässig. Beton ist bewusst nicht als Verwendung genannt (Entscheidung 17.12.2026). Soll Beton später aufgenommen werden, ist eine Leistungserklärung nach EN 1504-2 nötig, Entwurf unter sonderdokumente/leistungserklaerung/."
+      "text": "Dieser Nachweis ist eine freiwillige Herstellerangabe auf Grundlage von BKM-Laborprüfungen. Für die Hydrophobierung mineralischer Fassadenuntergründe gibt es keine harmonisierte Norm – deshalb keine Leistungserklärung und kein CE-Zeichen; ein freiwillig angebrachtes CE-Zeichen wäre unzulässig. Beton ist bewusst nicht als Verwendung genannt (Entscheidung 17.12.2026). Soll Beton später aufgenommen werden, ist eine Leistungserklärung nach EN 1504-2 nötig, Entwurf unter produktnachweise/leistungserklaerung-dop/."
     },
     {
       "title": "Prüfbericht",
