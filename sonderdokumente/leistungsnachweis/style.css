@@ -21,3 +21,7 @@
 .perf--nachweis th { padding: 1.6mm 2.5mm; }
 .sign--compact { margin-top: 4mm; }
 .sign--compact .sign__line { height: 11mm; }
+
+/* Abschnittsziffern schlicht, ohne Kachel */
+.fields .n { width: 6mm; height: auto; line-height: inherit; background: none; border-radius: 0; color: #287d4b; font-size: 12px; text-align: left; }
+.fields .n::after { content: "."; }
