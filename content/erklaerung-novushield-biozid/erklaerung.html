@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>NovuShield – Erklärung zur biozidrechtlichen Einordnung</title>
+<link rel="stylesheet" href="../../design-system/variables.css">
+<link rel="stylesheet" href="../../design-system/base.css">
+<style>
+  /* Einzeldokument im BKM-Layout, abgeleitet aus templates/tds/template.css:
+     eine Achse bei 18 mm, Unbounded Black für Titel, Grundschrift 12 px,
+     Deep Green als Leitfarbe, Fußzeile mit Copyright und Seitenzahl. */
+  :root {
+    --deep: #1c4b42; --transition: #287d4b; --pure: #4daf46; --lime: #b4e717;
+    --stone: #494949; --sand: #f6f5f2; --hairline: #e3e1dc; --rule: #d9d7d3;
+    --muted: #8a8a8a; --axis: 18mm; --radius: 3px;
+  }
+  @page { size: A4; margin: 0; }
+  @page :first { margin: 0; }
+  body { margin: 0; font-family: var(--font-body), Arial, sans-serif; color: var(--stone); background: #fff; }
+
+  .page { width: 210mm; height: 297mm; display: flex; flex-direction: column; overflow: hidden;
+          page-break-after: always; break-before: page; position: relative; }
+  .page:first-of-type { break-before: auto; }
+  .page:last-of-type { page-break-after: auto; }
+
+  /* Kopf Seite 1 */
+  .head { flex: none; position: relative; padding: var(--axis) var(--axis) 0;
+          background: radial-gradient(circle at 100% 100%, #e3e1dc 0%, #ffffff 72%); }
+  .head__row { display: flex; align-items: flex-end; gap: 24px; margin-bottom: 26px; padding-right: calc(10% + 10px); }
+  .head__logo { flex: none; width: 42mm; height: auto; display: block; }
+  .head__doc { flex: 1; border-bottom: 1px solid var(--rule); padding-bottom: 5px; text-align: right; white-space: nowrap;
+               font-family: var(--font-display); font-weight: 900; font-size: 13px; line-height: 1.25;
+               letter-spacing: -0.025em; color: var(--deep); }
+  .meta { font-family: var(--font-body), Arial, sans-serif; font-weight: 400; font-size: 9px; line-height: 1.35;
+          letter-spacing: -0.015em; color: var(--muted); margin-top: 2px; text-transform: none; }
+  .head__kv { position: absolute; top: var(--axis); right: 0; width: 10%; height: auto; display: block; }
+  .head__intro { padding-right: calc(10% + 10px); padding-bottom: 22px; }
+  .kicker { margin: 0 0 6px; font-size: 10.5px; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; color: var(--pure); }
+  h1.title { margin: 0 0 4px; font-family: var(--font-display); font-weight: 900; font-size: 25px; line-height: 1.25;
+             letter-spacing: -0.025em; text-transform: uppercase; color: var(--deep); }
+  .band { flex: none; height: 30px; margin-top: -10px; position: relative; z-index: 1; background: var(--deep); }
+
+  /* Kopfzeile Folgeseiten */
+  .runhead { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px;
+             border-bottom: 1px solid var(--hairline); padding-bottom: 7px; margin-bottom: 20px; }
+  .runhead__logo { width: 30mm; height: auto; display: block; }
+  .runhead__doc { text-align: right; font-family: var(--font-display); font-weight: 900; font-size: 11px; line-height: 1.25;
+                  letter-spacing: -0.025em; text-transform: uppercase; color: var(--deep); white-space: nowrap; }
+
+  .body { flex: 1; min-height: 0; padding: 20px var(--axis) 0; }
+  .body--full { padding-top: var(--axis); }
+
+  h2.page-title { margin: 0 0 16px; font-family: var(--font-display); font-weight: 900; font-size: 19px; line-height: 1.25;
+                  letter-spacing: -0.025em; text-transform: uppercase; color: var(--deep); }
+  h3.section { position: relative; padding-left: 15px; margin: 16px 0 8px; font-family: var(--font-display);
+               font-weight: 900; font-size: 13px; line-height: 1.25; letter-spacing: -0.025em; text-transform: uppercase; color: var(--deep); }
+  h3.section::before { content: ""; position: absolute; left: 0; top: 1px; width: 6px; height: 14px; border-radius: 1px; background: var(--lime); }
+  h4.sub { margin: 14px 0 5px; font-family: var(--font-body), Arial, sans-serif; font-size: 12.5px; font-weight: 700;
+           line-height: 1.35; letter-spacing: -0.015em; color: var(--transition); }
+
+  p { margin: 0 0 7px; font-size: 12px; line-height: 1.55; letter-spacing: -0.015em; text-align: justify;
+      hyphens: auto; hyphenate-character: "-"; }
+  strong { font-weight: 700; color: var(--deep); }
+  .ref { color: var(--transition); white-space: nowrap; }
+
+  /* Stammdaten */
+  .facts { width: 100%; border-collapse: collapse; margin: 0 0 16px; }
+  .facts th { width: 34%; padding: 4px 8px 4px 0; border-bottom: 1px solid var(--hairline); text-align: left; vertical-align: top;
+              font-size: 10.5px; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; color: var(--deep); }
+  .facts td { padding: 4px 0 4px 8px; border-bottom: 1px solid var(--hairline); vertical-align: top; font-size: 11.5px;
+              line-height: 1.45; letter-spacing: -0.015em; color: var(--stone); }
+  .fill { display: inline-block; width: 75mm; border-bottom: 1px solid var(--stone); height: 12px; }
+
+  /* Kernaussage */
+  .claim { background: var(--deep); border-radius: var(--radius); padding: 12px 16px; margin: 0 0 4px; }
+  .claim p { margin: 0; color: #fff; font-weight: 700; font-size: 12px; line-height: 1.55; text-align: left; }
+  .claim .ref { color: var(--lime); }
+
+  /* Unterschrift */
+  .sign { display: flex; gap: 14mm; margin-top: 30px; }
+  .sign div { flex: 1; border-top: 1px solid var(--stone); padding-top: 4px; font-size: 10px; color: var(--muted); }
+  .note { margin-top: 12px; font-size: 10px; line-height: 1.45; color: var(--muted); text-align: left; }
+
+  /* Quellen */
+  .sources { margin: 0; padding: 0; list-style: none; }
+  .sources li { position: relative; padding-left: 30px; margin: 0 0 5px; font-size: 10.5px; line-height: 1.45; letter-spacing: -0.015em; color: var(--stone); }
+  .sources b { position: absolute; left: 0; top: 0; color: var(--deep); }
+  .sources a { color: var(--transition); font-weight: 700; text-decoration: none; }
+
+  /* Fußzeile */
+  .foot { flex: none; margin: 14px var(--axis) 0; padding: 7px 0 20px; border-top: 1px solid var(--deep);
+          display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
+  .foot__copy { flex: 1; font-size: 9px; line-height: 1.35; letter-spacing: -0.01em; color: var(--deep); }
+  .foot__right { flex: none; text-align: right; }
+  .foot__doc { font-size: 9px; line-height: 1.35; color: var(--deep); white-space: nowrap; }
+  .foot__page { font-size: 9.5px; font-weight: 700; color: var(--deep); white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<!-- SEITE 1 – Erklärung -->
+<section class="page">
+  <header class="head">
+    <div class="head__row">
+      <img class="head__logo" src="../../assets/images/logos/logo-deepgreen-green.png" alt="BKM Mannesmann">
+      <div class="head__doc">Erklärung<div class="meta">Erstelldatum: 17.12.2026</div></div>
+    </div>
+    <img class="head__kv" src="../../assets/images/keyvisual-on-light.png" alt="">
+    <div class="head__intro">
+      <p class="kicker">NovuShield / Amazon.de / 17. Dezember 2026</p>
+      <h1 class="title">Erklärung zur biozidrechtlichen Einordnung</h1>
+    </div>
+  </header>
+  <div class="band" aria-hidden="true"></div>
+
+  <div class="body">
+    <table class="facts"><tbody>
+      <tr><th>Produkt</th><td>NovuShield, wasserbasierte Silan-/Siloxan-Imprägnierung für saugfähige mineralische Außenflächen</td></tr>
+      <tr><th>Anbieter laut Sicherheitsdatenblatt</th><td>BKM.MANNESMANN AG, Wideystraße 23, 59174 Kamen</td></tr>
+      <tr><th>Betroffene ASIN(s)</th><td><span class="fill"></span></td></tr>
+    </tbody></table>
+
+    <div class="claim"><p>Nach der nachstehend bestätigten Zweckbestimmung ist NovuShield eine behandelte Ware gemäß Art. 3 Abs. 1 Buchst. l der Verordnung (EU) Nr. 528/2012. Das gebrauchsfertige Endprodukt erfüllt damit nicht die Definition eines Biozidprodukts gemäß Art. 3 Abs. 1 Buchst. a. <span class="ref">[1–3]</span></p></div>
+
+    <h3 class="section">Erklärung des verantwortlichen Unternehmens</h3>
+    <p>NovuShield ist zur hydrophobierenden Imprägnierung von saugfähigen mineralischen Außenflächen bestimmt. Die Imprägnierung reduziert die Wasseraufnahme der Oberfläche. Der in Abschnitt 3.2 des Sicherheitsdatenblatts aufgeführte Wirkstoff Didecyldimethylammoniumchlorid (DDAC, CAS 7173-51-5, EG 230-525-2) dient ausschließlich dem Schutz der flüssigen Formulierung während der Lagerung im Gebinde (Topfkonservierung, Produktart 6 gemäß Anhang V der Verordnung). <span class="ref">[1, 8–10]</span></p>
+    <p>Für das gebrauchsfertige Endprodukt ist keine Wirkung zur Bekämpfung von Algen, Pilzen, Bakterien oder anderen Schadorganismen auf dem behandelten Untergrund vorgesehen. NovuShield ist weder als Desinfektionsmittel noch zur Entfernung oder zur bioziden Vorbeugung von Grünbelag bestimmt. Die Topfkonservierung erfüllt eine Funktion innerhalb des Gebindes. <span class="ref">[1–4]</span></p>
+
+    <h3 class="section">Antrag an Amazon</h3>
+    <p>Wir bitten um manuelle Neubewertung der oben genannten ASIN(s) als behandelte Ware und um Wiederfreischaltung des Angebots. Sollte die Sperre auf einer eigenständigen Amazon-Regel für behandelte Waren beruhen, bitten wir um Mitteilung der konkreten Richtlinienstelle sowie der für eine Freischaltung erforderlichen Nachweise. <span class="ref">[6–7]</span></p>
+
+    <div class="sign"><div>Ort, Datum</div><div>Name, Funktion, Unterschrift</div></div>
+    <p class="note">Die Unterschrift bestätigt die angegebene Zweckbestimmung des Endprodukts und die Funktion des DDAC in der tatsächlichen Rezeptur.</p>
+  </div>
+  <footer class="foot">
+    <div class="foot__copy">Copyright BKM.MANNESMANN AG · Wideystraße 23 · 59174 Kamen · Germany<br>Phone: +49 (0) 2307 99 034 0 · www.bkm-mannesmann.de</div>
+    <div class="foot__right"><div class="foot__doc">NovuShield | Biozidrechtliche Einordnung</div><div class="foot__page">1/3</div></div>
+  </footer>
+</section>
+
+<!-- SEITE 2 – Rechtsgrundlagen -->
+<section class="page">
+  <div class="body body--full">
+    <div class="runhead">
+      <img class="runhead__logo" src="../../assets/images/logos/logo-deepgreen-green.png" alt="BKM Mannesmann">
+      <div class="runhead__doc">Rechtsgrundlagen<div class="meta">Erstelldatum: 17.12.2026</div></div>
+    </div>
+    <h2 class="page-title">Abgrenzung nach der EU-Biozidverordnung</h2>
+
+    <h4 class="sub">1. Entscheidend ist die Zweckbestimmung des Endprodukts</h4>
+    <p>Art. 3 Abs. 1 Buchst. a der Biozidprodukteverordnung (BPR) stellt darauf ab, ob das angebotene Produkt zur Bekämpfung von Schadorganismen auf andere als bloß physikalische oder mechanische Weise bestimmt ist. Eine behandelte Ware mit primärer Biozidfunktion gilt ebenfalls als Biozidprodukt. Art. 3 Abs. 1 Buchst. l erfasst ausdrücklich auch Stoffe und Gemische, die mit Biozidprodukten behandelt wurden oder solche absichtlich enthalten. Die BAuA und das BfR erläutern diese Abgrenzung. <span class="ref">[1–3]</span></p>
+    <p>Auf NovuShield angewandt: Die dokumentierte Hauptfunktion ist die Hydrophobierung mineralischer Flächen. Sofern DDAC ausschließlich das flüssige Gemisch im Gebinde konserviert und für das Endprodukt keine Bekämpfung von Schadorganismen bestimmt ist, erfüllt die gebrauchsfertige Imprägnierung die Kriterien einer behandelten Ware ohne primäre Biozidfunktion. Die Angabe „0 bis &lt; 0,38 Gew.-%“ im SDB ist eine Deklarationsbandbreite. Art. 3 stellt für diese Abgrenzung auf die Funktion ab und enthält dafür keinen pauschalen DDAC-Konzentrationsgrenzwert. <span class="ref">[1, 8–10]</span></p>
+
+    <h4 class="sub">2. Voraussetzungen für das Inverkehrbringen als behandelte Ware</h4>
+    <p>Art. 58 Abs. 2 BPR knüpft die Verkehrsfähigkeit an den Status der Wirkstoffe für die jeweilige Produktart und Verwendung sowie an einschlägige Bedingungen. Art. 94 Abs. 1 enthält eine Übergangsregelung für noch geprüfte Wirkstoffe. Die ECHA führt DDAC mit CAS 7173-51-5 für PT 6 in Teil I der Art.-94-Liste (Stand 01.12.2026) mit „In progress“. Das stützt die Anwendbarkeit der Übergangsregelung auf diese Wirkstoff-/Produktart-Kombination. Die rechtmäßige Verwendung des konkreten Konservierungsmittels ist anhand der Lieferantendokumentation zu überprüfen. Bei Verwendung in Deutschland sind dabei gegebenenfalls Art. 89 BPR und die nationalen Übergangsregeln für das Konservierungsmittel zu berücksichtigen. <span class="ref">[1, 4–5]</span></p>
+    <p>Art. 58 Abs. 3 und 4 regelt die Kennzeichnung, insbesondere bei ausgelobten bioziden Eigenschaften, einschlägigen Genehmigungsbedingungen oder erforderlichen Schutzmaßnahmen. Art. 58 Abs. 5 sieht für Verbraucher auf Anfrage Informationen über die Biozidbehandlung binnen 45 Tagen vor. Diese Pflichten betreffen die behandelte Ware auch ohne Biozidproduktzulassung des Endprodukts. <span class="ref">[1, 4]</span></p>
+
+    <h4 class="sub">3. Welche Biozidproduktpflichten für das Endprodukt entfallen</h4>
+    <p>Bei Einstufung als behandelte Ware greifen für NovuShield als Endprodukt die Biozidproduktzulassung nach Art. 17 Abs. 1 und der Biozid-Werbehinweis nach Art. 72 BPR nicht. Die deutsche Registriernummer nach §§ 3–5 ChemBiozidDV betrifft Biozidprodukte unter der dort bezeichneten Übergangsvorschrift. Die Abgaberegeln der §§ 10–12 erfassen die dort genannten Biozidprodukte. Die CLP-Einstufung und die Angaben im Sicherheitsdatenblatt bestehen unabhängig von dieser Abgrenzung. <span class="ref">[1, 5, 8]</span></p>
+  </div>
+  <footer class="foot">
+    <div class="foot__copy">Copyright BKM.MANNESMANN AG · Wideystraße 23 · 59174 Kamen · Germany<br>Phone: +49 (0) 2307 99 034 0 · www.bkm-mannesmann.de</div>
+    <div class="foot__right"><div class="foot__doc">NovuShield | Biozidrechtliche Einordnung</div><div class="foot__page">2/3</div></div>
+  </footer>
+</section>
+
+<!-- SEITE 3 – Nachweise und Quellen -->
+<section class="page">
+  <div class="body body--full">
+    <div class="runhead">
+      <img class="runhead__logo" src="../../assets/images/logos/logo-deepgreen-green.png" alt="BKM Mannesmann">
+      <div class="runhead__doc">Nachweise für die ASIN-Prüfung<div class="meta">Erstelldatum: 17.12.2026</div></div>
+    </div>
+    <h2 class="page-title">Produktunterlagen und Quellen</h2>
+
+    <h3 class="section">Was die Produktakte für die Prüfung belegen muss</h3>
+    <p><strong>Zweckbestimmung und Auslobung.</strong> TDS (S. 1) und VA (S. 2) vom 03.12.2026 enthalten „Reduziert Grünbelag und Frostschäden“. Der Grünbelag-Teil kann als Auslobung einer Wirkung gegen Bewuchs verstanden werden und ist bei der Gesamtbewertung zu berücksichtigen. Bei ausschließlich hydrophobierender Wirkung sollten TDS, VA, Etikett und Amazon-Angebot vor Einreichung einheitlich die belegbare Funktion beschreiben, etwa „Reduziert die Wasseraufnahme mineralischer Oberflächen“. <span class="ref">[1, 9–10]</span></p>
+    <p><strong>Konservierung und Begleitstoffprüfung.</strong> Produktbezogene Rezeptur- oder Lieferantenerklärung zur DDAC-Funktion und zum eingesetzten Konservierungsmittel beifügen. Das SDB nennt zusätzlich Bronopol, C(M)IT/MIT und Cetrimoniumchlorid. Für jeden Stoff die tatsächliche Funktion klären und bei biozider Verwendung den PT-Status sowie etwaige Einsatz- und Kennzeichnungsbedingungen prüfen. Die Nennung im SDB allein belegt keine biozide Verwendung. <span class="ref">[1, 4, 8]</span></p>
+    <p><strong>Amazon-Unterlagen.</strong> Unterzeichnete Erklärung, aktuelles SDB, aktualisiertes TDS und VA, aktuelle Etikettfotos und Konservierungsnachweis zusammen mit der betroffenen ASIN einreichen. Die öffentlichen Amazon-Hilfeseiten beschreiben Anforderungen für Biozidprodukte. Ob im konkreten Fall eine separate Amazon-Regel greift, ergibt sich aus der Sperrmitteilung bzw. der manuellen Prüfung. <span class="ref">[6–7]</span></p>
+
+    <h3 class="section">Quellenverzeichnis</h3>
+    <ul class="sources">
+      <li><b>[1]</b><span>Verordnung (EU) Nr. 528/2012, konsolidierte Fassung vom 15.04.2022. Einschlägig sind Art. 3 Abs. 1 Buchst. a und l, Art. 17, 58, 72, 89 und 94 sowie Anhang V, PT 6. <a href="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A02012R0528-20220415">Quelle öffnen</a></span></li>
+      <li><b>[2]</b><span>BAuA, „Biozid-Verordnung“, Begriffe Biozidprodukte und behandelte Waren. <a href="https://www.baua.de/DE/Themen/Chemikalien-Biostoffe/Chemikalienrecht/Biozide">Quelle öffnen</a></span></li>
+      <li><b>[3]</b><span>BfR, „Biozidprodukte und behandelte Waren“, Abgrenzung nach primärer Funktion. <a href="https://www.bfr.bund.de/chemikaliensicherheit/biozidprodukte-und-behandelte-waren/">Quelle öffnen</a></span></li>
+      <li><b>[4]</b><span>ECHA, „Treated articles: allowed active substances“, Teil I, S. 16, Stand 01.12.2026, Eintrag CAS 7173-51-5 / PT 6. <a href="https://echa.europa.eu/documents/10162/988147/treated_art94_en.pdf/c0427245-f912-84aa-978a-817ff6bc95db#page=16">Quelle öffnen</a></span></li>
+      <li><b>[5]</b><span>ChemBiozidDV, insbesondere §§ 3–5 und §§ 10–12. <a href="https://www.gesetze-im-internet.de/chembioziddv/">Quelle öffnen</a></span></li>
+      <li><b>[6]</b><span>Amazon Seller Central Deutschland, „Informationen zum Verkauf von Biozidprodukten“, GW77P3ZQBMJYP26Y. <a href="https://sellercentral.amazon.de/help/hub/reference/external/GW77P3ZQBMJYP26Y?locale=de-DE">Quelle öffnen</a></span></li>
+      <li><b>[7]</b><span>Amazon Seller Central Deutschland, „Biozidprodukte“, G202145260. <a href="https://sellercentral.amazon.de/gp/help/external/G202145260?locale=de-DE">Quelle öffnen</a></span></li>
+      <li><b>[8]</b><span>Sicherheitsdatenblatt NovuShield, Version 1.0 vom 09.07.2026, Abschnitte 1.2, 2 und 3.2.</span></li>
+      <li><b>[9]</b><span>Technisches Datenblatt NovuShield DE vom 03.12.2026, S. 1–2.</span></li>
+      <li><b>[10]</b><span>Verarbeitungsanleitung NovuShield DE vom 03.12.2026, insbesondere S. 2–3.</span></li>
+    </ul>
+  </div>
+  <footer class="foot">
+    <div class="foot__copy">Copyright BKM.MANNESMANN AG · Wideystraße 23 · 59174 Kamen · Germany<br>Phone: +49 (0) 2307 99 034 0 · www.bkm-mannesmann.de</div>
+    <div class="foot__right"><div class="foot__doc">NovuShield | Biozidrechtliche Einordnung</div><div class="foot__page">3/3</div></div>
+  </footer>
+</section>
+
+</body>
+</html>
