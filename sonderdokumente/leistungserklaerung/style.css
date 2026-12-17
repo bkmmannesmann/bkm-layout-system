@@ -1,0 +1,82 @@
+/* Leistungserklärung (DoP) – Sonderdokument, bewusst unabhängig von templates/tds/.
+   Farben nur aus brand.json. Fließtext in BKM PDF Sans (Liberation Sans), siehe AGENTS.md Regel 11. */
+
+@font-face { font-family: 'BKM PDF Sans'; src: url('../../assets/fonts/LiberationSans-Regular.ttf'); font-weight: 400; }
+@font-face { font-family: 'BKM PDF Sans'; src: url('../../assets/fonts/LiberationSans-Bold.ttf'); font-weight: 700; }
+@font-face { font-family: 'Unbounded'; src: url('../../assets/fonts/Unbounded-Black.ttf'); font-weight: 900; }
+
+@page { size: A4; margin: 0; }
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: 'BKM PDF Sans', sans-serif; font-size: 12px; line-height: 1.45; color: #494949; }
+
+.page { width: 210mm; height: 297mm; padding: 14mm 18mm 22mm; position: relative; page-break-after: always; overflow: hidden; }
+.page:last-child { page-break-after: auto; }
+
+/* Kopf */
+.head { display: flex; justify-content: space-between; align-items: flex-end; }
+.head__logo { width: 42mm; height: auto; }
+.head__meta { text-align: right; font-size: 10px; color: #8a8a8a; line-height: 1.5; }
+.band { height: 3mm; background: #1c4b42; margin: 6mm -18mm 0; border-bottom: 1.2mm solid #b4e717; }
+
+.draft { margin-top: 5mm; padding: 2mm 3mm; background: #faeeeb; color: #b8372a; font-weight: 700; font-size: 11px; border-left: 1mm solid #b8372a; }
+
+.title { font-family: 'Unbounded', sans-serif; font-weight: 900; color: #1c4b42; font-size: 28px; letter-spacing: -0.01em; margin: 8mm 0 1mm; }
+.subtitle { font-size: 15px; font-weight: 700; color: #287d4b; margin: 0; }
+.basis { margin: 1mm 0 0; color: #8a8a8a; font-size: 11px; }
+
+/* Nummerierte Felder nach Anhang III */
+.fields { list-style: none; padding: 0; margin: 6mm 0 0; }
+.fields > li { display: flex; gap: 4mm; padding: 3.2mm 0; border-top: 0.3mm solid #e3e1dc; }
+.fields > li:last-child { border-bottom: 0.3mm solid #e3e1dc; }
+.fields .n { flex: none; width: 9mm; height: 7mm; line-height: 7mm; text-align: center; background: #1c4b42; color: #b4e717; font-weight: 700; font-size: 11px; border-radius: 1mm; }
+.fields > li > div { flex: 1; }
+.fields h2 { font-size: 12px; font-weight: 700; color: #287d4b; margin: 0 0 1mm; text-transform: none; }
+.fields h3 { font-size: 11px; font-weight: 700; color: #494949; margin: 2.5mm 0 0.5mm; }
+.fields p { margin: 0; }
+.fields p.strong { font-weight: 700; color: #1c4b42; }
+.fields p.sub { font-size: 10px; color: #8a8a8a; margin-top: 1mm; }
+
+.marker { color: #b8372a; background: #faeeeb; font-weight: 700; padding: 0 0.6mm; }
+
+/* Folgeseitenkopf */
+.runhead { display: flex; justify-content: space-between; font-size: 10px; color: #8a8a8a; padding-bottom: 2.5mm; border-bottom: 1.2mm solid #b4e717; }
+.runhead strong { color: #1c4b42; }
+.runhead--review { border-bottom-color: #b8372a; }
+
+/* Leistungstabelle */
+.perf { width: 100%; border-collapse: collapse; margin-top: 2mm; font-size: 11px; }
+.perf th { background: #1c4b42; color: #ffffff; text-align: left; font-weight: 700; padding: 2mm 2.5mm; }
+.perf td { padding: 2.2mm 2.5mm; border-bottom: 0.3mm solid #e3e1dc; vertical-align: top; }
+.perf tbody tr:nth-child(even) td { background: #f6f5f2; }
+.perf td small { display: block; font-size: 9.5px; color: #8a8a8a; }
+.perf td.hts { background: #ffffff !important; border-left: 0.3mm solid #e3e1dc; font-weight: 700; color: #1c4b42; vertical-align: middle; }
+.perf th:nth-child(1) { width: 34%; } .perf th:nth-child(2) { width: 44%; }
+
+/* Erklärung */
+.declaration { margin-top: 6mm; padding: 4mm 5mm; background: #f6f5f2; border-left: 1.2mm solid #287d4b; }
+.declaration p { margin: 0; }
+
+/* Unterschriftsfeld */
+.sign { margin-top: 7mm; }
+.sign__intro { margin: 0 0 4mm; font-weight: 700; color: #1c4b42; }
+.sign__grid { display: flex; flex-wrap: wrap; gap: 8mm 10mm; }
+.sign__field { width: 79mm; }
+.sign__field--wide { width: 100%; }
+.sign__line { height: 12mm; border-bottom: 0.4mm solid #494949; }
+.sign__line--tall { height: 20mm; width: 100mm; }
+.sign__label { font-size: 10px; color: #8a8a8a; margin-top: 1mm; }
+
+.notes { margin-top: 7mm; font-size: 10px; color: #8a8a8a; }
+.notes p { margin: 0 0 1.5mm; }
+
+/* Fuß */
+.foot { position: absolute; left: 18mm; right: 18mm; bottom: 10mm; display: flex; justify-content: space-between; gap: 6mm; font-size: 8.5px; color: #8a8a8a; border-top: 0.3mm solid #e3e1dc; padding-top: 2mm; }
+.foot__right { white-space: nowrap; }
+
+/* Prüfteil */
+.review__title { font-size: 16px; color: #b8372a; margin: 6mm 0 3mm; }
+.review__item { margin-bottom: 4mm; }
+.review__item h3 { font-size: 12px; color: #1c4b42; margin: 0 0 1mm; }
+.review__item p { margin: 0; }

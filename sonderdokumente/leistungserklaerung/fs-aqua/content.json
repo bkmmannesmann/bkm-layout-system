@@ -1,0 +1,90 @@
+{
+  "$comment": "Leistungserklärung nach Art. 4 und 6 sowie Anhang III der Verordnung (EU) Nr. 305/2011 in der Fassung der Delegierten Verordnung (EU) Nr. 574/2014. Entwurf: Felder mit [ANGABE FEHLT …] oder [ZU PRÜFEN …] müssen vor Unterschrift und Veröffentlichung geklärt sein.",
+  "created_date": "17.12.2026",
+  "status": "Entwurf – nicht unterschreiben, nicht veröffentlichen",
+  "dop_number": "[ZU PRÜFEN: Vorschlag DoP-P-001-233-01]",
+  "product_name": "BKM FS Aqua",
+  "article_number": "P-001-233",
+  "language": "Deutsch",
+
+  "fields": {
+    "kenncode": "BKM FS Aqua – Art.-Nr. P-001-233",
+    "kenncode_note": "Gebrauchsfertige wasserbasierte Hydrophobierung. Chargennummer siehe Gebinde.",
+    "verwendungszweck": "Oberflächenschutzprodukt für Beton nach EN 1504-2 – hydrophobierende Imprägnierung (H) für Hochbau und Ingenieurbau: Schutz gegen das Eindringen von Stoffen (Prinzip 1, Verfahren 1.1), Regulierung des Feuchtehaushalts (Prinzip 2, Verfahren 2.1), Erhöhung des elektrischen Widerstands (Prinzip 8, Verfahren 8.1).",
+    "verwendungszweck_marker": "[ZU PRÜFEN: Die Vorlage nennt zusätzlich Ziegel, Kalksandstein, Sandstein, Mineralputz und historische Fassaden. Dafür gibt es keine harmonisierte Norm – diese Verwendungen dürfen nicht in die Leistungserklärung.]",
+    "hersteller": "BKM Mannesmann AG\nWideystraße 23\n59174 Kamen\nDeutschland",
+    "bevollmaechtigter": "Nicht zutreffend",
+    "avcp": "System 2+",
+    "avcp_marker": "[ZU PRÜFEN: System 2+ (notifizierte Stelle) oder System 4 – richtet sich nach EN 1504-2, Anhang ZA, und der erklärten Verwendung]",
+    "hen": "EN 1504-2:2004",
+    "notified_body": "[ANGABE FEHLT: Name und Kennnummer der notifizierten Stelle, Nummer der Bescheinigung der Konformität der werkseigenen Produktionskontrolle]",
+    "ead": "Nicht zutreffend",
+    "atd": "Nicht zutreffend"
+  },
+
+  "performance": [
+    {
+      "merkmal": "Eindringtiefe",
+      "pruefnorm": "EN 14630",
+      "leistung": "[ANGABE FEHLT: Klasse I (< 10 mm) oder Klasse II (≥ 10 mm)]"
+    },
+    {
+      "merkmal": "Wasseraufnahme und Alkalibeständigkeit",
+      "pruefnorm": "EN 13580",
+      "leistung": "[ANGABE FEHLT: Absorptionsverhältnis gegenüber unbehandeltem Probekörper; Anforderung < 7,5 %, nach Alkalilagerung < 10 %]"
+    },
+    {
+      "merkmal": "Trocknungsgeschwindigkeit",
+      "pruefnorm": "EN 13579",
+      "leistung": "[ANGABE FEHLT: Klasse I (> 30 %) oder Klasse II (> 10 %)]"
+    },
+    {
+      "merkmal": "Frost-Tausalz-Wechselbeständigkeit",
+      "pruefnorm": "EN 13581",
+      "leistung": "[ANGABE FEHLT oder NPD – nur erforderlich bei Verwendung mit Taumittelbeanspruchung]"
+    },
+    {
+      "merkmal": "Gefährliche Stoffe",
+      "pruefnorm": "EN 1504-2, Abschnitt 5.3",
+      "leistung": "[ZU PRÜFEN: z. B. „Siehe Sicherheitsdatenblatt“ – Formulierung mit der notifizierten Stelle abstimmen]"
+    }
+  ],
+  "hts_all": "EN 1504-2:2004",
+
+  "website": "[ANGABE FEHLT: Webadresse, unter der die Leistungserklärung abrufbar ist (Art. 7 Abs. 3)]",
+  "reach_note": "Das Sicherheitsdatenblatt nach Art. 31 der Verordnung (EG) Nr. 1907/2006 (REACH) wird mit dieser Leistungserklärung bereitgestellt.",
+
+  "signature": {
+    "intro": "Unterzeichnet für den Hersteller und im Namen des Herstellers von:",
+    "name_label": "Name und Funktion",
+    "place_label": "Ort und Datum der Ausstellung",
+    "sign_label": "Unterschrift"
+  },
+
+  "review": [
+    {
+      "title": "Rechtsgrundlage",
+      "text": "Eine Leistungserklärung ist nur für Bauprodukte möglich, die von einer harmonisierten Norm erfasst sind oder für die eine Europäische Technische Bewertung vorliegt. Für die Hydrophobierung von Beton ist das EN 1504-2. Für Mauerwerk, Ziegel, Kalksandstein, Naturstein und Putz gibt es keine harmonisierte Norm – dafür bleibt der vorhandene „Technische Leistungsnachweis“ das richtige Dokument, ohne CE-Kennzeichnung."
+    },
+    {
+      "title": "Neue Bauproduktenverordnung",
+      "text": "Seit 08.01.2026 gilt die Verordnung (EU) 2024/3110. Für Produkte unter harmonisierten Normen, die nach der Verordnung (EU) Nr. 305/2011 zitiert sind, bleiben Leistungserklärung und CE-Kennzeichnung nach altem Recht im Übergang bestehen. Vor Freigabe prüfen, ob EN 1504-2 weiterhin unter der alten Verordnung gelistet ist."
+    },
+    {
+      "title": "Prüfwerte aus der Vorlage nicht verwendbar",
+      "text": "Die Werte des Leistungsnachweises (RILEM-Prüfrohr, Diffusionsproben, Farbmessung, Bewitterung nach SAE J1960, VOC, Schwermetalle) stammen aus BKM-Laborprüfungen nach BKM-Kriterien. Sie sind keine Prüfungen nach EN 14630, EN 13580, EN 13579 oder EN 13581 und dürfen in Abschnitt 7 nicht eingesetzt werden. Erforderlich ist eine Erstprüfung des Produkttyps nach EN 1504-2."
+    },
+    {
+      "title": "Notifizierte Stelle",
+      "text": "Bei System 2+ muss eine notifizierte Stelle die werkseigene Produktionskontrolle erstbegutachten, laufend überwachen und bescheinigen. Name, Kennnummer und Zertifikatsnummer gehören in Abschnitt 6a. Ohne diese Bescheinigung darf das Produkt nicht mit CE-Kennzeichnung nach EN 1504-2 in Verkehr gebracht werden."
+    },
+    {
+      "title": "Nummer und Kenncode",
+      "text": "Die Nummer der Leistungserklärung ist frei wählbar, muss aber eindeutig und dauerhaft sein und auf der CE-Kennzeichnung erscheinen. Der Vorschlag folgt der Artikelnummer. Der Kenncode muss das Produkt eindeutig bezeichnen – bei mehreren Rezepturen je Rezeptur eine eigene Erklärung."
+    },
+    {
+      "title": "Unterschrift",
+      "text": "Unterschreibt eine vertretungsberechtigte Person des Herstellers (Vorstand, Prokura oder schriftlich bevollmächtigt) mit Name und Funktion. Erst unterschreiben, wenn alle Marker aufgelöst sind. Die Leistungserklärung ist zehn Jahre nach Inverkehrbringen aufzubewahren und in der Sprache des Vertriebslandes bereitzustellen."
+    }
+  ]
+}
