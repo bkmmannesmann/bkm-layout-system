@@ -24,7 +24,7 @@
     "Wirkstoffgehalt ca. 50 %",
     "Niedrigviskos, ca. 12 mPa·s",
     "Reagiert erst im mineralischen Untergrund",
-    "Hohes Eindringvermögen",
+    "Tief eindringend",
     "Wasserdampfdiffusionsoffen",
     "Klebfrei auftrocknend"
   ],
@@ -134,7 +134,8 @@
       "Ausschlüsse in den Anwendungsgebieten nach Vorgabe der Fachabteilung ergänzt: Glas, lackierte Flächen, Holz, Metall und dichter Naturstein.",
       "Satz „Lege bei Unsicherheiten vorab eine Testfläche an.“ in den Anwendungsgebieten ergänzt (Vorgabe der Fachabteilung).",
       "Anwendungsgebiete durch die Fachabteilung geändert: Satz zu schlecht saugenden Untergründen (dichte Natursteine, Marmor, Beton nicht geeignet) gestrichen; leicht saugender Beton, Naturstein und Marmor als geeignete Untergründe ergänzt.",
-      "„Ausgegeben am: 12/2023“ nicht übernommen; Kopf trägt das Erstelldatum. Die Angebots-PDF trägt auf Wunsch 12/2023."
+      "„Ausgegeben am: 12/2023“ nicht übernommen; Kopf trägt das Erstelldatum. Die Angebots-PDF trägt auf Wunsch 12/2023.",
+      "Werbliche und absolute Begriffe auf Vorgabe der Fachabteilung entschärft (z. B. „dauerhaft“ → „langfristig“): „Hohes Eindringvermögen“ → „Tief eindringend“."
     ],
     "protocol": "P01 Einheiten ergänzt · P02 2 × 250–350 ml/m² = 500–700 ml/m²; 25 l ≈ 35–50 m², 1000 l ≈ 1.430–2.000 m² · P07 keine Normangaben · P08 Abperleffekt, Langzeitwirkung und Diffusionsoffenheit durch Leistungsnachweis belegt (RILEM, 448 Zyklen, sD = 0,02 m) · P09 WDV-System gegenüber mineralischen Untergründen offen · P12 1220276-01 bestätigt.",
     "continuation_after": 6

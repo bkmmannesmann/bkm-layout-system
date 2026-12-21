@@ -10,7 +10,7 @@
   "logo": "../../assets/images/logos/logo-deepgreen-green.png",
   "keyvisual": "../../assets/images/keyvisual-on-light.png",
   "created_date": "21.12.2026",
-  "description": "BKM HP-F Pro ist ein dauerhafter, nicht sichtbarer Schutzauftrag auf Fassaden, der gegen Verschmutzung und Durchfeuchtung wirksam ist. Durch die wasserabweisende Wirkung des Produkts nimmt die Fassade kein Regenwasser auf. Auch Kalkausblühungen, Algen- und Moosbefall sowie Frostschäden werden verhindert.",
+  "description": "BKM HP-F Pro ist ein langfristiger, nicht sichtbarer Schutzauftrag auf Fassaden, der gegen Verschmutzung und Durchfeuchtung wirksam ist. Durch die wasserabweisende Wirkung des Produkts nimmt die Fassade deutlich weniger Regenwasser auf. Auch Kalkausblühungen, Algen- und Moosbefall sowie Frostschäden wird vorgebeugt.",
   "advantages": [
     "Nicht sichtbarer Schutz der Fassade",
     "Schützt vor Verschmutzung und Durchfeuchtung",
@@ -20,17 +20,17 @@
     "Wirkung mit Karsten-Röhrchen prüfbar"
   ],
   "properties": [
-    "Polymer in dünnflüssigem, hochreinem Paraffinöl",
+    "Polymer in dünnflüssigem Paraffinöl",
     "Nicht porenverengend, nicht porenverstopfend",
     "Atmungsaktiv",
-    "Hohe Kriecheigenschaften, tiefes Eindringen",
+    "Kriechfähig, tief eindringend",
     "Paraffinöl verdunstet vollständig",
     "UV-stabiler, wasserabweisender Polymerfilm"
   ],
   "technical_data_page1": [
     {
       "parameter": "Basis",
-      "value": "spezielles Polymer, gelöst in sehr dünnflüssigem und hochreinem Paraffinöl"
+      "value": "spezielles Polymer, gelöst in dünnflüssigem Paraffinöl"
     },
     {
       "parameter": "Wirkweise",
@@ -51,7 +51,7 @@
   ],
   "applications": "Mit Ausnahme von Gips und einigen Natursteinen sind fast alle mineralischen und saugfähigen Untergründe für die Imprägnierung geeignet. Also alle Baustoffe, in die auch Wasser eindringen kann. Hierzu gehören unter anderem poröser Klinker und Hartbrandklinker, Kalk- und Kalksandstein, Gasbeton, Sichtbeton, Fassadenputz und Fugenmörtel. BKM HP-F Pro ist nicht für den Einsatz auf Wärmedämmverbundsystemen (WDVS) geeignet. Auf WDV-Systeme darf ausschließlich BKM FS Aqua (lösemittelfreie Fassadenhydrophobierung) aufgebracht werden.",
   "manual_reference": "Die Hinweise zur Verarbeitung findest du im Abschnitt Hinweise.",
-  "notes": "BKM HP-F Pro wird im Flutungsverfahren mit einer speziellen Flutlanze auf die Fassade aufgebracht und dringt auf Grund seiner hervorragenden Kriecheigenschaften tief in den Putz oder das Mauerwerk ein. Das Paraffinöl verdunstet nach dem Aufbringen auf die Fassade allmählich wieder komplett. Am Ende der Reaktionszeit befindet sich auf den Porenwandungen des Mauerwerkes oder Putzes lediglich ein dauerhaft abweisender und UV-stabiler Polymerfilm, ähnlich einer Lackierung. Es entsteht der bekannte Lotuseffekt, welcher das Regenwasser einfach abperlen lässt. Im Laufe der Zeit lässt der sichtbare Lotuseffekt (abperlendes Wasser) durch Umwelteinflüsse ein wenig nach, die Fassade bleibt aber dennoch weiterhin dauerhaft wasserabweisend. Ein Nässeschaden kann nur dann wirklich erfolgreich beseitigt werden, wenn seine Ursache sorgfältig untersucht worden ist. Die Funktionalität der Imprägnierung lässt sich jederzeit mit einem sogenannten „Karsten-Röhrchen“ überprüfen.",
+  "notes": "BKM HP-F Pro wird im Flutungsverfahren mit einer speziellen Flutlanze auf die Fassade aufgebracht und dringt auf Grund seiner guten Kriecheigenschaften tief in den Putz oder das Mauerwerk ein. Das Paraffinöl verdunstet nach dem Aufbringen auf die Fassade allmählich wieder komplett. Am Ende der Reaktionszeit befindet sich auf den Porenwandungen des Mauerwerkes oder Putzes lediglich ein langfristig abweisender und UV-stabiler Polymerfilm, ähnlich einer Lackierung. Es entsteht der bekannte Lotuseffekt, welcher das Regenwasser einfach abperlen lässt. Im Laufe der Zeit lässt der sichtbare Lotuseffekt (abperlendes Wasser) durch Umwelteinflüsse ein wenig nach, die Fassade bleibt aber dennoch weiterhin langfristig wasserabweisend. Ein Nässeschaden kann nur dann wirklich erfolgreich beseitigt werden, wenn seine Ursache sorgfältig untersucht worden ist. Die Funktionalität der Imprägnierung lässt sich jederzeit mit einem sogenannten „Karsten-Röhrchen“ überprüfen.",
   "notes_on_page3": false,
   "sds_reference": "Gefahrenhinweise und Sicherheitsratschläge sind auf den Gebinden und im Sicherheitsdatenblatt zu finden. Das aktuelle Sicherheitsdatenblatt ist auf Anfrage erhältlich.",
   "packaging": [
@@ -92,7 +92,8 @@
       "Lagerbedingungen nach Vorgabe der Fachabteilung wortgleich von BKM FS Aqua übernommen. Zu prüfen, ob +5 °C bis +40 °C, 6 Monate und „frostfrei“ für das Paraffinöl-Produkt zutreffen.",
       "Produktverarbeitung und Wirkweise (Paraffinöl, Polymerfilm) in den Hinweisblock; in der Angebots-PDF als eigener Block „Verarbeitung“.",
       "Fixbausteine Entsorgung, Rechtliche Hinweise und Schluss-Hinweis auf den freigegebenen Wortlaut gesetzt; Standardsatz zum Sicherheitsdatenblatt ergänzt.",
-      "„Ausgegeben am: 12/2023“ nicht übernommen; die Angebots-PDF trägt auf Wunsch 12/2023."
+      "„Ausgegeben am: 12/2023“ nicht übernommen; die Angebots-PDF trägt auf Wunsch 12/2023.",
+      "Werbliche und absolute Begriffe auf Vorgabe der Fachabteilung entschärft (z. B. „dauerhaft“ → „langfristig“): „ein dauerhafter, nicht sichtbarer“ → „ein langfristiger, nicht sichtbarer“; „nimmt die Fassade kein Regenwasser auf“ → „nimmt die Fassade deutlich weniger Regenwasser auf“; „Auch Kalkausblühungen, Algen- und Moosbefall sowie Frostschäden werden verhindert.“ → „Auch Kalkausblühungen, Algen- und Moosbefall sowie Frostschäden wird vorgebeugt.“; „Polymer in dünnflüssigem, hochreinem Paraffinöl“ → „Polymer in dünnflüssigem Paraffinöl“; „gelöst in sehr dünnflüssigem und hochreinem Paraffinöl“ → „gelöst in dünnflüssigem Paraffinöl“; „Hohe Kriecheigenschaften, tiefes Eindringen“ → „Kriechfähig, tief eindringend“; „seiner hervorragenden Kriecheigenschaften“ → „seiner guten Kriecheigenschaften“; „lediglich ein dauerhaft abweisender“ → „lediglich ein langfristig abweisender“; „weiterhin dauerhaft wasserabweisend“ → „weiterhin langfristig wasserabweisend“."
     ],
     "continuation_after": 4,
     "protocol": "P01 keine Kennwerte vorhanden · P02 entfällt ohne Verbrauch und Gebinde · P08 offen: Wirkaussagen ohne Kennwert oder Prüfzeugnis · P11 BKM FS Aqua existiert und ist korrekt benannt · P12 1287276-01 und 1287390-01 im Format wie BKM FS Aqua."
