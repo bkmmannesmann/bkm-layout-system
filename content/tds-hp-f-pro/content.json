@@ -1,0 +1,94 @@
+{
+  "title": "Technisches Datenblatt – BKM HP-F Pro",
+  "product_name": "BKM HP-F Pro",
+  "product_subtitle": "Fassadenimprägnierung",
+  "product_short": "Fassadenimprägnierung",
+  "product_line": "PRO LINE",
+  "line_badge": "../../assets/images/badge-proline.png",
+  "product_image": "../../assets/images/products/hp-f-pro.png",
+  "page_count": 3,
+  "logo": "../../assets/images/logos/logo-deepgreen-green.png",
+  "keyvisual": "../../assets/images/keyvisual-on-light.png",
+  "created_date": "21.12.2026",
+  "description": "BKM HP-F Pro ist ein dauerhafter, nicht sichtbarer Schutzauftrag auf Fassaden, der gegen Verschmutzung und Durchfeuchtung wirksam ist. Durch die wasserabweisende Wirkung des Produkts nimmt die Fassade kein Regenwasser auf. Auch Kalkausblühungen, Algen- und Moosbefall sowie Frostschäden werden verhindert.",
+  "advantages": [
+    "Nicht sichtbarer Schutz der Fassade",
+    "Schützt vor Verschmutzung und Durchfeuchtung",
+    "Wirkt gegen Kalkausblühungen, Algen- und Moosbefall",
+    "Erhält die natürliche Wärmedämmung",
+    "Regenwasser perlt ab (Lotuseffekt)",
+    "Wirkung mit Karsten-Röhrchen prüfbar"
+  ],
+  "properties": [
+    "Polymer in dünnflüssigem, hochreinem Paraffinöl",
+    "Nicht porenverengend, nicht porenverstopfend",
+    "Atmungsaktiv",
+    "Hohe Kriecheigenschaften, tiefes Eindringen",
+    "Paraffinöl verdunstet vollständig",
+    "UV-stabiler, wasserabweisender Polymerfilm"
+  ],
+  "technical_data_page1": [
+    {
+      "parameter": "Basis",
+      "value": "spezielles Polymer, gelöst in sehr dünnflüssigem und hochreinem Paraffinöl"
+    },
+    {
+      "parameter": "Wirkweise",
+      "value": "wasserabweisender Polymerfilm auf den Porenwandungen, weder porenverengend noch porenverstopfend"
+    },
+    {
+      "parameter": "Auftragsart",
+      "value": "Flutungsverfahren mit spezieller Flutlanze"
+    },
+    {
+      "parameter": "Verbrauch",
+      "value": "[ANGABE FEHLT: Verbrauch je m²]"
+    },
+    {
+      "parameter": "Funktionsprüfung",
+      "value": "mit Karsten-Röhrchen"
+    }
+  ],
+  "applications": "Mit Ausnahme von Gips und einigen Natursteinen sind fast alle mineralischen und saugfähigen Untergründe für die Imprägnierung geeignet. Also alle Baustoffe, in die auch Wasser eindringen kann. Hierzu gehören unter anderem poröser Klinker und Hartbrandklinker, Kalk- und Kalksandstein, Gasbeton, Sichtbeton, Fassadenputz und Fugenmörtel. BKM HP-F Pro ist nicht für den Einsatz auf Wärmedämmverbundsystemen (WDVS) geeignet. Auf WDV-Systeme darf ausschließlich BKM FS Aqua (lösemittelfreie Fassadenhydrophobierung) aufgebracht werden.",
+  "manual_reference": "Die Hinweise zur Verarbeitung findest du im Abschnitt Hinweise.",
+  "notes": "BKM HP-F Pro wird im Flutungsverfahren mit einer speziellen Flutlanze auf die Fassade aufgebracht und dringt auf Grund seiner hervorragenden Kriecheigenschaften tief in den Putz oder das Mauerwerk ein. Das Paraffinöl verdunstet nach dem Aufbringen auf die Fassade allmählich wieder komplett. Am Ende der Reaktionszeit befindet sich auf den Porenwandungen des Mauerwerkes oder Putzes lediglich ein dauerhaft abweisender und UV-stabiler Polymerfilm, ähnlich einer Lackierung. Es entsteht der bekannte Lotuseffekt, welcher das Regenwasser einfach abperlen lässt. Im Laufe der Zeit lässt der sichtbare Lotuseffekt (abperlendes Wasser) durch Umwelteinflüsse ein wenig nach, die Fassade bleibt aber dennoch weiterhin dauerhaft wasserabweisend. Ein Nässeschaden kann nur dann wirklich erfolgreich beseitigt werden, wenn seine Ursache sorgfältig untersucht worden ist. Die Funktionalität der Imprägnierung lässt sich jederzeit mit einem sogenannten „Karsten-Röhrchen“ überprüfen.",
+  "notes_on_page3": false,
+  "sds_reference": "Gefahrenhinweise und Sicherheitsratschläge sind auf den Gebinden und im Sicherheitsdatenblatt zu finden. Das aktuelle Sicherheitsdatenblatt ist auf Anfrage erhältlich.",
+  "packaging": [
+    {
+      "size": "[ANGABE FEHLT: Gebindegröße]",
+      "article_number": "P-001-203"
+    }
+  ],
+  "storage": "[ANGABE FEHLT: Lagertemperatur, Frostempfindlichkeit und Lagerfähigkeit]",
+  "disposal": "Die Entsorgung muss gemäß den örtlichen Vorschriften erfolgen. Restentleerte Verpackungen können der Wiederverwertung zugeführt werden.",
+  "legal": [
+    "Diese Hinweise basieren auf unserem aktuellen Wissensstand und Erfahrungen, unter der Voraussetzung, dass unsere Produkte ordnungsgemäß gelagert und eingesetzt werden. Aufgrund unterschiedlicher Materialien und Bedingungen können wir keine Garantie für das Arbeitsergebnis übernehmen. Eine Haftung unsererseits besteht nur bei nachweislichem Vorsatz oder grober Fahrlässigkeit.",
+    "Der Anwender ist verantwortlich, die Produkte auf deren Eignung für den vorgesehenen Zweck zu prüfen. Die jeweils aktuelle Produktspezifikation sollte berücksichtigt werden. Änderungen sind vorbehalten. Eventuelle Schutzrechte Dritter sind zu beachten.",
+    "Für die Qualität unserer Produkte bürgen wir gemäß unseren Verkaufs- und Lieferbedingungen. Eine Garantie für den Anwendungserfolg wird nicht übernommen. Unsere technischen Datenblätter bieten eine unverbindliche Beratung und erfordern schriftliche Zustimmung für Zusicherungen, die darüber hinausgehen."
+  ],
+  "final_note": "Achten Sie bitte auf das neueste Produktdatenblatt als verbindliche Informationsquelle.",
+  "copyright_line": "Copyright BKM.MANNESMANN AG - Wideystraße 23 - 59174 Kamen - Germany - Phone: +49 (0) 2307 99 034 0 - www.bkm-mannesmann.de",
+  "copyright_line2": "All rights reserved. Reproduction only with our permission.",
+  "review_page_count": 2,
+  "review": {
+    "open_points": [
+      "Quellblatt enthält keine Kennwerte: Dichte, Farbe, Wirkstoffgehalt, Viskosität, Verbrauch, Verarbeitungstemperatur, Regenschutzzeit, Wasseraufnahme, Diffusionswerte fehlen. Verbrauch ist als Marker gesetzt.",
+      "Gebindegröße und aktuelle Artikelnummer fehlen (Quelle: P-001-203, alte Systematik). Lagerbedingungen fehlen vollständig.",
+      "Gesperrte bzw. unbelegte Aussagen: „garantiert … optimalen Feuchteausgleich“, „nimmt kein Regenwasser auf“, „Frostschäden werden verhindert“, „dauerhaft“, „Energieeinsparung von bis zu 25 % und mehr“, „für die menschliche und tierische Gesundheit unbedenklich“. Zum Vergleich: Für BKM FS Aqua belegt der Leistungsnachweis 86–96 % Reduzierung der Wasseraufnahme, nicht 100 %.",
+      "Paraffinöl als Träger: Gefahrstoffbezug prüfen (z. B. Aspirationsgefahr bei niedrigviskosen Kohlenwasserstoffen). Die Aussage „gesundheitlich unbedenklich“ wurde nicht übernommen.",
+      "„Nicht sichtbar“ und „ähnlich einer Lackierung“ prüfen; Farbveränderung ist nicht angegeben."
+    ],
+    "changes": [
+      "Layout auf das aktuelle BKM-TDS übertragen. Produktbeschreibung aus den ersten drei Sätzen der Quelle (304 Zeichen).",
+      "Vorteile, Eigenschaften und Technische Daten aus dem Fließtext gebildet; das Quellblatt hat keine Kennwerttabelle.",
+      "Die Abschnitte „BKM HP-F Pro gegen Schimmel“, „BKM HP-F Pro zur Energieeinsparung“ und die Hinweise „Sicherheit“ und „Beratung“ sind Werbetext und nicht übernommen; aus „Beratung“ bleibt der Satz zur Ursachenermittlung eines Nässeschadens. Der Satz zum optimalen Feuchteausgleich („garantiert“) und die Abbildungen 1–5 entfallen.",
+      "Achtungs-Hinweis zu WDVS als Ausschluss in die Anwendungsgebiete übernommen, Ausrufezeichen entfernt; Aufzählung der Untergründe als Satz.",
+      "Produktverarbeitung und Wirkweise (Paraffinöl, Polymerfilm) in den Hinweisblock; in der Angebots-PDF als eigener Block „Verarbeitung“.",
+      "Fixbausteine Entsorgung, Rechtliche Hinweise und Schluss-Hinweis auf den freigegebenen Wortlaut gesetzt; Standardsatz zum Sicherheitsdatenblatt ergänzt.",
+      "„Ausgegeben am: 12/2023“ nicht übernommen; die Angebots-PDF trägt auf Wunsch 12/2023."
+    ],
+    "continuation_after": 4,
+    "protocol": "P01 keine Kennwerte vorhanden · P02 entfällt ohne Verbrauch und Gebinde · P08 offen: Wirkaussagen ohne Kennwert oder Prüfzeugnis · P11 BKM FS Aqua existiert und ist korrekt benannt · P12 Artikelnummer alte Systematik."
+  }
+}
