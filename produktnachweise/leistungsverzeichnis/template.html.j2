@@ -1,0 +1,61 @@
+{%- macro fill(text) -%}
+{{ text | e | regex_fields }}
+{%- endmacro -%}
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Leistungsverzeichnis {{ product_name }} – {{ title }}</title>
+  <link rel="stylesheet" href="../leistungserklaerung-dop/style.css">
+  <link rel="stylesheet" href="../technischer-leistungsnachweis/style.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="page">
+  <header class="head">
+    <img class="head__logo" src="{{ root }}/assets/logos/bkm-logo-deepgreen-puregreen.svg" alt="BKM Mannesmann">
+    <div class="head__meta"><div>Erstelldatum: {{ created_date }}</div></div>
+  </header>
+
+  <p class="kicker">Leistungsverzeichnis · {{ product_name }}</p>
+  <h1 class="title">{{ title }}</h1>
+
+  <table class="pos">
+    <tr>{% for p in position %}<th>{{ p.label }}</th>{% endfor %}</tr>
+    <tr>{% for p in position %}<td>{{ fill(p.value) }}</td>{% endfor %}</tr>
+  </table>
+
+  <div class="fields lv">
+    {% for s in sections %}
+    <div class="lv__item"><h2>{{ s.title }}</h2><p>{{ fill(s.text) }}</p></div>
+    {% endfor %}
+  </div>
+
+  <div class="prices">
+    {% for p in prices %}
+    <div class="prices__row"><span class="prices__label">{{ p.label }}</span><span class="prices__line"></span></div>
+    {% endfor %}
+  </div>
+
+  <footer class="foot">
+    <div>BKM.MANNESMANN AG · Wideystraße 23 · 59174 Kamen · Germany · <span style="white-space:nowrap">Phone: +49 (0) 2307 99 034 0</span> · <span style="white-space:nowrap">www.bkm-mannesmann.de</span></div>
+    <div class="foot__right">Leistungsverzeichnis {{ product_name }}</div>
+  </footer>
+</section>
+
+{% if review %}
+<section class="page page--review">
+  <header class="runhead runhead--review">
+    <div><strong>Interner Prüfteil</strong> – nicht Bestandteil des Leistungsverzeichnisses, vor Ausgabe entfernen</div>
+    <div>{{ product_name }}</div>
+  </header>
+  <h2 class="review__title">Hinweise vor der Ausgabe</h2>
+  {% for r in review %}
+  <div class="review__item"><h3>{{ loop.index }}. {{ r.title }}</h3><p>{{ r.text }}</p></div>
+  {% endfor %}
+</section>
+{% endif %}
+
+</body>
+</html>

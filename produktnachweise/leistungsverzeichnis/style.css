@@ -1,0 +1,22 @@
+/* Leistungsverzeichnis-Position – ergänzt die Stile von DoP und Leistungsnachweis. */
+
+.kicker { margin: 7mm 0 1mm; font-size: 12px; font-weight: 700; color: #287d4b; }
+.title { margin-top: 0; font-size: 22px; line-height: 1.2; }
+
+/* Ausfüllfeld des Planers: dezent grau hinterlegt, kein Fehler-Marker */
+.field { background: #f6f5f2; border-bottom: 0.3mm solid #d9d7d3; padding: 0 1mm; color: #494949; }
+
+.pos { width: 100%; border-collapse: collapse; margin-top: 5mm; font-size: 11px; }
+.pos th { text-align: left; font-weight: 700; color: #ffffff; background: #1c4b42; padding: 1.8mm 2.5mm; }
+.pos td { padding: 2.2mm 2.5mm; border-bottom: 0.3mm solid #e3e1dc; }
+
+.lv { margin-top: 5mm; }
+.lv__item { padding: 3mm 0; border-top: 0.3mm solid #e3e1dc; }
+.lv__item:last-child { border-bottom: 0.3mm solid #e3e1dc; }
+.lv__item h2 { font-size: 12px; font-weight: 700; color: #287d4b; margin: 0 0 1mm; }
+.lv__item p { margin: 0; }
+
+.prices { margin-top: 8mm; width: 110mm; margin-left: auto; }
+.prices__row { display: flex; align-items: flex-end; gap: 4mm; margin-bottom: 6mm; }
+.prices__label { flex: none; width: 40mm; font-weight: 700; color: #1c4b42; }
+.prices__line { flex: 1; border-bottom: 0.4mm solid #494949; height: 7mm; }
