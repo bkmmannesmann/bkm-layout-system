@@ -1,15 +1,17 @@
 {
   "$comment": "Technischer Leistungsnachweis – Werte und Formulierungen aus dem Prüfbericht „BKM HP-F Pro – Produkttest auf saugfähigem Sandstein“, Prüfzeitraum Juli 2024. Kein CE-Dokument, keine Leistungserklärung nach VO (EU) 305/2011.",
-  "file_stem": "BKM_HP-F-Pro_P-001-203",
+  "file_stem": "BKM_HP-F-Pro_1287276-01",
   "created_date": "August 2024",
   "product_name": "BKM HP-F Pro",
-  "article_number": "P-001-203",
+  "article_number": "1287276-01",
   "product_line": "Pro Line",
   "sections": [
     {
       "n": "1",
       "title": "Identifizierung des Produkts",
-      "text": ["BKM HP-F Pro, Hydrophobierung für saugfähigen Sandstein."]
+      "text": [
+        "BKM HP-F Pro, Hydrophobierung für saugfähigen Sandstein."
+      ]
     },
     {
       "n": "2",
@@ -22,7 +24,9 @@
     {
       "n": "3",
       "title": "Hersteller",
-      "text": ["BKM Mannesmann AG, Wideystraße 23, 59174 Kamen, Deutschland."]
+      "text": [
+        "BKM Mannesmann AG, Wideystraße 23, 59174 Kamen, Deutschland."
+      ]
     },
     {
       "n": "4",
@@ -36,12 +40,36 @@
   "performance_title": "Nachgewiesene Leistungen",
   "performance_intro": "Die Werte gelten für den geprüften Sandstein und die Versuchsbedingungen; eine Umrechnung der Zyklen in Nutzungsjahre ist nicht möglich.",
   "performance": [
-    {"merkmal": "Wasseraufnahme", "grundlage": "Prüfrohr, Auswertung nach 20 Minuten", "ergebnis": "93 % Reduzierung (0,18 ml statt 2,50 ml)"},
-    {"merkmal": "Wasseraufnahme nach Bewitterung", "grundlage": "Prüfrohr nach 448 Zyklen künstlicher Bewitterung", "ergebnis": "89 % Reduzierung (0,30 ml statt 2,80 ml)"},
-    {"merkmal": "Wasserdampfdurchlässigkeit", "grundlage": "Vergleich separater Diffusionsproben", "ergebnis": "5 % geringer als bei der unbehandelten Kontrolle"},
-    {"merkmal": "Trocknungsverhalten", "grundlage": "Zeitbezogene Wägung", "ergebnis": "80 % des aufgenommenen Wassers nach 26 h abgegeben. Kontrolle: 25 h."},
-    {"merkmal": "Farbveränderung", "grundlage": "Gleiche Messstellen, jeweils gegenüber dem Ausgangszustand", "ergebnis": "ΔE₀₀ = 1,4 nach Behandlung und 1,7 nach Bewitterung"},
-    {"merkmal": "Optik", "grundlage": "Visuelle Beurteilung", "ergebnis": "Keine störende Nachdunklung, kein Glanz und keine Flecken."}
+    {
+      "merkmal": "Wasseraufnahme",
+      "grundlage": "Prüfrohr, Auswertung nach 20 Minuten",
+      "ergebnis": "93 % Reduzierung (0,18 ml statt 2,50 ml)"
+    },
+    {
+      "merkmal": "Wasseraufnahme nach Bewitterung",
+      "grundlage": "Prüfrohr nach 448 Zyklen künstlicher Bewitterung",
+      "ergebnis": "89 % Reduzierung (0,30 ml statt 2,80 ml)"
+    },
+    {
+      "merkmal": "Wasserdampfdurchlässigkeit",
+      "grundlage": "Vergleich separater Diffusionsproben",
+      "ergebnis": "5 % geringer als bei der unbehandelten Kontrolle"
+    },
+    {
+      "merkmal": "Trocknungsverhalten",
+      "grundlage": "Zeitbezogene Wägung",
+      "ergebnis": "80 % des aufgenommenen Wassers nach 26 h abgegeben. Kontrolle: 25 h."
+    },
+    {
+      "merkmal": "Farbveränderung",
+      "grundlage": "Gleiche Messstellen, jeweils gegenüber dem Ausgangszustand",
+      "ergebnis": "ΔE₀₀ = 1,4 nach Behandlung und 1,7 nach Bewitterung"
+    },
+    {
+      "merkmal": "Optik",
+      "grundlage": "Visuelle Beurteilung",
+      "ergebnis": "Keine störende Nachdunklung, kein Glanz und keine Flecken."
+    }
   ],
   "signature": {
     "name_label": "Ort, Datum, Name und Funktion",
@@ -57,8 +85,8 @@
       "text": "Geprüft wurde nur saugfähiger Sandstein. Die mineralischen Fugen aus dem Leistungsverzeichnis sind nicht geprüft und deshalb nicht genannt. Kein Beton – sonst wäre eine Leistungserklärung nach EN 1504-2 nötig."
     },
     {
-      "title": "Artikelnummer und Datum",
-      "text": "Art.-Nr. P-001-203 aus dem Leistungsverzeichnis. Prüfen, ob es wie bei FS Aqua eine neue Artikelnummer gibt. Erstelldatum August 2024 analog FS Aqua, nach dem Prüfzeitraum Juli 2024."
+      "title": "Datum",
+      "text": "Erstelldatum August 2024 analog FS Aqua, nach dem Prüfzeitraum Juli 2024."
     }
   ]
 }

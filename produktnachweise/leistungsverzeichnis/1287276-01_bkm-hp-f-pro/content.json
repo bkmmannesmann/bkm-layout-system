@@ -1,20 +1,29 @@
 {
   "$comment": "Leistungsverzeichnis-Position (Ausschreibungstext) – Wortlaut aus der angelieferten Vorlage BKM_HP-F_Pro_Leistungsverzeichnis_Sandsteinfassade.docx übernommen. Eckige Klammern sind Ausfüllfelder für das Projekt.",
-  "file_stem": "BKM_HP-F-Pro_P-001-203",
+  "file_stem": "BKM_HP-F-Pro_1287276-01",
   "doc_name": "Leistungsverzeichnis-Sandsteinfassade",
   "created_date": "21.12.2026",
   "product_name": "BKM HP-F Pro",
-  "article_number": "P-001-203",
+  "article_number": "1287276-01",
   "title": "Hydrophobierung einer historischen Sandsteinfassade",
   "position": [
-    {"label": "Position", "value": "[Nr.]"},
-    {"label": "Menge", "value": "[m²]"},
-    {"label": "Einheit", "value": "m²"}
+    {
+      "label": "Position",
+      "value": "[Nr.]"
+    },
+    {
+      "label": "Menge",
+      "value": "[m²]"
+    },
+    {
+      "label": "Einheit",
+      "value": "m²"
+    }
   ],
   "sections": [
     {
       "title": "Leistungsumfang",
-      "text": "Saugfähige Sandsteinflächen einschließlich der zugehörigen mineralischen Fugen hydrophobierend imprägnieren. Vorgesehenes Produkt: BKM HP-F Pro, Art.-Nr. P-001-203. Fassadenabschnitte und Behandlungsgrenzen: [Projektangabe]."
+      "text": "Saugfähige Sandsteinflächen einschließlich der zugehörigen mineralischen Fugen hydrophobierend imprägnieren. Vorgesehenes Produkt: BKM HP-F Pro, Art.-Nr. 1287276-01. Fassadenabschnitte und Behandlungsgrenzen: [Projektangabe]."
     },
     {
       "title": "Untergrund und Musterfläche",
@@ -34,14 +43,14 @@
     }
   ],
   "prices": [
-    {"label": "Einheitspreis [EUR/m²]"},
-    {"label": "Gesamtpreis [EUR]"}
+    {
+      "label": "Einheitspreis [EUR/m²]"
+    },
+    {
+      "label": "Gesamtpreis [EUR]"
+    }
   ],
   "review": [
-    {
-      "title": "Artikelnummer",
-      "text": "Die Vorlage nennt Art.-Nr. P-001-203. Für FS Aqua wurde die Artikelnummer auf das neue Schema (1220276-01) umgestellt. Prüfen, ob HP-F Pro ebenfalls eine neue Artikelnummer hat."
-    },
     {
       "title": "Produktneutralität bei öffentlichen Ausschreibungen",
       "text": "Die Position nennt ein bestimmtes Produkt. In öffentlichen Ausschreibungen ist ein Produktname nur mit dem Zusatz „oder gleichwertig“ zulässig (§ 7 Abs. 2 VOB/A). Für Planer, die öffentlich ausschreiben, ggf. eine Fassung mit diesem Zusatz und Gleichwertigkeitskriterien bereitstellen."
