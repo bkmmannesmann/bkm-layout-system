@@ -56,8 +56,12 @@
   "sds_reference": "Gefahrenhinweise und Sicherheitsratschläge sind auf den Gebinden und im Sicherheitsdatenblatt zu finden. Das aktuelle Sicherheitsdatenblatt ist auf Anfrage erhältlich.",
   "packaging": [
     {
-      "size": "[ANGABE FEHLT: Gebindegröße]",
-      "article_number": "P-001-203"
+      "size": "25 Liter Kanister",
+      "article_number": "1287276-01"
+    },
+    {
+      "size": "1000 Liter IBC",
+      "article_number": "1287390-01"
     }
   ],
   "storage": "[ANGABE FEHLT: Lagertemperatur, Frostempfindlichkeit und Lagerfähigkeit]",
@@ -74,7 +78,7 @@
   "review": {
     "open_points": [
       "Quellblatt enthält keine Kennwerte: Dichte, Farbe, Wirkstoffgehalt, Viskosität, Verbrauch, Verarbeitungstemperatur, Regenschutzzeit, Wasseraufnahme, Diffusionswerte fehlen. Verbrauch ist als Marker gesetzt.",
-      "Gebindegröße und aktuelle Artikelnummer fehlen (Quelle: P-001-203, alte Systematik). Lagerbedingungen fehlen vollständig.",
+      "Lagerbedingungen fehlen vollständig.",
       "Gesperrte bzw. unbelegte Aussagen: „garantiert … optimalen Feuchteausgleich“, „nimmt kein Regenwasser auf“, „Frostschäden werden verhindert“, „dauerhaft“, „Energieeinsparung von bis zu 25 % und mehr“, „für die menschliche und tierische Gesundheit unbedenklich“. Zum Vergleich: Für BKM FS Aqua belegt der Leistungsnachweis 86–96 % Reduzierung der Wasseraufnahme, nicht 100 %.",
       "Paraffinöl als Träger: Gefahrstoffbezug prüfen (z. B. Aspirationsgefahr bei niedrigviskosen Kohlenwasserstoffen). Die Aussage „gesundheitlich unbedenklich“ wurde nicht übernommen.",
       "„Nicht sichtbar“ und „ähnlich einer Lackierung“ prüfen; Farbveränderung ist nicht angegeben."
@@ -84,11 +88,12 @@
       "Vorteile, Eigenschaften und Technische Daten aus dem Fließtext gebildet; das Quellblatt hat keine Kennwerttabelle.",
       "Die Abschnitte „BKM HP-F Pro gegen Schimmel“, „BKM HP-F Pro zur Energieeinsparung“ und die Hinweise „Sicherheit“ und „Beratung“ sind Werbetext und nicht übernommen; aus „Beratung“ bleibt der Satz zur Ursachenermittlung eines Nässeschadens. Der Satz zum optimalen Feuchteausgleich („garantiert“) und die Abbildungen 1–5 entfallen.",
       "Achtungs-Hinweis zu WDVS als Ausschluss in die Anwendungsgebiete übernommen, Ausrufezeichen entfernt; Aufzählung der Untergründe als Satz.",
+      "Gebinde durch die Fachabteilung ergänzt: 25 Liter Kanister (1287276-01) und 1000 Liter IBC (1287390-01); ersetzt P-001-203.",
       "Produktverarbeitung und Wirkweise (Paraffinöl, Polymerfilm) in den Hinweisblock; in der Angebots-PDF als eigener Block „Verarbeitung“.",
       "Fixbausteine Entsorgung, Rechtliche Hinweise und Schluss-Hinweis auf den freigegebenen Wortlaut gesetzt; Standardsatz zum Sicherheitsdatenblatt ergänzt.",
       "„Ausgegeben am: 12/2023“ nicht übernommen; die Angebots-PDF trägt auf Wunsch 12/2023."
     ],
     "continuation_after": 4,
-    "protocol": "P01 keine Kennwerte vorhanden · P02 entfällt ohne Verbrauch und Gebinde · P08 offen: Wirkaussagen ohne Kennwert oder Prüfzeugnis · P11 BKM FS Aqua existiert und ist korrekt benannt · P12 Artikelnummer alte Systematik."
+    "protocol": "P01 keine Kennwerte vorhanden · P02 entfällt ohne Verbrauch und Gebinde · P08 offen: Wirkaussagen ohne Kennwert oder Prüfzeugnis · P11 BKM FS Aqua existiert und ist korrekt benannt · P12 1287276-01 und 1287390-01 im Format wie BKM FS Aqua."
   }
 }
