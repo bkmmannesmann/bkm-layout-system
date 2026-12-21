@@ -41,7 +41,7 @@
     },
     {
       "parameter": "Verbrauch",
-      "value": "[ANGABE FEHLT: Verbrauch je m²]"
+      "value": "ca. 300–500 ml/m², abhängig vom Untergrund"
     },
     {
       "parameter": "Wasseraufnahme",
@@ -66,7 +66,7 @@
   ],
   "applications": "Geeignet sind fast alle mineralischen und saugfähigen Untergründe, also alle Baustoffe, in die auch Wasser eindringen kann. Hierzu gehören unter anderem poröser Klinker und Hartbrandklinker, Kalk- und Kalksandstein, Gasbeton, Sichtbeton, Fassadenputz und Fugenmörtel. Nicht geeignet sind Gips, dichte, nicht saugfähige Natursteine und Wärmedämmverbundsysteme (WDVS). Auf WDV-Systeme darf ausschließlich BKM FS Aqua (lösemittelfreie Fassadenhydrophobierung) aufgebracht werden.",
   "manual_reference": "Die Hinweise zur Verarbeitung findest du im Abschnitt Hinweise.",
-  "notes": "BKM HP-F Pro wird im Flutungsverfahren mit einer speziellen Flutlanze auf die Fassade aufgebracht und dringt auf Grund seiner guten Kriecheigenschaften tief in den Putz oder das Mauerwerk ein. Das Paraffinöl verdunstet nach dem Aufbringen auf die Fassade allmählich wieder komplett. Am Ende der Reaktionszeit befindet sich auf den Porenwandungen des Mauerwerkes oder Putzes lediglich ein langfristig abweisender und UV-stabiler Polymerfilm, ähnlich einer Lackierung. Es entsteht der bekannte Lotuseffekt, welcher das Regenwasser einfach abperlen lässt. Ein Nässeschaden kann nur dann wirklich erfolgreich beseitigt werden, wenn seine Ursache sorgfältig untersucht worden ist. Ermittle deshalb vor der Behandlung Umfang und Ursache der Durchfeuchtung, z. B. durch Messung des Feuchtigkeitsverlaufs in der Wand. Der Lotuseffekt bildet sich erst nach einer kurzen Reaktionszeit, wenn das Paraffinöl verdunstet ist. Im Laufe der Zeit lässt der sichtbare Lotuseffekt (abperlendes Wasser) durch Umwelteinflüsse ein wenig nach, die Fassade bleibt aber dennoch weiterhin langfristig wasserabweisend. Die Leistungswerte wurden an saugfähigem Sandstein ermittelt. Lege bei anderen Untergründen oder bei Unsicherheiten vorab eine Testfläche an.",
+  "notes": "BKM HP-F Pro wird im Flutungsverfahren mit einer speziellen Flutlanze auf die Fassade aufgebracht und dringt auf Grund seiner guten Kriecheigenschaften tief in den Putz oder das Mauerwerk ein. Das Paraffinöl verdunstet nach dem Aufbringen auf die Fassade allmählich wieder komplett. Am Ende der Reaktionszeit befindet sich auf den Porenwandungen des Mauerwerkes oder Putzes lediglich ein langfristig abweisender und UV-stabiler Polymerfilm, ähnlich einer Lackierung. Es entsteht der bekannte Lotuseffekt, welcher das Regenwasser einfach abperlen lässt. Ein Nässeschaden kann nur dann wirklich erfolgreich beseitigt werden, wenn seine Ursache sorgfältig untersucht worden ist. Ermittle deshalb vor der Behandlung Umfang und Ursache der Durchfeuchtung, z. B. durch Messung des Feuchtigkeitsverlaufs in der Wand. Der Lotuseffekt bildet sich erst nach einer kurzen Reaktionszeit, wenn das Paraffinöl verdunstet ist. Im Laufe der Zeit lässt der sichtbare Lotuseffekt (abperlendes Wasser) durch Umwelteinflüsse ein wenig nach, die Fassade bleibt aber dennoch weiterhin langfristig wasserabweisend. Die Verbrauchsangaben sind Richtwerte. Bei stark saugenden Untergründen kann der Verbrauch deutlich höher liegen. Die Leistungswerte wurden an saugfähigem Sandstein ermittelt. Ermittle Verbrauch und Wirkung vorab an einer Testfläche am Objekt.",
   "notes_on_page3": false,
   "sds_reference": "Gefahrenhinweise und Sicherheitsratschläge sind auf den Gebinden und im Sicherheitsdatenblatt zu finden. Das aktuelle Sicherheitsdatenblatt ist auf Anfrage erhältlich.",
   "packaging": [
@@ -92,7 +92,7 @@
   "review_page_count": 2,
   "review": {
     "open_points": [
-      "Quellblatt enthält keine Kennwerte; Leistungswerte aus dem Technischen Leistungsnachweis (August 2024) ergänzt. Weiter fehlen Dichte, Farbe, Wirkstoffgehalt, Viskosität, Verbrauch, Verarbeitungstemperatur und Regenschutzzeit. Verbrauch ist als Marker gesetzt.",
+      "Quellblatt enthält keine Kennwerte; Leistungswerte aus dem Technischen Leistungsnachweis (August 2024) ergänzt. Weiter fehlen Dichte, Farbe, Wirkstoffgehalt, Viskosität, Verarbeitungstemperatur und Regenschutzzeit. Verbrauch (ca. 300–500 ml/m²) von BKM vorgegeben; Hinweis auf Mehrverbrauch bei stark saugenden Untergründen und Testfläche ergänzt.",
       "Lagerbedingungen fehlen vollständig.",
       "Gesperrte bzw. unbelegte Aussagen: „garantiert … optimalen Feuchteausgleich“, „nimmt kein Regenwasser auf“, „Frostschäden werden verhindert“, „dauerhaft“, „Energieeinsparung von bis zu 25 % und mehr“, „für die menschliche und tierische Gesundheit unbedenklich“. Zum Vergleich: Für BKM FS Aqua belegt der Leistungsnachweis 86–96 % Reduzierung der Wasseraufnahme, nicht 100 %.",
       "Paraffinöl als Träger: Gefahrstoffbezug prüfen (z. B. Aspirationsgefahr bei niedrigviskosen Kohlenwasserstoffen). Die Aussage „gesundheitlich unbedenklich“ wurde nicht übernommen.",
@@ -114,6 +114,6 @@
       "Hinweise erweitert: Ermittlung von Umfang und Ursache der Durchfeuchtung (aus „Beratung“ der Quelle), Reaktionszeit des Lotuseffekts, Nachlassen des sichtbaren Lotuseffekts (aus der Produktverarbeitung verschoben), Geltungsbereich der Leistungswerte mit Testfläche (aus dem Leistungsnachweis und analog BKM FS Aqua)."
     ],
     "continuation_after": 4,
-    "protocol": "P01 keine Kennwerte vorhanden · P02 entfällt ohne Verbrauch und Gebinde · P08 Wasserabweisung, Diffusion und Unsichtbarkeit durch Leistungsnachweis an Sandstein belegt; Wärmedämmung unbelegt · P11 BKM FS Aqua existiert und ist korrekt benannt · P12 1287276-01 und 1287390-01 im Format wie BKM FS Aqua."
+    "protocol": "P01 keine Kennwerte vorhanden · P02 Verbrauch als Richtwert mit Untergrundvorbehalt · P08 Wasserabweisung, Diffusion und Unsichtbarkeit durch Leistungsnachweis an Sandstein belegt; Wärmedämmung unbelegt · P11 BKM FS Aqua existiert und ist korrekt benannt · P12 1287276-01 und 1287390-01 im Format wie BKM FS Aqua."
   }
 }
