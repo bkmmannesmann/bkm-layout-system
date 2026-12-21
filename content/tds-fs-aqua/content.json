@@ -47,7 +47,7 @@
     },
     {
       "parameter": "Verbrauch",
-      "value": "ca. 250–350 ml/m² je Auftrag, je nach Saugfähigkeit des Untergrundes"
+      "value": "ca. 250–350 ml/m² je Flutgang, je nach Saugfähigkeit des Untergrundes"
     },
     {
       "parameter": "Auftragsart",
@@ -60,7 +60,7 @@
   ],
   "applications": "Die Reaktion erfolgt erst nach dem Auftrag auf den mineralischen Untergrund. BKM FS Aqua dringt tief in den Baustoff ein und bildet eine Hydrophobierung aus, welche fest mit dem Untergrund verbunden ist. Diese Hydrophobierung verringert im Penetrationsbereich das kapillare Saugvermögen des mineralischen Untergrundes deutlich, ohne jedoch die Atmungsaktivität des Baustoffs wesentlich zu beeinflussen. Die behandelte Oberfläche erhält einen langanhaltenden und ausgeprägten Abperleffekt. BKM FS Aqua trocknet klebfrei ab. BKM FS Aqua eignet sich für fast alle Arten saugender mineralischer Untergründe, wie etwa Ziegel, Kalksandstein, Sandstein, Mineralputze, leicht saugender Beton, Naturstein und Marmor.",
   "manual_reference": "Die Hinweise zur Verarbeitung findest du im Abschnitt Hinweise.",
-  "notes": "BKM FS Aqua ist anwendungsfertig. Vor dem Auftrag auf die zu behandelnden Flächen wird dringend zur Anlage von Musterflächen geraten. Das Entstehen von kleineren Gelpartikeln ist produkttypisch und hat keinen Einfluss auf die Wirksamkeit des Produktes. Verbrauch je Auftrag je nach Saugfähigkeit des Untergrundes ca. 250–350 ml/m². Der Gesamtverbrauch kann vor dem Auftrag an einer geeigneten Stelle durch einen Test ermittelt werden. Vor dem Aufbringen von BKM FS Aqua müssen alle Fenster und Türen sorgfältig abgeklebt und vor Materialkontakt geschützt werden. Der Kontakt zu Glas, Kunststoff und Metallen sollte vermieden werden. Bodenbeläge sind vor abtropfendem Material zu schützen. Der Auftrag von BKM FS Aqua erfolgt durch zweimaliges Fluten im „nass in nass“-Verfahren. Anschließend sind die behandelten Flächen 24 Stunden vor Regen zu schützen.",
+  "notes": "BKM FS Aqua ist anwendungsfertig. Vor dem Auftrag auf die zu behandelnden Flächen wird dringend zur Anlage von Musterflächen geraten. Das Entstehen von kleineren Gelpartikeln ist produkttypisch und hat keinen Einfluss auf die Wirksamkeit des Produktes. Verbrauch je Flutgang je nach Saugfähigkeit des Untergrundes ca. 250–350 ml/m². Der Gesamtverbrauch kann vor dem Auftrag an einer geeigneten Stelle durch einen Test ermittelt werden. Vor dem Aufbringen von BKM FS Aqua müssen alle Fenster und Türen sorgfältig abgeklebt und vor Materialkontakt geschützt werden. Der Kontakt zu Glas, Kunststoff und Metallen sollte vermieden werden. Bodenbeläge sind vor abtropfendem Material zu schützen. Der Auftrag von BKM FS Aqua erfolgt durch zweimaliges Fluten im „nass in nass“-Verfahren. Anschließend sind die behandelten Flächen 24 Stunden vor Regen zu schützen.",
   "notes_on_page3": false,
   "sds_reference": "Gefahrenhinweise und Sicherheitsratschläge sind auf den Gebinden und im Sicherheitsdatenblatt zu finden. Das aktuelle Sicherheitsdatenblatt ist auf Anfrage erhältlich.",
   "packaging": [
@@ -117,8 +117,7 @@
       "Lagerung: „ca. 6 Monate lagerbeständig“ und zugleich „Lagerung darüber hinaus unproblematisch“ – widersprüchlich; Bezug (ab Herstellung) fehlt.",
       "Kein Hinweis auf das Sicherheitsdatenblatt im Quellblatt; Standardsatz ergänzt – Gefahrstoffbezug prüfen.",
       "Vorteile und Eigenschaften sind aus dem Fließtext gebildet und zu bestätigen.",
-      "Farbveränderung ΔE = 2,4–5,2 ist sichtbar; Hinweis auf Musterflächen steht im Blatt. Im Labor geprüft nur Ziegel, Kalksandstein, saugfähiger Sandstein und Mineralputz – Beton, Naturstein und Marmor sind nicht geprüft.",
-      "Verbrauch „je Auftrag“: Bei zweimaligem Fluten nass in nass klären, ob ein Auftrag einen Flutgang oder den gesamten Arbeitsgang meint – davon hängt die Reichweite ab (25 l ≈ 70–100 m² bzw. 35–50 m²)."
+      "Farbveränderung ΔE = 2,4–5,2 ist sichtbar; Hinweis auf Musterflächen steht im Blatt. Im Labor geprüft nur Ziegel, Kalksandstein, saugfähiger Sandstein und Mineralputz – Beton, Naturstein und Marmor sind nicht geprüft."
     ],
     "changes": [
       "Layout auf das aktuelle BKM-TDS übertragen; Wortlaut übernommen. Der Abschnitt „Anwendungsgebiete“ der Quelle (Wirkweise und Untergründe) steht vollständig in den Anwendungsgebieten.",
@@ -131,10 +130,11 @@
       "Auf Wunsch der Fachabteilung Produktbeschreibung neu formuliert (358 Zeichen) und Eigenschaften fachlicher gefasst; alle Aussagen stammen aus dem Quellblatt. „hochwirksam“ entfällt. „Wasserdampfdiffusionsoffen“ übersetzt „ohne die Atmungsaktivität signifikant zu beeinflussen“ – ohne µ- oder sd-Wert belegt. Um Dopplungen zu vermeiden, sind „Trocknet klebfrei ab“ und „Atmungsaktivität bleibt erhalten“ von den Vorteilen in die Eigenschaften gewandert, „Fest mit dem Untergrund verbunden“ umgekehrt.",
       "Leistungswerte aus dem Technischen Leistungsnachweis vom 17.12.2026 übernommen: Wasseraufnahme, Wasseraufnahme nach Bewitterung, Wasserdampfdurchlässigkeit mit sD-Wert, Farbveränderung, Optik nach Bewitterung, VOC-Gehalt; Prüfgrundlage als eigene Zeile. Schwermetallangabe nicht übernommen.",
       "Änderungen der Fachabteilung vom 21.12.2026: Produktbeschreibung und Anwendungsgebiete nach Vorgabe („wesentlich“ statt „signifikant“); Verbrauch als Wert je Auftrag; VOC-Gehalt als Rezepturberechnung gekennzeichnet; Zeile Prüfgrundlage entfernt.",
+      "Verbrauch nach Klärung durch die Fachabteilung je Flutgang angegeben; bei zweimaligem Fluten ca. 500–700 ml/m² gesamt, 25 l reichen für ca. 35–50 m².",
       "Anwendungsgebiete durch die Fachabteilung geändert: Satz zu schlecht saugenden Untergründen (dichte Natursteine, Marmor, Beton nicht geeignet) gestrichen; leicht saugender Beton, Naturstein und Marmor als geeignete Untergründe ergänzt.",
       "„Ausgegeben am: 12/2023“ nicht übernommen; Kopf trägt das Erstelldatum. Die Angebots-PDF trägt auf Wunsch 12/2023."
     ],
-    "protocol": "P01 Einheiten ergänzt · P02 25 l bei 250–350 ml/m² ≈ 70–100 m² · P07 keine Normangaben · P08 Abperleffekt, Langzeitwirkung und Diffusionsoffenheit durch Leistungsnachweis belegt (RILEM, 448 Zyklen, sD = 0,02 m) · P09 WDV-System gegenüber mineralischen Untergründen offen · P12 1220276-01 bestätigt.",
+    "protocol": "P01 Einheiten ergänzt · P02 2 × 250–350 ml/m² = 500–700 ml/m²; 25 l ≈ 35–50 m², 1000 l ≈ 1.430–2.000 m² · P07 keine Normangaben · P08 Abperleffekt, Langzeitwirkung und Diffusionsoffenheit durch Leistungsnachweis belegt (RILEM, 448 Zyklen, sD = 0,02 m) · P09 WDV-System gegenüber mineralischen Untergründen offen · P12 1220276-01 bestätigt.",
     "continuation_after": 6
   }
 }
