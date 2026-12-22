@@ -25,3 +25,6 @@
 /* Abschnittsziffern schlicht, ohne Kachel */
 .fields .n { width: 6mm; height: auto; line-height: inherit; background: none; border-radius: 0; color: #287d4b; font-size: 12px; text-align: left; }
 .fields .n::after { content: "."; }
+
+/* Fassung ohne Unterschrift: Herausgeberzeile statt Unterschriftslinien */
+.issued { margin-top: 6mm; font-size: 11px; color: #8a8a8a; }

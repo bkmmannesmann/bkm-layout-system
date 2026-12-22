@@ -1,4 +1,4 @@
-{%- set L = {"lang": "de", "doc": "Technischer Leistungsnachweis", "created": "Erstelldatum", "artnr": "Art.-Nr.", "col1": "Merkmal", "col2": "Prüfgrundlage", "col3": "Ergebnis"} -%}
+{%- set L = {"lang": "de", "doc": "Technischer Leistungsnachweis", "created": "Erstelldatum", "artnr": "Art.-Nr.", "col1": "Merkmal", "col2": "Prüfgrundlage", "col3": "Ergebnis", "issued": "Herausgegeben von BKM Mannesmann AG"} -%}
 {%- if labels %}{% set L = dict(L, **labels) %}{% endif -%}
 {%- macro marked(text) -%}
 {%- if text and (text.startswith('[ANGABE FEHLT') or text.startswith('[ZU PRÜFEN')) -%}
@@ -50,12 +50,16 @@
       </table></div></li>
   </ol>
 
+  {% if unsigned %}
+  <p class="issued">{{ L.issued }} · {{ created_date }}</p>
+  {% else %}
   <div class="sign sign--compact">
     <div class="sign__grid">
       <div class="sign__field"><div class="sign__line"></div><div class="sign__label">{{ signature.name_label }}</div></div>
       <div class="sign__field"><div class="sign__line"></div><div class="sign__label">{{ signature.sign_label }}</div></div>
     </div>
   </div>
+  {% endif %}
 
   {{ foot }}
 </section>

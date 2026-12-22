@@ -6,6 +6,7 @@
 Ergebnis im Produktordner (Dateistamm aus content.json, Feld file_stem):
     <file_stem>_Technischer-Leistungsnachweis.pdf          Fassung zur Unterschrift
     <file_stem>_Technischer-Leistungsnachweis_intern.pdf   mit internem Prüfteil
+    <file_stem>_Technischer-Leistungsnachweis_ohne-Unterschrift.pdf   Download-Fassung, Herausgeberzeile statt Unterschrift
 Übersetzung: --sprache tr liest content.tr.json und schreibt <file_stem>_<doc_file>_TR.pdf
 """
 import argparse
@@ -42,12 +43,16 @@ def main() -> None:
     stem = data["file_stem"]
     env = Environment(loader=FileSystemLoader(HERE), autoescape=True)
     doc = data.get("doc_file", DOC)
+    clean = {**data, "review": []}
     if args.sprache != "de":
-        render(env, {**data, "review": []}, folder / f"{stem}_{doc}_{args.sprache.upper()}.pdf")
+        lang = args.sprache.upper()
+        render(env, clean, folder / f"{stem}_{doc}_{lang}.pdf")
+        render(env, {**clean, "unsigned": True}, folder / f"{stem}_{doc}_{lang}_ohne-Unterschrift.pdf")
         return
 
     render(env, data, folder / f"{stem}_{DOC}_intern.pdf")
-    render(env, {**data, "review": []}, folder / f"{stem}_{DOC}.pdf")
+    render(env, clean, folder / f"{stem}_{DOC}.pdf")
+    render(env, {**clean, "unsigned": True}, folder / f"{stem}_{DOC}_ohne-Unterschrift.pdf")
 
 
 if __name__ == "__main__":

@@ -9,32 +9,77 @@
     "artnr": "Ürün No.",
     "col1": "Özellik",
     "col2": "Test esası",
-    "col3": "Sonuç"
+    "col3": "Sonuç",
+    "issued": "Yayımlayan: BKM Mannesmann AG"
   },
   "created_date": "Ağustos 2024",
   "product_name": "BKM HP-F Pro",
   "article_number": "1287276-01",
   "sections": [
-    {"n": "1", "title": "Ürün tanımı", "text": ["BKM HP-F Pro, emici kumtaşı için hidrofobizasyon ürünü."]},
-    {"n": "2", "title": "Kullanım amacı", "text": [
-      "Tarihi kumtaşı cepheler dahil olmak üzere emici kumtaşı yüzeylerin hidrofobik (su itici) emprenyesi.",
-      "BKM laboratuvarında test edilen yüzey: emici kumtaşı."
-    ]},
-    {"n": "3", "title": "Üretici", "text": ["BKM Mannesmann AG, Wideystraße 23, 59174 Kamen, Almanya."]},
-    {"n": "4", "title": "Performans belgesinin dayanağı", "text": [
-      "BKM laboratuvarında BKM kriterlerine göre yapılan ürün testi, test dönemi Temmuz 2024. Aynı kumtaşından beşer numune, işlem görmemiş ve HP-F Pro ile işlenmiş olarak, 448 döngülük yapay yaşlandırma öncesinde ve sonrasında doğrudan karşılaştırıldı.",
-      "Metodolojik referans: EN 16302, EN 15801, EN 16581. Testler BKM kriterlerine göre yapılmıştır; bu durum standarda uygunluk veya harici bir sertifikasyon anlamına gelmez."
-    ]}
+    {
+      "n": "1",
+      "title": "Ürün tanımı",
+      "text": [
+        "BKM HP-F Pro, emici kumtaşı için hidrofobizasyon ürünü."
+      ]
+    },
+    {
+      "n": "2",
+      "title": "Kullanım amacı",
+      "text": [
+        "Tarihi kumtaşı cepheler dahil olmak üzere emici kumtaşı yüzeylerin hidrofobik (su itici) emprenyesi.",
+        "BKM laboratuvarında test edilen yüzey: emici kumtaşı."
+      ]
+    },
+    {
+      "n": "3",
+      "title": "Üretici",
+      "text": [
+        "BKM Mannesmann AG, Wideystraße 23, 59174 Kamen, Almanya."
+      ]
+    },
+    {
+      "n": "4",
+      "title": "Performans belgesinin dayanağı",
+      "text": [
+        "BKM laboratuvarında BKM kriterlerine göre yapılan ürün testi, test dönemi Temmuz 2024. Aynı kumtaşından beşer numune, işlem görmemiş ve HP-F Pro ile işlenmiş olarak, 448 döngülük yapay yaşlandırma öncesinde ve sonrasında doğrudan karşılaştırıldı.",
+        "Metodolojik referans: EN 16302, EN 15801, EN 16581. Testler BKM kriterlerine göre yapılmıştır; bu durum standarda uygunluk veya harici bir sertifikasyon anlamına gelmez."
+      ]
+    }
   ],
   "performance_title": "Belgelenen performans değerleri",
   "performance_intro": "Değerler, test edilen kumtaşı ve deney koşulları için geçerlidir; döngü sayısı kullanım yılına dönüştürülemez.",
   "performance": [
-    {"merkmal": "Su emme", "grundlage": "Test tüpü, 20 dakika sonra değerlendirme", "ergebnis": "%93 azalma (2,50 ml yerine 0,18 ml)"},
-    {"merkmal": "Yaşlandırma sonrası su emme", "grundlage": "448 döngü yapay yaşlandırma sonrası test tüpü", "ergebnis": "%89 azalma (2,80 ml yerine 0,30 ml)"},
-    {"merkmal": "Su buharı geçirgenliği", "grundlage": "Ayrı difüzyon numunelerinin karşılaştırılması", "ergebnis": "İşlem görmemiş kontrol numunesine göre %5 daha düşük"},
-    {"merkmal": "Kuruma davranışı", "grundlage": "Zamana bağlı tartım", "ergebnis": "Emilen suyun %80’i 26 saatte bırakıldı. Kontrol: 25 saat."},
-    {"merkmal": "Renk değişimi", "grundlage": "Aynı ölçüm noktaları, her biri başlangıç durumuna göre", "ergebnis": "Uygulama sonrası ΔE₀₀ = 1,4, yaşlandırma sonrası 1,7"},
-    {"merkmal": "Görünüm", "grundlage": "Görsel değerlendirme", "ergebnis": "Rahatsız edici koyulaşma, parlaklık veya leke yok."}
+    {
+      "merkmal": "Su emme",
+      "grundlage": "Test tüpü, 20 dakika sonra değerlendirme",
+      "ergebnis": "%93 azalma (2,50 ml yerine 0,18 ml)"
+    },
+    {
+      "merkmal": "Yaşlandırma sonrası su emme",
+      "grundlage": "448 döngü yapay yaşlandırma sonrası test tüpü",
+      "ergebnis": "%89 azalma (2,80 ml yerine 0,30 ml)"
+    },
+    {
+      "merkmal": "Su buharı geçirgenliği",
+      "grundlage": "Ayrı difüzyon numunelerinin karşılaştırılması",
+      "ergebnis": "İşlem görmemiş kontrol numunesine göre %5 daha düşük"
+    },
+    {
+      "merkmal": "Kuruma davranışı",
+      "grundlage": "Zamana bağlı tartım",
+      "ergebnis": "Emilen suyun %80’i 26 saatte bırakıldı. Kontrol: 25 saat."
+    },
+    {
+      "merkmal": "Renk değişimi",
+      "grundlage": "Aynı ölçüm noktaları, her biri başlangıç durumuna göre",
+      "ergebnis": "Uygulama sonrası ΔE₀₀ = 1,4, yaşlandırma sonrası 1,7"
+    },
+    {
+      "merkmal": "Görünüm",
+      "grundlage": "Görsel değerlendirme",
+      "ergebnis": "Rahatsız edici koyulaşma, parlaklık veya leke yok."
+    }
   ],
   "signature": {
     "name_label": "Yer, tarih, ad soyad ve unvan",
