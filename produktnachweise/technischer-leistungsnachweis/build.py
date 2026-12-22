@@ -4,9 +4,9 @@
     python3 produktnachweise/technischer-leistungsnachweis/build.py 1220276-01_bkm-fs-aqua
 
 Ergebnis im Produktordner (Dateistamm aus content.json, Feld file_stem):
-    <file_stem>_Technischer-Leistungsnachweis.pdf          Fassung zur Unterschrift
-    <file_stem>_Technischer-Leistungsnachweis_intern.pdf   mit internem Prüfteil
-    <file_stem>_Technischer-Leistungsnachweis_ohne-Unterschrift.pdf   Download-Fassung, Herausgeberzeile statt Unterschrift
+    <file_stem>_Technischer-Leistungsnachweis.pdf                    Standard: Herausgeberzeile, ohne Unterschrift
+    <file_stem>_Technischer-Leistungsnachweis_zur-Unterschrift.pdf   mit Unterschriftsfeld, nur auf Anforderung
+    <file_stem>_Technischer-Leistungsnachweis_intern.pdf             mit internem Prüfteil
 Übersetzung: --sprache tr liest content.tr.json und schreibt <file_stem>_<doc_file>_TR.pdf
 """
 import argparse
@@ -46,13 +46,13 @@ def main() -> None:
     clean = {**data, "review": []}
     if args.sprache != "de":
         lang = args.sprache.upper()
-        render(env, clean, folder / f"{stem}_{doc}_{lang}.pdf")
-        render(env, {**clean, "unsigned": True}, folder / f"{stem}_{doc}_{lang}_ohne-Unterschrift.pdf")
+        render(env, {**clean, "unsigned": True}, folder / f"{stem}_{doc}_{lang}.pdf")
+        render(env, clean, folder / f"{stem}_{doc}_{lang}_zur-Unterschrift.pdf")
         return
 
     render(env, data, folder / f"{stem}_{DOC}_intern.pdf")
-    render(env, clean, folder / f"{stem}_{DOC}.pdf")
-    render(env, {**clean, "unsigned": True}, folder / f"{stem}_{DOC}_ohne-Unterschrift.pdf")
+    render(env, {**clean, "unsigned": True}, folder / f"{stem}_{DOC}.pdf")
+    render(env, clean, folder / f"{stem}_{DOC}_zur-Unterschrift.pdf")
 
 
 if __name__ == "__main__":
