@@ -1,0 +1,42 @@
+{
+  "$comment": "Türkische Fassung von content.json (Technischer Leistungsnachweis FS Aqua). Inhaltlich deckungsgleich halten.",
+  "file_stem": "BKM_FS-Aqua_1220276-01",
+  "doc_file": "Teknik-Performans-Belgesi",
+  "labels": {
+    "lang": "tr",
+    "doc": "Teknik Performans Belgesi",
+    "created": "Oluşturma tarihi",
+    "artnr": "Ürün No.",
+    "col1": "Özellik",
+    "col2": "Test esası",
+    "col3": "Sonuç"
+  },
+  "created_date": "Ağustos 2024",
+  "product_name": "BKM FS Aqua",
+  "article_number": "1220276-01",
+  "sections": [
+    {"n": "1", "title": "Ürün tanımı", "text": ["BKM FS Aqua, kullanıma hazır, su bazlı cephe hidrofobizasyon ürünü."]},
+    {"n": "2", "title": "Kullanım amacı", "text": [
+      "Uygun tarihi cepheler dahil olmak üzere emici, gözenekli mineral cephe yüzeyleri için hidrofobik (su itici) emprenye.",
+      "BKM laboratuvarında test edilen yüzeyler: tuğla, kireç kumtaşı, emici kumtaşı ve mineral sıva."
+    ]},
+    {"n": "3", "title": "Üretici", "text": ["BKM Mannesmann AG, Wideystraße 23, 59174 Kamen, Almanya."]},
+    {"n": "4", "title": "Performans belgesinin dayanağı", "text": ["BKM laboratuvarında BKM kriterlerine göre yapılan ürün testleri, Temmuz 2024 tarihli rapor. İşlem görmemiş kontrol numuneleriyle karşılaştırma."]}
+  ],
+  "performance_title": "Belgelenen performans değerleri",
+  "performance_intro": "Değer aralıkları, raporda test edilen yüzeyler ve test koşulları için geçerlidir.",
+  "performance": [
+    {"merkmal": "Su emme", "grundlage": "RILEM test tüpü", "ergebnis": "%86–96 azalma"},
+    {"merkmal": "Yaşlandırma sonrası su emme", "grundlage": "448 döngü sonrası RILEM test tüpü", "ergebnis": "%73–100 etkinlik"},
+    {"merkmal": "Su buharı geçirgenliği", "grundlage": "Kenarları yalıtılmış difüzyon numuneleri", "ergebnis": "%10’un altında azalma. BKM raporuna göre sᴅ = 0,02 m."},
+    {"merkmal": "Renk değişimi", "grundlage": "Uygulama öncesi ve sonrası renk ölçümü", "ergebnis": "Yüzeye bağlı olarak ΔE = 2,4–5,2"},
+    {"merkmal": "Yaşlandırma sonrası görünüm", "grundlage": "SAE J1960 esas alınarak ve 1–2 yıl dış ortamda doğal yaşlandırma", "ergebnis": "Belirgin renk değişimi veya sararma gözlenmedi"},
+    {"merkmal": "VOC içeriği", "grundlage": "Formülasyon hesabı", "ergebnis": "%0,5’in altında"},
+    {"merkmal": "Seçilmiş ağır metaller", "grundlage": "Formülasyon bilgisi", "ergebnis": "Pb, Cr(VI), Cd ve Hg kasıtlı olarak eklenmemiştir"}
+  ],
+  "signature": {
+    "name_label": "Yer, tarih, ad soyad ve unvan",
+    "sign_label": "BKM Mannesmann AG adına imza"
+  },
+  "review": []
+}

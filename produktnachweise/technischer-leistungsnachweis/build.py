@@ -6,6 +6,7 @@
 Ergebnis im Produktordner (Dateistamm aus content.json, Feld file_stem):
     <file_stem>_Technischer-Leistungsnachweis.pdf          Fassung zur Unterschrift
     <file_stem>_Technischer-Leistungsnachweis_intern.pdf   mit internem Prüfteil
+Übersetzung: --sprache tr liest content.tr.json und schreibt <file_stem>_<doc_file>_TR.pdf
 """
 import argparse
 import json
@@ -31,13 +32,19 @@ def render(env, data, out_pdf):
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("ordner")
+    ap.add_argument("--sprache", default="de", help="de (content.json) oder z. B. tr (content.tr.json)")
     args = ap.parse_args()
 
     folder = HERE / args.ordner
-    data = json.loads((folder / "content.json").read_text(encoding="utf-8"))
+    src = "content.json" if args.sprache == "de" else f"content.{args.sprache}.json"
+    data = json.loads((folder / src).read_text(encoding="utf-8"))
     data["root"] = "../.."
     stem = data["file_stem"]
     env = Environment(loader=FileSystemLoader(HERE), autoescape=True)
+    doc = data.get("doc_file", DOC)
+    if args.sprache != "de":
+        render(env, {**data, "review": []}, folder / f"{stem}_{doc}_{args.sprache.upper()}.pdf")
+        return
 
     render(env, data, folder / f"{stem}_{DOC}_intern.pdf")
     render(env, {**data, "review": []}, folder / f"{stem}_{DOC}.pdf")

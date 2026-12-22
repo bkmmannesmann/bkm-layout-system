@@ -1,3 +1,5 @@
+{%- set L = {"lang": "de", "doc": "Technischer Leistungsnachweis", "created": "Erstelldatum", "artnr": "Art.-Nr.", "col1": "Merkmal", "col2": "Prüfgrundlage", "col3": "Ergebnis"} -%}
+{%- if labels %}{% set L = dict(L, **labels) %}{% endif -%}
 {%- macro marked(text) -%}
 {%- if text and (text.startswith('[ANGABE FEHLT') or text.startswith('[ZU PRÜFEN')) -%}
 <span class="marker">{{ text }}</span>
@@ -6,14 +8,14 @@
 {%- set foot -%}
   <footer class="foot">
     <div>BKM.MANNESMANN AG · Wideystraße 23 · 59174 Kamen · Germany · <span style="white-space:nowrap">Phone: +49 (0) 2307 99 034 0</span> · <span style="white-space:nowrap">www.bkm-mannesmann.de</span></div>
-    <div class="foot__right">Technischer Leistungsnachweis {{ product_name }}</div>
+    <div class="foot__right">{{ L.doc }} {{ product_name }}</div>
   </footer>
 {%- endset -%}
 <!doctype html>
-<html lang="de">
+<html lang="{{ L.lang }}">
 <head>
   <meta charset="UTF-8">
-  <title>Technischer Leistungsnachweis {{ product_name }}</title>
+  <title>{{ L.doc }} {{ product_name }}</title>
   <link rel="stylesheet" href="../leistungserklaerung-dop/style.css">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -23,12 +25,12 @@
   <header class="head">
     <img class="head__logo" src="{{ root }}/assets/logos/bkm-logo-deepgreen-puregreen.svg" alt="BKM Mannesmann">
     <div class="head__meta">
-      <div>Erstelldatum: {{ created_date }}</div>
+      <div>{{ L.created }}: {{ created_date }}</div>
     </div>
   </header>
 
-  <h1 class="title">Technischer Leistungsnachweis</h1>
-  <p class="subtitle">{{ product_name }} · Art.-Nr. {{ article_number }}</p>
+  <h1 class="title">{{ L.doc }}</h1>
+  <p class="subtitle">{{ product_name }} · {{ L.artnr }} {{ article_number }}</p>
 
   <ol class="fields">
     {% for s in sections %}
@@ -39,7 +41,7 @@
     <li class="wide"><span class="n">5</span><div><h2>{{ performance_title }}</h2>
       <p>{{ performance_intro }}</p>
       <table class="perf perf--nachweis">
-        <thead><tr><th>Merkmal</th><th>Prüfgrundlage</th><th>Ergebnis</th></tr></thead>
+        <thead><tr><th>{{ L.col1 }}</th><th>{{ L.col2 }}</th><th>{{ L.col3 }}</th></tr></thead>
         <tbody>
         {% for r in performance %}
           <tr><td>{{ r.merkmal }}</td><td>{{ r.grundlage }}</td><td class="res">{{ marked(r.ergebnis) }}</td></tr>
